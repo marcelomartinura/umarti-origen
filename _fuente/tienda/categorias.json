@@ -100,7 +100,9 @@
    "enchufes-y-corriente",
    "diferencia-horaria",
    "conversor-de-unidades"
-  ]
+  ],
+  "imagen": "assets/img/categorias/productos-para-viajes.jpg",
+  "imagen_pos": "right center"
  },
  "Deportes y aire libre": {
   "titulo": "Deportes y aire libre",
@@ -109,6 +111,8 @@
   "recursos": [
    "conversor-de-unidades",
    "diferencia-horaria"
-  ]
+  ],
+  "imagen": "assets/img/categorias/deportes-y-aire-libre.jpg",
+  "imagen_pos": "right center"
  }
 }
