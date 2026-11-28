@@ -51,7 +51,7 @@ def ecosistema(prefijo):
     items = [
         ("https://www.umartidigital.com", f'<img class="eco-av" src="{img}ecosistema/avatar-digital.jpg" alt="" width="56" height="56">',
          f'<img class="eco-logo" src="{img}ecosistema/logo-digital.png" alt="Umarti Digital" width="120" height="38">', "Consultoría y evolución digital", ""),
-        ("https://profesionales.umartidigital.com/", f'<img class="eco-av" src="{img}ecosistema/avatar-digital.jpg" alt="" width="56" height="56">',
+        (PROFESIONALES_URL, f'<img class="eco-av" src="{img}ecosistema/avatar-digital.jpg" alt="" width="56" height="56">',
          f'<span class="eco-chip eco-chip-pro"><img src="{img}ecosistema/logo-profesionales.svg" alt="Umarti Digital Profesionales" width="150" height="36"></span>', "Red de profesionales", ""),
         (None, f'<img class="eco-av" src="{img}ecosistema/avatar-motors.jpg" alt="" width="56" height="56">',
          f'<span class="eco-chip"><img src="{img}ecosistema/logo-motors.png" alt="Umarti Motors" width="96" height="37"></span>', "Marketplace de movilidad", "Próximamente"),
@@ -70,7 +70,7 @@ def ecosistema(prefijo):
       </div>'''
 
 
-PROFESIONALES_URL = "https://profesionales.umartidigital.com/"
+PROFESIONALES_URL = "https://www.umartidigital.com/profesionales/"
 
 
 def banner_profesionales(prefijo, ubicacion, compacto=False):
