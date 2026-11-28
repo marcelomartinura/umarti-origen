@@ -90,7 +90,9 @@
   "temas": [],
   "recursos": [
    "calculadora-de-precio-y-margen"
-  ]
+  ],
+  "imagen": "assets/img/categorias/limpieza-e-higiene.jpg",
+  "imagen_pos": "right center"
  },
  "Productos para viajes": {
   "titulo": "Productos para viajes",
