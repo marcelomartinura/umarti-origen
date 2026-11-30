@@ -748,6 +748,276 @@
    "tienda_mx": false,
    "international": false,
    "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0042",
+   "nombre": "Pava Eléctrica Midea Acero Inoxidable Control Digital 1,7l Inox",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Termos y pavas eléctricas",
+   "url_afiliado": "https://meli.la/1s8Jefq",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_923265-MLA111597639005_052026-P.webp"
+   ],
+   "precio_ars": 76999,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0043",
+   "nombre": "Vino Tinto Trumpeter Malbec 750ml Botella Rutini Wines",
+   "categoria": "Bebidas",
+   "subcategoria": "Vinos",
+   "url_afiliado": "https://meli.la/1cyHdRT",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_846580-MLA99922821403_112025-P.webp"
+   ],
+   "precio_ars": 9478,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0044",
+   "nombre": "Mate San Lorenzo Camionero + Bombilla + Grabado Láser Negro San Lorenzo Ver 2",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Mates y bombillas",
+   "url_afiliado": "https://meli.la/19gkccH",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_670814-MLA79138176107_092024-P.webp"
+   ],
+   "precio_ars": 42874,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0045",
+   "nombre": "Fernet Branca 750cc Gift Pack: Vaso Cerámica 500cc",
+   "categoria": "Bebidas",
+   "subcategoria": "Cervezas y destilados",
+   "url_afiliado": "https://meli.la/287zNNk",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_996568-MLA99450790078_112025-P.webp"
+   ],
+   "precio_ars": 56900,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0046",
+   "nombre": "Barra Mantecol Georgalos Maní 253g",
+   "categoria": "Alimentos",
+   "subcategoria": "Golosinas",
+   "url_afiliado": "https://meli.la/2eBgjn9",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_700466-MLA99888116019_112025-P.webp"
+   ],
+   "precio_ars": 7680,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0050",
+   "nombre": "Bolso Porta Termo + Set Para Mate Crossmaster 9938544 Color Negro",
+   "categoria": "Artículos Regionales",
+   "subcategoria": "Bolsos materos",
+   "url_afiliado": "https://meli.la/1gms62N",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_750355-MLA99944960089_112025-P.webp"
+   ],
+   "precio_ars": 29999,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0051",
+   "nombre": "Valija Carry On De Cabina Maleta De Viaje 20 Pulgadas 4 Ruedas Rígida Abs Wilson 65.1757 Color Negro",
+   "categoria": "Productos para viajes",
+   "subcategoria": "Mochilas, bolsos y valijas",
+   "url_afiliado": "https://meli.la/17Dqzki",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_858783-MLA99450297124_112025-P.webp"
+   ],
+   "precio_ars": 89249,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0052",
+   "nombre": "Organizadores De Viaje Set Kit 8 Para Valija Ropa Accesorios Color Gris",
+   "categoria": "Productos para viajes",
+   "subcategoria": "Organizadores de equipaje",
+   "url_afiliado": "https://meli.la/2EKeRf3",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_649169-MLA111517760608_062026-P.webp"
+   ],
+   "precio_ars": 21824,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0054",
+   "nombre": "Termo Stanley Clásico 1.4lts Negro",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Termos y pavas eléctricas",
+   "url_afiliado": "https://meli.la/2XUKWcX",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
+   ],
+   "precio_ars": 150000,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0056",
+   "nombre": "Papel higiénico Higienol MAX simple 80 m pack de 4",
+   "categoria": "Limpieza e Higiene",
+   "subcategoria": "Productos de higiene personal",
+   "url_afiliado": "https://meli.la/1xxcAXZ",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
+   ],
+   "precio_ars": 4224,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0058",
+   "nombre": "Maní Pelado Pehuamar 320 g",
+   "categoria": "Alimentos",
+   "subcategoria": "Snacks",
+   "url_afiliado": "https://meli.la/1FFrfTU",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
+   ],
+   "precio_ars": 7111,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0059",
+   "nombre": "Sarten Hudson Antiadherente 28 Cm Aluminio Color Negro",
+   "categoria": "Hogar y Cocina",
+   "subcategoria": "Bazar y cocina",
+   "url_afiliado": "https://meli.la/2iXvGvc",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_802380-MLA95962443871_102025-P.webp"
+   ],
+   "precio_ars": 30689,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0055",
+   "nombre": "Alfajor Guaymallen Fruta Caja De 40 Unidades",
+   "categoria": "Alimentos",
+   "subcategoria": "Golosinas",
+   "url_afiliado": "https://meli.la/1WGw4Ji",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_760342-MLA99901254037_112025-P.webp"
+   ],
+   "precio_ars": 17300,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0057",
+   "nombre": "Star Nutrition Whey Protein en Polvo 908 Gr Doypack Sabor Chocolate",
+   "categoria": "Alimentos",
+   "subcategoria": "Alimentos diet",
+   "url_afiliado": "https://meli.la/1cJ1SfU",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_903095-MLA99966389721_112025-P.webp"
+   ],
+   "precio_ars": 94653,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0060",
+   "nombre": "Finish Powerball Detergente Lavavajillas Doypack 80 Tabletas",
+   "categoria": "Limpieza e Higiene",
+   "subcategoria": "Productos de limpieza",
+   "url_afiliado": "https://meli.la/32dbh3E",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_614159-MLA99902952145_112025-P.webp"
+   ],
+   "precio_ars": 37773,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
   }
  ]
 }
