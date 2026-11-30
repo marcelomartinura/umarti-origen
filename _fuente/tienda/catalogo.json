@@ -822,6 +822,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0048",
+   "nombre": "Hidrolavadora Gamma Master Wash 2400 G2518AR 1900W",
+   "categoria": "Herramientas y Jardín",
+   "subcategoria": "Jardín",
+   "url_afiliado": "https://meli.la/2pdtmYK",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_698026-MLA99370456012_112025-P.webp"
+   ],
+   "precio_ars": 183330,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0047",
    "nombre": "Alfajores Havanna Chocolate con Dulce de Leche 12 Unidades",
    "categoria": "Alimentos",
