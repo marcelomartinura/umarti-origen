@@ -660,6 +660,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0035",
+   "nombre": "Torno Para Uñas Care By Gadnic T20k Pro Brocas Limas Velocidad Ajustable 20 000 RPM 220 V",
+   "categoria": "Salud y Bienestar",
+   "subcategoria": "Dispositivos médicos",
+   "url_afiliado": "https://meli.la/1UuuF8B",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_876203-MLA83180899150_042025-P.webp"
+   ],
+   "precio_ars": 32799,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0038",
    "nombre": "Secador de Pelo Ultracomb SC-4606 Tourmaline Ion Pro con 2200 W y Tecnología Iónica",
    "categoria": "Salud y Bienestar",
