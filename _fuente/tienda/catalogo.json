@@ -822,6 +822,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0047",
+   "nombre": "Alfajores Havanna Chocolate con Dulce de Leche 12 Unidades",
+   "categoria": "Alimentos",
+   "subcategoria": "Alfajores",
+   "url_afiliado": "https://meli.la/1U4LaPc",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_742018-MLA99896046071_112025-P.webp"
+   ],
+   "precio_ars": 40305,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0045",
    "nombre": "Fernet Branca 750cc Gift Pack: Vaso Cerámica 500cc",
    "categoria": "Bebidas",
@@ -930,6 +948,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0053",
+   "nombre": "Dulce de Leche Tradicional La Serenísima – Estilo Colonial, sin gluten, 400 g",
+   "categoria": "Alimentos",
+   "subcategoria": "Productos dulces",
+   "url_afiliado": "https://meli.la/2URZtZK",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_735853-MLA99927880223_112025-P.webp"
+   ],
+   "precio_ars": 5412,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0056",
    "nombre": "Papel higiénico Higienol MAX simple 80 m pack de 4",
    "categoria": "Limpieza e Higiene",
@@ -987,7 +1023,7 @@
    "codigo": "UM-0055",
    "nombre": "Alfajor Guaymallen Fruta Caja De 40 Unidades",
    "categoria": "Alimentos",
-   "subcategoria": "Golosinas",
+   "subcategoria": "Alfajores",
    "url_afiliado": "https://meli.la/1WGw4Ji",
    "plataforma_afiliado": "ml-ar",
    "fotos": [
@@ -1030,6 +1066,42 @@
     "https://http2.mlstatic.com/D_NQ_NP_614159-MLA99902952145_112025-P.webp"
    ],
    "precio_ars": 37773,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0062",
+   "nombre": "Parlante jbl go 4",
+   "categoria": "Tecnología",
+   "subcategoria": "Audio",
+   "url_afiliado": "https://meli.la/2qYixoz",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_894178-MLA95660365340_102025-P.webp"
+   ],
+   "precio_ars": 95900,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0064",
+   "nombre": "Auriculares Xiaomi Redmi Buds 6 Play Inalámbricos Bluetooth 5.4 36 h Negro",
+   "categoria": "Tecnología",
+   "subcategoria": "Audio",
+   "url_afiliado": "https://meli.la/2zwcSUK",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_715678-MLU78765136521_082024-P.webp"
+   ],
+   "precio_ars": 24129,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
