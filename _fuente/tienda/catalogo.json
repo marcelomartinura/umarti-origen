@@ -345,7 +345,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_904734-MLA107903032609_032026-P.webp"
    ],
-   "precio_ars": 9858,
+   "precio_ars": 9859,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -436,6 +436,24 @@
     "https://http2.mlstatic.com/D_NQ_NP_946169-MLA99485295630_112025-P.webp"
    ],
    "precio_ars": 69277,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0022",
+   "nombre": "Freidora de Aire Novohome 4.5 Litros Airfryer Display Pantalla Digital Sin Aceite 1200w Color Negro",
+   "categoria": "Hogar y Cocina",
+   "subcategoria": "Bazar y cocina",
+   "url_afiliado": "https://meli.la/2TEB3BQ",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_822969-MLA115525004419_082026-P.webp"
+   ],
+   "precio_ars": 114754,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -561,7 +579,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_850162-MLA99382608602_112025-P.webp"
    ],
-   "precio_ars": 460000,
+   "precio_ars": 490000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -651,7 +669,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_876203-MLA83180899150_042025-P.webp"
    ],
-   "precio_ars": 27359,
+   "precio_ars": 32799,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -687,7 +705,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
-   "precio_ars": 105699,
+   "precio_ars": 99999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -795,7 +813,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_670814-MLA79138176107_092024-P.webp"
    ],
-   "precio_ars": 42874,
+   "precio_ars": 44200,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -831,7 +849,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_742018-MLA99896046071_112025-P.webp"
    ],
-   "precio_ars": 40305,
+   "precio_ars": 32999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -993,7 +1011,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
    ],
-   "precio_ars": 7007,
+   "precio_ars": 7008,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1065,7 +1083,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_614159-MLA99902952145_112025-P.webp"
    ],
-   "precio_ars": 38094,
+   "precio_ars": 38019,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
