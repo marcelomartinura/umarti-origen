@@ -381,7 +381,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_890141-MLA113708481777_062026-P.webp"
    ],
-   "precio_ars": 195000,
+   "precio_ars": 160201,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -417,7 +417,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_727475-MLA99948067195_112025-P.webp"
    ],
-   "precio_ars": 165549,
+   "precio_ars": 188948,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -435,7 +435,25 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_946169-MLA99485295630_112025-P.webp"
    ],
-   "precio_ars": 74688,
+   "precio_ars": 71663,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0022",
+   "nombre": "Freidora de Aire Novohome 4.5 Litros Airfryer Display Pantalla Digital Sin Aceite 1200w Color Negro",
+   "categoria": "Hogar y Cocina",
+   "subcategoria": "Bazar y cocina",
+   "url_afiliado": "https://meli.la/2TEB3BQ",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_822969-MLA115525004419_082026-P.webp"
+   ],
+   "precio_ars": 87990,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -777,7 +795,25 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_846580-MLA99922821403_112025-P.webp"
    ],
-   "precio_ars": 9711,
+   "precio_ars": 10225,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0044",
+   "nombre": "Mate San Lorenzo Camionero + Bombilla + Grabado Láser Negro San Lorenzo Ver 2",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Mates y bombillas",
+   "url_afiliado": "https://meli.la/19gkccH",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_670814-MLA79138176107_092024-P.webp"
+   ],
+   "precio_ars": 41990,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -921,7 +957,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
    ],
-   "precio_ars": 165000,
+   "precio_ars": 168000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -957,7 +993,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
    ],
-   "precio_ars": 4224,
+   "precio_ars": 4499,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -975,7 +1011,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
    ],
-   "precio_ars": 7111,
+   "precio_ars": 7077,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1029,7 +1065,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_903095-MLA99966389721_112025-P.webp"
    ],
-   "precio_ars": 81576,
+   "precio_ars": 94653,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1047,7 +1083,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_614159-MLA99902952145_112025-P.webp"
    ],
-   "precio_ars": 40778,
+   "precio_ars": 41125,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1083,7 +1119,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_715678-MLU78765136521_082024-P.webp"
    ],
-   "precio_ars": 24255,
+   "precio_ars": 23999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
