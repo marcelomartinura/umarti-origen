@@ -363,7 +363,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_861231-MLA96395172042_102025-P.webp"
    ],
-   "precio_ars": 59519,
+   "precio_ars": 59760,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -417,7 +417,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_727475-MLA99948067195_112025-P.webp"
    ],
-   "precio_ars": 145499,
+   "precio_ars": 178198,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -435,7 +435,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_946169-MLA99485295630_112025-P.webp"
    ],
-   "precio_ars": 69277,
+   "precio_ars": 74688,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -471,7 +471,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_615628-MLA107470659885_022026-P.webp"
    ],
-   "precio_ars": 97499,
+   "precio_ars": 104950,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -489,7 +489,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_703421-MLA104225933254_012026-P.webp"
    ],
-   "precio_ars": 45999,
+   "precio_ars": 54990,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -543,7 +543,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_921821-MLA112069336770_062026-P.webp"
    ],
-   "precio_ars": 66199,
+   "precio_ars": 69292,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -561,7 +561,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_659021-MLA115072305965_072026-P.webp"
    ],
-   "precio_ars": 72749,
+   "precio_ars": 74999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -579,7 +579,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_850162-MLA99382608602_112025-P.webp"
    ],
-   "precio_ars": 493699,
+   "precio_ars": 532999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -597,7 +597,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_698041-MLA110339286884_052026-P.webp"
    ],
-   "precio_ars": 106559,
+   "precio_ars": 106699,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -615,7 +615,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_922195-MLA117754550747_092026-P.webp"
    ],
-   "precio_ars": 59994,
+   "precio_ars": 73694,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -633,7 +633,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_804417-MLA99940028515_112025-P.webp"
    ],
-   "precio_ars": 34999,
+   "precio_ars": 39699,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -651,7 +651,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_742225-MLA103017789202_012026-P.webp"
    ],
-   "precio_ars": 67899,
+   "precio_ars": 69999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -669,7 +669,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_876203-MLA83180899150_042025-P.webp"
    ],
-   "precio_ars": 32799,
+   "precio_ars": 32448,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -687,7 +687,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640980-MLA112498151866_062026-P.webp"
    ],
-   "precio_ars": 43499,
+   "precio_ars": 43569,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -705,7 +705,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
-   "precio_ars": 99999,
+   "precio_ars": 105150,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -741,7 +741,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_768523-MLA118797538118_102026-P.webp"
    ],
-   "precio_ars": 29999,
+   "precio_ars": 23749,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -804,24 +804,6 @@
    "estado": "Publicado"
   },
   {
-   "codigo": "UM-0044",
-   "nombre": "Mate San Lorenzo Camionero + Bombilla + Grabado Láser Negro San Lorenzo Ver 2",
-   "categoria": "Café, Té y Mate",
-   "subcategoria": "Mates y bombillas",
-   "url_afiliado": "https://meli.la/19gkccH",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_670814-MLA79138176107_092024-P.webp"
-   ],
-   "precio_ars": 42874,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
    "codigo": "UM-0048",
    "nombre": "Hidrolavadora Gamma Master Wash 2400 G2518AR 1900W",
    "categoria": "Herramientas y Jardín",
@@ -831,7 +813,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_698026-MLA99370456012_112025-P.webp"
    ],
-   "precio_ars": 176848,
+   "precio_ars": 183330,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -849,7 +831,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_742018-MLA99896046071_112025-P.webp"
    ],
-   "precio_ars": 40305,
+   "precio_ars": 38289,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -867,7 +849,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_996568-MLA99450790078_112025-P.webp"
    ],
-   "precio_ars": 73910,
+   "precio_ars": 70214,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -921,7 +903,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_858783-MLA99450297124_112025-P.webp"
    ],
-   "precio_ars": 84599,
+   "precio_ars": 93999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -993,7 +975,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
    ],
-   "precio_ars": 4000,
+   "precio_ars": 4224,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1011,7 +993,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
    ],
-   "precio_ars": 7008,
+   "precio_ars": 7146,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1083,7 +1065,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_614159-MLA99902952145_112025-P.webp"
    ],
-   "precio_ars": 38143,
+   "precio_ars": 41186,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1119,7 +1101,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_715678-MLU78765136521_082024-P.webp"
    ],
-   "precio_ars": 22999,
+   "precio_ars": 23999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
