@@ -399,7 +399,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_852618-MLA117527798083_092026-P.webp"
    ],
-   "precio_ars": 247999,
+   "precio_ars": 235599,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -579,7 +579,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_698041-MLA110339286884_052026-P.webp"
    ],
-   "precio_ars": 105999,
+   "precio_ars": 106699,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -687,7 +687,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
-   "precio_ars": 104622,
+   "precio_ars": 99999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -706,24 +706,6 @@
     "https://http2.mlstatic.com/D_NQ_NP_768523-MLA118797538118_102026-P.webp"
    ],
    "precio_ars": 23749,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
-   "codigo": "UM-0040",
-   "nombre": "Cortina Blackout Textil 2 Paños 1,40 X 2,20 Presilla Oculta",
-   "categoria": "Hogar y Cocina",
-   "subcategoria": "Deco",
-   "url_afiliado": "https://meli.la/1rWwtjm",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_604580-MLA93024031409_092025-P.webp"
-   ],
-   "precio_ars": 27795,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -831,7 +813,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_700466-MLA99888116019_112025-P.webp"
    ],
-   "precio_ars": 7680,
+   "precio_ars": 7955,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -849,7 +831,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_750355-MLA99944960089_112025-P.webp"
    ],
-   "precio_ars": 40228,
+   "precio_ars": 40128,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -903,7 +885,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
    ],
-   "precio_ars": 150000,
+   "precio_ars": 168000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1047,7 +1029,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_894178-MLA95660365340_102025-P.webp"
    ],
-   "precio_ars": 94900,
+   "precio_ars": 104160,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
