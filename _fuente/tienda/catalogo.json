@@ -381,7 +381,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_890141-MLA113708481777_062026-P.webp"
    ],
-   "precio_ars": 160201,
+   "precio_ars": 128664,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -705,7 +705,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
-   "precio_ars": 105150,
+   "precio_ars": 99999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -858,24 +858,6 @@
    "estado": "Publicado"
   },
   {
-   "codigo": "UM-0045",
-   "nombre": "Fernet Branca 750cc Gift Pack: Vaso Cerámica 500cc",
-   "categoria": "Bebidas",
-   "subcategoria": "Cervezas y destilados",
-   "url_afiliado": "https://meli.la/287zNNk",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_996568-MLA99450790078_112025-P.webp"
-   ],
-   "precio_ars": 70214,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
    "codigo": "UM-0046",
    "nombre": "Barra Mantecol Georgalos Maní 253g",
    "categoria": "Alimentos",
@@ -1011,7 +993,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
    ],
-   "precio_ars": 7077,
+   "precio_ars": 7021,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1083,7 +1065,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_614159-MLA99902952145_112025-P.webp"
    ],
-   "precio_ars": 41125,
+   "precio_ars": 40982,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
