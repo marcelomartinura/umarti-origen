@@ -696,24 +696,6 @@
    "estado": "Publicado"
   },
   {
-   "codigo": "UM-0036",
-   "nombre": "Set 3 Piezas Bandolera y Billetera para Mujer de Cuero PU con Tarjetero Levys Bazar",
-   "categoria": "Moda",
-   "subcategoria": "Carteras",
-   "url_afiliado": "https://meli.la/18bHfyU",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_720614-MLA117195100852_102026-P.webp"
-   ],
-   "precio_ars": 31499,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
    "codigo": "UM-0039",
    "nombre": "Termo para Mate OZZ 1 Litro de Acero Inoxidable 304 con 2 Tapones Intercambiables, Pico Cebador y Tapón 360°, Doble Pared, Mantiene el Agua Caliente hasta 12 Ho",
    "categoria": "Café, Té y Mate",
@@ -867,7 +849,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_750355-MLA99944960089_112025-P.webp"
    ],
-   "precio_ars": 29999,
+   "precio_ars": 40228,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -975,7 +957,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
    ],
-   "precio_ars": 6936,
+   "precio_ars": 7143,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
