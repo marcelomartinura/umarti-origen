@@ -345,7 +345,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_904734-MLA107903032609_032026-P.webp"
    ],
-   "precio_ars": 9859,
+   "precio_ars": 9858,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -381,7 +381,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_890141-MLA113708481777_062026-P.webp"
    ],
-   "precio_ars": 183166,
+   "precio_ars": 139440,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -454,24 +454,6 @@
     "https://http2.mlstatic.com/D_NQ_NP_703421-MLA104225933254_012026-P.webp"
    ],
    "precio_ars": 55990,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
-   "codigo": "UM-0025",
-   "nombre": "Valija De Tela Bagcherry Mediana Airon Local Munro",
-   "categoria": "Productos para viajes",
-   "subcategoria": "Mochilas, bolsos y valijas",
-   "url_afiliado": "https://meli.la/1kFpnQv",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_712760-MLA109929704637_042026-P.webp"
-   ],
-   "precio_ars": 98900,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -606,24 +588,6 @@
    "estado": "Publicado"
   },
   {
-   "codigo": "UM-0034",
-   "nombre": "Escurre Seca Platos Para Bacha Organizador 65cm Hogar Actual",
-   "categoria": "Hogar y Cocina",
-   "subcategoria": "Bazar y cocina",
-   "url_afiliado": "https://meli.la/2gngdcd",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_742225-MLA103017789202_012026-P.webp"
-   ],
-   "precio_ars": 69999,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
    "codigo": "UM-0035",
    "nombre": "Torno Para Uñas Care By Gadnic T20k Pro Brocas Limas Velocidad Ajustable 20 000 RPM 220 V",
    "categoria": "Salud y Bienestar",
@@ -633,7 +597,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_876203-MLA83180899150_042025-P.webp"
    ],
-   "precio_ars": 30999,
+   "precio_ars": 32448,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -741,7 +705,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_923265-MLA111597639005_052026-P.webp"
    ],
-   "precio_ars": 76999,
+   "precio_ars": 76689,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -867,7 +831,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_858783-MLA99450297124_112025-P.webp"
    ],
-   "precio_ars": 94998,
+   "precio_ars": 99749,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -939,7 +903,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
    ],
-   "precio_ars": 4270,
+   "precio_ars": 4324,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1065,7 +1029,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_715678-MLU78765136521_082024-P.webp"
    ],
-   "precio_ars": 25599,
+   "precio_ars": 25900,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
