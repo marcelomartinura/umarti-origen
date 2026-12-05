@@ -381,7 +381,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_890141-MLA113708481777_062026-P.webp"
    ],
-   "precio_ars": 128664,
+   "precio_ars": 139440,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -579,7 +579,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_922195-MLA117754550747_092026-P.webp"
    ],
-   "precio_ars": 59990,
+   "precio_ars": 55994,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -678,6 +678,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0036",
+   "nombre": "Set 3 Piezas Bandolera y Billetera para Mujer de Cuero PU con Tarjetero Levys Bazar",
+   "categoria": "Moda",
+   "subcategoria": "Carteras",
+   "url_afiliado": "https://meli.la/18bHfyU",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_720614-MLA117195100852_102026-P.webp"
+   ],
+   "precio_ars": 31499,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0039",
    "nombre": "Termo para Mate OZZ 1 Litro de Acero Inoxidable 304 con 2 Tapones Intercambiables, Pico Cebador y Tapón 360°, Doble Pared, Mantiene el Agua Caliente hasta 12 Ho",
    "categoria": "Café, Té y Mate",
@@ -723,7 +741,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_923265-MLA111597639005_052026-P.webp"
    ],
-   "precio_ars": 79807,
+   "precio_ars": 76689,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -885,7 +903,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
    ],
-   "precio_ars": 168000,
+   "precio_ars": 165000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -939,7 +957,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
    ],
-   "precio_ars": 7146,
+   "precio_ars": 7008,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
