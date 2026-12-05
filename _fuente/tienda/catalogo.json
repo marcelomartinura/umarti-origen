@@ -462,24 +462,6 @@
    "estado": "Publicado"
   },
   {
-   "codigo": "UM-0025",
-   "nombre": "Valija De Tela Bagcherry Mediana Airon Local Munro",
-   "categoria": "Productos para viajes",
-   "subcategoria": "Mochilas, bolsos y valijas",
-   "url_afiliado": "https://meli.la/1kFpnQv",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_712760-MLA109929704637_042026-P.webp"
-   ],
-   "precio_ars": 98900,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
    "codigo": "UM-0026",
    "nombre": "Maquina De Cortar Pelo Vgr V-055 Patillera Barba Recargable Negro",
    "categoria": "Limpieza e Higiene",
@@ -741,7 +723,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_923265-MLA111597639005_052026-P.webp"
    ],
-   "precio_ars": 76999,
+   "precio_ars": 76689,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
