@@ -345,7 +345,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_904734-MLA107903032609_032026-P.webp"
    ],
-   "precio_ars": 9715,
+   "precio_ars": 9859,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -382,6 +382,24 @@
     "https://http2.mlstatic.com/D_NQ_NP_890141-MLA113708481777_062026-P.webp"
    ],
    "precio_ars": 139440,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0019",
+   "nombre": "Bicicleta Mtb Overtech R29 Q3 Con Suspensión Tamaño Del Cuadro L Negro/rojo/blanco",
+   "categoria": "Deportes y aire libre",
+   "subcategoria": "Bicicletas",
+   "url_afiliado": "https://meli.la/1oXmPL6",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_852618-MLA117527798083_092026-P.webp"
+   ],
+   "precio_ars": 247999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -471,7 +489,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_921821-MLA112069336770_062026-P.webp"
    ],
-   "precio_ars": 69292,
+   "precio_ars": 66899,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -525,7 +543,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_698041-MLA110339286884_052026-P.webp"
    ],
-   "precio_ars": 106699,
+   "precio_ars": 105999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -597,7 +615,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640980-MLA112498151866_062026-P.webp"
    ],
-   "precio_ars": 43569,
+   "precio_ars": 43299,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -777,7 +795,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_700466-MLA99888116019_112025-P.webp"
    ],
-   "precio_ars": 7680,
+   "precio_ars": 7955,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -849,7 +867,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
    ],
-   "precio_ars": 158406,
+   "precio_ars": 150000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
