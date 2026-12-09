@@ -453,7 +453,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_703421-MLA104225933254_012026-P.webp"
    ],
-   "precio_ars": 72900,
+   "precio_ars": 59999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -489,7 +489,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_921821-MLA112069336770_062026-P.webp"
    ],
-   "precio_ars": 65692,
+   "precio_ars": 69292,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -507,7 +507,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_659021-MLA115072305965_072026-P.webp"
    ],
-   "precio_ars": 74999,
+   "precio_ars": 72749,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -525,7 +525,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_850162-MLA99382608602_112025-P.webp"
    ],
-   "precio_ars": 360000,
+   "precio_ars": 510000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -579,7 +579,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_804417-MLA99940028515_112025-P.webp"
    ],
-   "precio_ars": 39699,
+   "precio_ars": 40399,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -633,7 +633,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
-   "precio_ars": 105150,
+   "precio_ars": 99999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -732,6 +732,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0044",
+   "nombre": "Mate San Lorenzo Camionero + Bombilla + Grabado Láser Negro San Lorenzo Ver 2",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Mates y bombillas",
+   "url_afiliado": "https://meli.la/19gkccH",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_670814-MLA79138176107_092024-P.webp"
+   ],
+   "precio_ars": 41990,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0048",
    "nombre": "Hidrolavadora Gamma Master Wash 2400 G2518AR 1900W",
    "categoria": "Herramientas y Jardín",
@@ -760,6 +778,24 @@
     "https://http2.mlstatic.com/D_NQ_NP_742018-MLA99896046071_112025-P.webp"
    ],
    "precio_ars": 38289,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0045",
+   "nombre": "Fernet Branca 750cc Gift Pack: Vaso Cerámica 500cc",
+   "categoria": "Bebidas",
+   "subcategoria": "Cervezas y destilados",
+   "url_afiliado": "https://meli.la/287zNNk",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_996568-MLA99450790078_112025-P.webp"
+   ],
+   "precio_ars": 70214,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -813,7 +849,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_858783-MLA99450297124_112025-P.webp"
    ],
-   "precio_ars": 99749,
+   "precio_ars": 91179,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1011,7 +1047,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_715678-MLU78765136521_082024-P.webp"
    ],
-   "precio_ars": 25900,
+   "precio_ars": 25999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
