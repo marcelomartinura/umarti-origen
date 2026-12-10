@@ -345,7 +345,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_904734-MLA107903032609_032026-P.webp"
    ],
-   "precio_ars": 9858,
+   "precio_ars": 9859,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -400,6 +400,24 @@
     "https://http2.mlstatic.com/D_NQ_NP_852618-MLA117527798083_092026-P.webp"
    ],
    "precio_ars": 235599,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0021",
+   "nombre": "Freidora de Aire Cuk By Gadnic Doble Canasto Antiadherente 9 Litros 2000W Panel Digital",
+   "categoria": "Hogar y Cocina",
+   "subcategoria": "Bazar y cocina",
+   "url_afiliado": "https://meli.la/24DSJNC",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_727475-MLA99948067195_112025-P.webp"
+   ],
+   "precio_ars": 165549,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -615,7 +633,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640980-MLA112498151866_062026-P.webp"
    ],
-   "precio_ars": 42999,
+   "precio_ars": 43569,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -633,7 +651,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
-   "precio_ars": 105150,
+   "precio_ars": 99999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -723,7 +741,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_846580-MLA99922821403_112025-P.webp"
    ],
-   "precio_ars": 10349,
+   "precio_ars": 9854,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -813,7 +831,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_700466-MLA99888116019_112025-P.webp"
    ],
-   "precio_ars": 7680,
+   "precio_ars": 7955,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -921,7 +939,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
    ],
-   "precio_ars": 5870,
+   "precio_ars": 4099,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -993,7 +1011,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_903095-MLA99966389721_112025-P.webp"
    ],
-   "precio_ars": 88999,
+   "precio_ars": 87038,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
