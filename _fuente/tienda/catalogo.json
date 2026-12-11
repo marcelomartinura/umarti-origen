@@ -381,7 +381,25 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_890141-MLA113708481777_062026-P.webp"
    ],
-   "precio_ars": 196000,
+   "precio_ars": 179475,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0019",
+   "nombre": "Bicicleta Mtb Overtech R29 Q3 Con Suspensión Tamaño Del Cuadro L Negro/rojo/blanco",
+   "categoria": "Deportes y aire libre",
+   "subcategoria": "Bicicletas",
+   "url_afiliado": "https://meli.la/1oXmPL6",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_852618-MLA117527798083_092026-P.webp"
+   ],
+   "precio_ars": 235599,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -507,7 +525,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_659021-MLA115072305965_072026-P.webp"
    ],
-   "precio_ars": 74999,
+   "precio_ars": 69529,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -525,7 +543,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_850162-MLA99382608602_112025-P.webp"
    ],
-   "precio_ars": 510000,
+   "precio_ars": 532999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -597,7 +615,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_742225-MLA103017789202_012026-P.webp"
    ],
-   "precio_ars": 84999,
+   "precio_ars": 52999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -831,7 +849,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_700466-MLA99888116019_112025-P.webp"
    ],
-   "precio_ars": 7955,
+   "precio_ars": 7680,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -849,7 +867,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_750355-MLA99944960089_112025-P.webp"
    ],
-   "precio_ars": 40128,
+   "precio_ars": 29999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -903,7 +921,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
    ],
-   "precio_ars": 168000,
+   "precio_ars": 165000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1065,7 +1083,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_715678-MLU78765136521_082024-P.webp"
    ],
-   "precio_ars": 26299,
+   "precio_ars": 23500,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
