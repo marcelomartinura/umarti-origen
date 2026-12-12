@@ -319,3 +319,4 @@ html.ver-en body { top: 0 !important; position: static !important; }
   .bp-txt { padding: 6px 22px 26px; }
   .bp-logos b { font-size: 0.8rem; } .bp-pro { height: 26px; }
 }
+.bp-sub mark { -webkit-box-decoration-break: clone; box-decoration-break: clone; } .bp-pro { height: 34px; }
