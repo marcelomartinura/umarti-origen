@@ -31,8 +31,8 @@ sys.path.insert(0, AQUI)
 from comun import RAIZ, SITIO  # noqa: E402
 
 # ---------- Medición ----------
-GTM_ID = "GTM-KZPJ7H9N"   # contenedor de Google Tag Manager
-GA4_ID = ""               # vacío: GA4 se configura dentro de GTM (no poner aquí, para no medir doble)
+GTM_ID = ""                # sin Tag Manager (decisión del 14/12)
+GA4_ID = "G-K9J68Y33HF"     # GA4 de Umarti Origen (cuenta Uranga Digital, flujo Origen Web)
 
 # Rutas privadas o de usuario: fuera del sitemap y bloqueadas en robots.txt.
 PRIVADAS = ["carrito/", "mi-cuenta/", "mi-tienda/", "mi-empresa/", "favoritos/", "panel/"]
