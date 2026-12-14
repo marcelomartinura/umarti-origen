@@ -43,3 +43,7 @@ for f in glob.glob(os.path.join(RAIZ, "**", "*.html"), recursive=True):
     if nuevo != open(f, encoding="utf-8").read():
         open(f, "w", encoding="utf-8").write(nuevo)
 print("ok: versiones de CSS y JS e íconos actualizados")
+
+# Al final de la construcción: etiqueta de Google Analytics 4, sitemap.xml y robots.txt.
+import runpy  # noqa: E402
+runpy.run_path(os.path.join(RAIZ, "_fuente", "seo_sitio.py"), run_name="__main__")

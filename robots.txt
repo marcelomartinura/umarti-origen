@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /carrito/
+Disallow: /mi-cuenta/
+Disallow: /mi-tienda/
+Disallow: /mi-empresa/
+Disallow: /favoritos/
+Disallow: /panel/
+
+Sitemap: https://umartiorigen.com/sitemap.xml

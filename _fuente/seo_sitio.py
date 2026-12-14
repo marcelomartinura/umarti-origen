@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""SEO del sitio: etiqueta de Google Analytics 4, sitemap.xml y robots.txt.
+
+Se corre al final de la construcción (lo llama versionar_assets.py, que ya está en el workflow
+"Actualizar sitio desde el Panel"), así que el sitemap y la etiqueta se mantienen solos.
+
+Uso:
+  python3 _fuente/seo_sitio.py            # inserta/actualiza GA4 y regenera sitemap.xml y robots.txt
+  python3 _fuente/seo_sitio.py --revisar  # además lista páginas sin <title>, meta description o canonical
+
+Google Analytics 4: el ID de medición está en un único lugar, GA4_ID (más abajo). Mientras sea el
+marcador "G-XXXXXXXXXX" la etiqueta se inserta igual, lista para reemplazar. Para activarla:
+cambiar GA4_ID por el ID real y correr este script (o esperar la próxima corrida del workflow).
+La etiqueta va entre los comentarios <!-- GA4 inicio --> y <!-- GA4 fin -->, así que correr el
+script varias veces no la duplica: la reemplaza.
+
+Sitemap: incluye las páginas públicas (sin noindex y fuera de las rutas privadas). La fecha
+<lastmod> de cada URL cambia solo cuando cambia el contenido de la página; el registro de huellas
+está en _fuente/sitemap_estado.json (no editar a mano).
+"""
+import datetime, glob, hashlib, json, os, re, subprocess, sys
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)
+from comun import RAIZ, SITIO  # noqa: E402
+
+# ---------- Google Analytics 4: reemplazar por el ID de medición real ----------
+GA4_ID = "G-XXXXXXXXXX"
+
+# Rutas privadas o de usuario: fuera del sitemap y bloqueadas en robots.txt.
+PRIVADAS = ["carrito/", "mi-cuenta/", "mi-tienda/", "mi-empresa/", "favoritos/", "panel/"]
+# Páginas sin la etiqueta de Analytics (el Panel de administración, para no medir visitas internas).
+SIN_GA4 = ["panel/"]
+
+ESTADO = os.path.join(AQUI, "sitemap_estado.json")
+INI, FIN = "<!-- GA4 inicio -->", "<!-- GA4 fin -->"
+BLOQUE_RE = re.compile(r"\n?[ \t]*" + re.escape(INI) + r".*?" + re.escape(FIN), re.S)
+
+
+def paginas():
+    """Rutas relativas (con / final) de todas las páginas index.html del sitio."""
+    out = []
+    for f in glob.glob(os.path.join(RAIZ, "**", "index.html"), recursive=True):
+        rel = os.path.relpath(f, RAIZ).replace(os.sep, "/")
+        if rel.startswith(("_fuente/", ".git/", ".github/")):
+            continue
+        out.append((rel[: -len("index.html")], f))
+    return sorted(out)
+
+
+def es_privada(ruta):
+    return any(ruta.startswith(p) for p in PRIVADAS)
+
+
+def bloque_ga4():
+    return (f'\n  {INI}\n'
+            f'  <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>\n'
+            f'  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
+            f"gtag('js',new Date());gtag('config','{GA4_ID}');</script>\n"
+            f'  {FIN}')
+
+
+def poner_ga4(ruta, txt):
+    sin = BLOQUE_RE.sub("", txt)
+    if any(ruta.startswith(p) for p in SIN_GA4):
+        return sin
+    # Lo más arriba posible del <head>, como recomienda Google (después de charset y viewport).
+    m = re.search(r'<meta name="viewport"[^>]*>', sin) or re.search(r"<meta charset[^>]*>", sin)
+    if m:
+        return sin[: m.end()] + bloque_ga4() + sin[m.end():]
+    m = re.search(r"<head[^>]*>", sin)
+    return sin[: m.end()] + bloque_ga4() + sin[m.end():] if m else sin
+
+
+def huella(txt):
+    """Huella del contenido, sin lo que cambia sin que cambie la página (versiones de assets y GA4)."""
+    t = BLOQUE_RE.sub("", txt)
+    t = re.sub(r"\?v=[0-9a-f]+", "", t)
+    return hashlib.md5(t.encode("utf-8")).hexdigest()
+
+
+def fecha_git(f):
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", f], cwd=RAIZ,
+                             capture_output=True, text=True, timeout=20).stdout.strip()
+        return out or None
+    except Exception:
+        return None
+
+
+def indexable(txt):
+    m = re.search(r'<meta name="robots" content="([^"]*)"', txt)
+    if m and "noindex" in m.group(1):
+        return False
+    return "location.replace(" not in txt  # páginas que solo redirigen
+
+
+def main():
+    hoy = datetime.date.today().isoformat()
+    try:
+        estado = json.load(open(ESTADO, encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        estado = {}
+    nuevo_estado, urls, faltan = {}, [], {"title": [], "description": [], "canonical": []}
+
+    for ruta, f in paginas():
+        txt = open(f, encoding="utf-8").read()
+        nuevo = poner_ga4(ruta, txt)
+        if nuevo != txt:
+            open(f, "w", encoding="utf-8").write(nuevo)
+        if not re.search(r"<title>[^<]+</title>", nuevo):
+            faltan["title"].append(ruta)
+        if not re.search(r'<meta name="description" content="[^"]+"', nuevo):
+            faltan["description"].append(ruta)
+        if not re.search(r'<link rel="canonical" href="[^"]+"', nuevo):
+            faltan["canonical"].append(ruta)
+        if es_privada(ruta) or not indexable(nuevo):
+            continue
+        h = huella(nuevo)
+        previo = estado.get(ruta)
+        if previo and previo["huella"] == h:
+            fecha = previo["fecha"]
+        elif previo:
+            fecha = hoy
+        else:
+            fecha = fecha_git(f) or hoy
+        nuevo_estado[ruta] = {"huella": h, "fecha": fecha}
+        urls.append((f"{SITIO}/{ruta}", fecha))
+
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc, fecha in urls:
+        xml.append(f"  <url><loc>{loc}</loc><lastmod>{fecha}</lastmod></url>")
+    xml.append("</urlset>\n")
+    open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(xml))
+
+    robots = ["User-agent: *", "Allow: /"] + [f"Disallow: /{p}" for p in PRIVADAS] + ["", f"Sitemap: {SITIO}/sitemap.xml", ""]
+    open(os.path.join(RAIZ, "robots.txt"), "w", encoding="utf-8").write("\n".join(robots))
+
+    if nuevo_estado != estado:
+        with open(ESTADO, "w", encoding="utf-8") as fh:
+            json.dump(nuevo_estado, fh, ensure_ascii=False, indent=1, sort_keys=True)
+            fh.write("\n")
+
+    print(f"ok: GA4 ({GA4_ID}), sitemap.xml ({len(urls)} URLs) y robots.txt")
+    if "--revisar" in sys.argv:
+        for k, lista in faltan.items():
+            print(f"\nSin {k}: {len(lista)}")
+            for r in lista:
+                print("  /" + r)
+
+
+if __name__ == "__main__":
+    main()
