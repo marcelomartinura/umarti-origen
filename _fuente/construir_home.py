@@ -295,6 +295,7 @@ def main():
         s = re.sub(r'(<link rel="stylesheet" href="assets/css/umarti\.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="assets/css/home.css">', s, count=1)
     if "assets/js/home.js" not in s:
         s = re.sub(r'(<script src="assets/js/header\.js[^"]*"></script>)', r'\1\n  <script src="assets/js/home.js"></script>', s, count=1)
+    s = comun.carrito_header(s)  # ícono del carrito según comun.VENTA_PROPIA_ACTIVA
     open(INDEX, "w", encoding="utf-8").write(s)
     print("ok portada")
 

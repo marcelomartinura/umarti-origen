@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- GA4 inicio -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
-  <!-- GA4 fin -->
+  <!-- GTM inicio -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KZPJ7H9N');</script>
+  <!-- GTM fin -->
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../assets/img/marca/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/img/marca/apple-touch-icon.png">
@@ -25,6 +28,10 @@
   <link rel="stylesheet" href="../assets/css/tienda.css?v=a873d1f1">
 </head>
 <body data-en>
+  <!-- GTM noscript inicio -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZPJ7H9N"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- GTM noscript fin -->
 
   <header class="site-header" id="site-header">
     <!-- Fila superior -->
@@ -47,11 +54,11 @@
           <span>Favoritos</span>
           <b class="badge" id="fav-count" hidden>0</b>
         </a>
-        <a href="../carrito/" class="icon-link" aria-label="Carrito">
+        <!-- carrito oculto (VENTA_PROPIA_ACTIVA): <a href="../carrito/" class="icon-link" aria-label="Carrito">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
           <span>Carrito</span>
           <b class="badge" id="cart-count" hidden>0</b>
-        </a>
+        </a> -->
       </div>
     </div>
 
@@ -139,7 +146,7 @@
       <div class="wrap-wide">
         <a class="ts-marca" href="../international-shop/"><span class="is-globo"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><span><b>International Shop</b><small>Umarti Origen</small></span></a>
         <nav class="ts-nav" aria-label="International Shop"><a href="../international-shop/" aria-current="page">International Shop</a><a href="../argentina/tienda/">Tienda Argentina</a><a href="../international-shop/envios/">Envíos internacionales</a><a href="../viajes/">Guía de viajes</a></nav>
-        <a class="ts-seguro" href="../legal/arrepentimiento/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Comprá seguro</a>
+        <a class="ts-seguro" href="../legal/arrepentimiento/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Cómo comprar</a>
       </div>
     </div>
     <div class="wrap">
@@ -220,8 +227,8 @@
           <a class="info" href="../argentina/tienda/mate-de-vidrio-forrado-de-simil-cuero-con-guarda-pampa/">
             <span class="kick">Mates y bombillas</span>
             <h3>Mate de vidrio forrado de simil cuero con Guarda Pampa</h3>
-            <span class="price">US$ 12<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <article class="prod-card" data-cat="Café, Té y Mate" data-sub="Mates y bombillas" data-origen="Argentina" data-precio="10" data-nombre="Mate de acero esmaltado blanco con asas" data-n="6">
@@ -229,8 +236,8 @@
           <a class="info" href="../argentina/tienda/mate-de-acero-esmaltado-blanco-con-asas/">
             <span class="kick">Mates y bombillas</span>
             <h3>Mate de acero esmaltado blanco con asas</h3>
-            <span class="price">US$ 10<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <article class="prod-card" data-cat="Café, Té y Mate" data-sub="Mates y bombillas" data-origen="Argentina" data-precio="10" data-nombre="Mate forrado en símil cuero croco" data-n="7">
@@ -238,8 +245,8 @@
           <a class="info" href="../argentina/tienda/mate-forrado-en-simil-cuero-croco/">
             <span class="kick">Mates y bombillas</span>
             <h3>Mate forrado en símil cuero croco</h3>
-            <span class="price">US$ 10<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <article class="prod-card" data-cat="Café, Té y Mate" data-sub="Mates y bombillas" data-origen="Argentina" data-precio="10" data-nombre="Mate enlozado blanco con dos asas" data-n="8">
@@ -247,8 +254,8 @@
           <a class="info" href="../argentina/tienda/mate-enlozado-blanco-con-dos-asas/">
             <span class="kick">Mates y bombillas</span>
             <h3>Mate enlozado blanco con dos asas</h3>
-            <span class="price">US$ 10<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <article class="prod-card" data-cat="Café, Té y Mate" data-sub="Mates y bombillas" data-origen="Argentina" data-precio="10" data-nombre="Mate y bombilla de bambú" data-n="9">
@@ -256,8 +263,8 @@
           <a class="info" href="../argentina/tienda/set-de-mate-y-bombilla-de-bambu/">
             <span class="kick">Mates y bombillas</span>
             <h3>Mate y bombilla de bambú</h3>
-            <span class="price">US$ 10<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <article class="prod-card" data-cat="Café, Té y Mate" data-sub="Mates y bombillas" data-origen="Argentina" data-precio="9.9" data-nombre="Mate de madera torneado con pie" data-n="11">
@@ -265,8 +272,8 @@
           <a class="info" href="../argentina/tienda/mate-de-madera-torneado-con-pie/">
             <span class="kick">Mates y bombillas</span>
             <h3>Mate de madera torneado con pie</h3>
-            <span class="price">US$ 9,90<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <article class="prod-card" data-cat="Café, Té y Mate" data-sub="Mates y bombillas" data-origen="Argentina" data-precio="10" data-nombre="Mate amarillo de plástico con medalla Árbol de la Vida" data-n="12">
@@ -274,8 +281,8 @@
           <a class="info" href="../argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/">
             <span class="kick">Mates y bombillas</span>
             <h3>Mate amarillo de plástico con medalla Árbol de la Vida</h3>
-            <span class="price">US$ 10<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <article class="prod-card" data-cat="Café, Té y Mate" data-sub="Mates y bombillas" data-origen="Argentina" data-precio="9.81" data-nombre="Bombilla de acero inoxidable con filtro cilíndrico" data-n="13">
@@ -283,8 +290,8 @@
           <a class="info" href="../argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/">
             <span class="kick">Mates y bombillas</span>
             <h3>Bombilla de acero inoxidable con filtro cilíndrico</h3>
-            <span class="price">US$ 9,81<small>USD</small></span>
-            <span class="envio origen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Origen: <b>Argentina</b> · Envío internacional</span></span>
+            <span class="price">Próximamente</span>
+            
           </a>
         </article>
         <p class="shop-empty" id="shop-empty">No hay productos en ese rango de precio.</p>

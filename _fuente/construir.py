@@ -200,13 +200,17 @@ def crumbs(actual, pre="../", medio=None):
 
 
 def page(body_class, kind, title, desc, og_title, main, faqs, faq_title, dialogs, scripts, pre="../"):
+    # Las páginas que muestran datos de ejemplo (aviso "Prototipo" o "datos de ejemplo") no se indexan
+    # hasta que tengan contenido real; cuando se quita el aviso, pasan solas a indexables y al sitemap.
+    ejemplo = "<b>Prototipo.</b>" in main or "datos de ejemplo" in main
+    robots = '\n  <!-- Contenido de ejemplo: se indexa cuando haya publicaciones reales -->\n  <meta name="robots" content="noindex">' if ejemplo else ""
     return f'''<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
-  <meta name="description" content="{esc(desc)}">
+  <meta name="description" content="{esc(desc)}">{robots}
   <meta property="og:type" content="website">
   <meta property="og:title" content="{esc(og_title)}">
   <meta property="og:description" content="{esc(desc)}">
