@@ -207,8 +207,6 @@ def page(body_class, kind, title, desc, og_title, main, faqs, faq_title, dialogs
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
-  <!-- Prototipo con datos de ejemplo: quitar esta línea cuando haya publicaciones reales -->
-  <meta name="robots" content="noindex">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{esc(og_title)}">
   <meta property="og:description" content="{esc(desc)}">

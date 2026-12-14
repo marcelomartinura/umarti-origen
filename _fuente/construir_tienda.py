@@ -635,7 +635,7 @@ def pagina_envio(e, envios, productos):
     </div>'''
     main = (barra_intl(d) if e["slug"] == "internacional" else barra_tienda(d, "envios", e["zona"])) + main
     return page(d, f"{titulo}: condiciones | Umarti Origen", f"Plazos, costos, seguimiento y cambios de los {titulo.lower()} de Umarti Origen.",
-                main, ["blog", "viajes", "tienda"], noindex=borrador, en=e["slug"] == "internacional")
+                main, ["blog", "viajes", "tienda"], en=e["slug"] == "internacional")  # indexable desde el lanzamiento (15/12/2026)
 
 
 BANDERA = {
@@ -907,8 +907,7 @@ def indice_envios(envios):
       <div style="height:88px"></div>
     </div>'''
     main = barra_tienda(d, "envios") + main
-    return page(d, "Envíos | Umarti Origen", "Condiciones de envío de Umarti Origen para Argentina e internacional.", main, ["blog", "viajes", "tienda"],
-                noindex=all(e.get("estado") != "Publicado" for e in envios))
+    return page(d, "Envíos | Umarti Origen", "Condiciones de envío de Umarti Origen para Argentina e internacional.", main, ["blog", "viajes", "tienda"])  # indexable desde el lanzamiento (15/12/2026)
 
 
 def pagina_favoritos():

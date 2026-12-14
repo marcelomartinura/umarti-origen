@@ -98,6 +98,10 @@ def banner_profesionales(prefijo, ubicacion, compacto=False):
       </aside>'''
 
 
+# Correo de contacto público del sitio (legales, /contacto/ y Quiénes somos). Un único lugar para cambiarlo.
+# Hay que crear esta casilla en Hostinger antes de publicar.
+CONTACTO_EMAIL = "contacto@umartiorigen.com"
+
 FACEBOOK = "https://www.facebook.com/umartiorigen"
 REDES = f'''
         <div class="foot-redes"><span>Seguinos</span>
@@ -109,7 +113,7 @@ def footer(prefijo, tienda=False):
     """tienda=True agrega el botón de arrepentimiento y el link a Defensa del Consumidor (solo en las páginas de la Tienda)."""
     consumo = f'''
       <div class="foot-consumo">
-        <a class="btn-arrep" href="{prefijo}legal/arrepentimiento/">Botón de arrepentimiento</a>
+        <a class="btn-arrep" href="{prefijo}legal/arrepentimiento/">Compras y arrepentimiento</a>
         <a class="def-cons" href="{DEFENSA_CONSUMIDOR}" target="_blank" rel="noopener">Defensa de las y los Consumidores. Para reclamos <b>ingrese aquí</b></a>
       </div>''' if tienda else ""
     return f'''  <footer>
@@ -122,7 +126,10 @@ def footer(prefijo, tienda=False):
     </div>
     <div class="wrap foot-legal">
       <nav aria-label="Información legal">
-        <a href="{prefijo}legal/terminos/">Términos y Privacidad</a>
+        <a href="{prefijo}quienes-somos/">Quiénes somos</a>
+        <a href="{prefijo}contacto/">Contacto</a>
+        <a href="{prefijo}legal/terminos/">Términos</a>
+        <a href="{prefijo}legal/privacidad/">Privacidad</a>
         <a href="{prefijo}legal/cookies/">Cookies</a>
         <a href="{prefijo}envios/">Envíos</a>
         <span class="foot-copy">© 2026 Umarti · <a href="{prefijo}publicidad/">Anunciá en Umarti</a></span>

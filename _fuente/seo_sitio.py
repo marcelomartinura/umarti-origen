@@ -5,7 +5,7 @@ Se corre al final de la construcción (lo llama versionar_assets.py, que ya est�
 "Actualizar sitio desde el Panel"), así que el sitemap y la etiqueta se mantienen solos.
 
 Uso:
-  python3 _fuente/seo_sitio.py            # inserta/actualiza GA4 y regenera sitemap.xml y robots.txt
+  python3 _fuente/seo_sitio.py            # inserta/actualiza GA4 y canonical, y regenera sitemap.xml y robots.txt
   python3 _fuente/seo_sitio.py --revisar  # además lista páginas sin <title>, meta description o canonical
 
 Google Analytics 4: el ID de medición está en un único lugar, GA4_ID (más abajo). Mientras sea el
@@ -13,6 +13,9 @@ marcador "G-XXXXXXXXXX" la etiqueta se inserta igual, lista para reemplazar. Par
 cambiar GA4_ID por el ID real y correr este script (o esperar la próxima corrida del workflow).
 La etiqueta va entre los comentarios <!-- GA4 inicio --> y <!-- GA4 fin -->, así que correr el
 script varias veces no la duplica: la reemplaza.
+
+Canonical: cada página lleva <link rel="canonical" href="https://umartiorigen.com/<ruta>/">, salvo las
+que ya traen uno propio (las redirecciones). Idempotente.
 
 Sitemap: incluye las páginas públicas (sin noindex y fuera de las rutas privadas). La fecha
 <lastmod> de cada URL cambia solo cuando cambia el contenido de la página; el registro de huellas
@@ -72,6 +75,20 @@ def poner_ga4(ruta, txt):
     return sin[: m.end()] + bloque_ga4() + sin[m.end():] if m else sin
 
 
+CANON_RE = re.compile(r'\n?[ \t]*<link rel="canonical" href="' + re.escape(SITIO) + r'/[^"]*">')
+
+
+def poner_canonical(ruta, txt):
+    """Agrega (o actualiza) <link rel="canonical"> con la URL absoluta de la página.
+    No toca las páginas que ya traen su propio canonical (por ejemplo, las redirecciones)."""
+    sin = CANON_RE.sub("", txt)
+    if 'rel="canonical"' in sin:
+        return sin
+    linea = f'\n  <link rel="canonical" href="{SITIO}/{ruta}">'
+    m = re.search(r'<meta name="description"[^>]*>', sin) or re.search(r"</title>", sin)
+    return sin[: m.end()] + linea + sin[m.end():] if m else sin
+
+
 def huella(txt):
     """Huella del contenido, sin lo que cambia sin que cambie la página (versiones de assets y GA4)."""
     t = BLOQUE_RE.sub("", txt)
@@ -105,7 +122,7 @@ def main():
 
     for ruta, f in paginas():
         txt = open(f, encoding="utf-8").read()
-        nuevo = poner_ga4(ruta, txt)
+        nuevo = poner_canonical(ruta, poner_ga4(ruta, txt))
         if nuevo != txt:
             open(f, "w", encoding="utf-8").write(nuevo)
         if not re.search(r"<title>[^<]+</title>", nuevo):
