@@ -1,52 +1,48 @@
 #!/usr/bin/env python3
-"""Genera las páginas legales: términos, privacidad, cookies y botón de arrepentimiento.
+"""Genera las páginas legales (términos, privacidad, cookies, arrepentimiento) y las páginas
+institucionales Quiénes somos (/quienes-somos/) y Contacto (/contacto/).
 
 Uso:  python3 _fuente/construir_legal.py
 
-IMPORTANTE: son borradores de trabajo. Completá DATOS con la información del titular del sitio
-y hacé revisar los textos por un abogado antes de publicar. Mientras falte algún dato,
-las páginas muestran un aviso de borrador.
+Modo "portal" (decisión del 14/12/2026): Umarti Origen es un portal de contenidos con enlaces de
+afiliados y publicidad, sin venta propia por ahora. El titular figura como "Umarti Origen" y el
+contacto es el correo de comun.CONTACTO_EMAIL (un único lugar para cambiarlo). No se publican
+datos personales del responsable. Si se habilita la venta directa, hay que volver a agregar los
+datos del titular y las condiciones de venta, y hacer revisar los textos por un abogado.
 """
 import html, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import comun  # noqa: E402
-from comun import escribir, DEFENSA_CONSUMIDOR  # noqa: E402
+from comun import escribir, DEFENSA_CONSUMIDOR, CONTACTO_EMAIL  # noqa: E402
 
 esc = html.escape
 
-# ---------- datos del titular: completar ----------
 DATOS = {
     "marca": "Umarti Origen",
-    "razon_social": "",      # nombre de la persona o empresa titular
-    "id_fiscal": "",         # CUIT (Argentina) o RFC (México)
-    "domicilio": "",         # domicilio legal
-    "email": "",             # correo para consultas legales y de privacidad
-    "telefono": "",          # opcional
     "jurisdiccion": "los tribunales ordinarios de la Ciudad Autónoma de Buenos Aires, República Argentina",
-    "actualizado": "2026-10-21",
+    "actualizado": "2026-12-14",
 }
-FALTAN = [k for k in ("razon_social", "id_fiscal", "domicilio", "email") if not DATOS[k]]
-NOMBRES = {"razon_social": "nombre o razón social del titular", "id_fiscal": "CUIT o RFC", "domicilio": "domicilio legal", "email": "correo de contacto"}
 
 
-def d(k):
-    if DATOS[k]:
-        return esc(DATOS[k])
-    return f'<mark class="falta">[completar: {NOMBRES.get(k, k)}]</mark>'
+def correo():
+    return f'<a href="mailto:{esc(CONTACTO_EMAIL)}">{esc(CONTACTO_EMAIL)}</a>'
 
 
-def page(slug, titulo, desc, cuerpo, toc):
-    pre = "../../"
-    aviso = ""
-    if FALTAN:
-        aviso = ('      <div class="draft-banner"><strong>Borrador legal.</strong> Faltan datos del titular ('
-                 + ", ".join(NOMBRES[k] for k in FALTAN)
-                 + '). Completalos y hacé revisar el texto por un abogado antes de publicar el sitio.</div>\n')
+LEGALES = [("terminos", "Términos y condiciones"), ("privacidad", "Política de privacidad"), ("cookies", "Política de cookies"), ("arrepentimiento", "Compras y arrepentimiento")]
+INSTITUCIONAL = [("quienes-somos", "Quiénes somos"), ("contacto", "Contacto")]
+
+
+def page(slug, titulo, desc, cuerpo, toc, seccion="legal"):
+    """seccion="legal" -> /legal/<slug>/ ; seccion="inst" -> /<slug>/"""
+    pre = "../../" if seccion == "legal" else "../"
     indice = "".join(f'<li><a href="#{a}">{esc(t)}</a></li>' for a, t in toc)
-    otras = [("terminos", "Términos y condiciones"), ("privacidad", "Política de privacidad"), ("cookies", "Política de cookies"), ("arrepentimiento", "Botón de arrepentimiento")]
-    nav = "".join(f'<li><a href="../{s}/"{" aria-current=\"page\"" if s == slug else ""}>{t}</a></li>' for s, t in otras)
+    leg = "".join(f'<li><a href="{pre}legal/{s}/"{" aria-current=\"page\"" if s == slug else ""}>{t}</a></li>' for s, t in LEGALES)
+    ins = "".join(f'<li><a href="{pre}{s}/"{" aria-current=\"page\"" if s == slug else ""}>{t}</a></li>' for s, t in INSTITUCIONAL)
+    miga = '<li>Legal</li>' if seccion == "legal" else ""
+    eyebrow = "Información legal" if seccion == "legal" else "Umarti Origen"
+    fecha = f'\n        <p class="muted">Última actualización: {comun.fecha_larga(DATOS["actualizado"])}</p>' if seccion == "legal" else ""
     return f'''<!doctype html>
 <html lang="es">
 <head>
@@ -65,11 +61,10 @@ def page(slug, titulo, desc, cuerpo, toc):
 
   <main>
     <div class="wrap">
-      <nav class="crumbs" aria-label="Ubicación"><ol><li><a href="{pre}">Inicio</a></li><li>Legal</li><li aria-current="page">{esc(titulo)}</li></ol></nav>
-{aviso}      <header class="lg-head">
-        <span class="eyebrow">Información legal</span>
-        <h1>{esc(titulo)}</h1>
-        <p class="muted">Última actualización: {comun.fecha_larga(DATOS["actualizado"])}</p>
+      <nav class="crumbs" aria-label="Ubicación"><ol><li><a href="{pre}">Inicio</a></li>{miga}<li aria-current="page">{esc(titulo)}</li></ol></nav>
+      <header class="lg-head">
+        <span class="eyebrow">{eyebrow}</span>
+        <h1>{esc(titulo)}</h1>{fecha}
       </header>
       <div class="lg-layout">
         <article class="prose lg-prose">
@@ -77,7 +72,8 @@ def page(slug, titulo, desc, cuerpo, toc):
         </article>
         <aside class="lg-side">
           {f'<div class="box toc"><h2>En esta página</h2><ol>{indice}</ol></div>' if toc else ''}
-          <div class="box"><h2>Legal</h2><ul class="mini-list">{nav}</ul></div>
+          <div class="box"><h2>Umarti Origen</h2><ul class="mini-list">{ins}</ul></div>
+          <div class="box"><h2>Legal</h2><ul class="mini-list">{leg}</ul></div>
         </aside>
       </div>
     </div>
@@ -85,8 +81,7 @@ def page(slug, titulo, desc, cuerpo, toc):
 
 {comun.footer(pre)}
 
-  <script src="{pre}assets/js/header.js"></script>{'''
-  <script src="../../assets/js/legal.js"></script>''' if slug == "arrepentimiento" else ""}
+  <script src="{pre}assets/js/header.js"></script>
 </body>
 </html>
 '''
@@ -101,118 +96,140 @@ def secciones(items):
 # ---------- Términos y condiciones ----------
 def terminos():
     s, toc = secciones([
-        ("titular", "Quiénes somos", f'''          <p>Este sitio, <b>{esc(DATOS["marca"])}</b>, es operado por {d("razon_social")}, {d("id_fiscal")}, con domicilio en {d("domicilio")}. Para cualquier consulta podés escribirnos a {d("email")}.</p>
+        ("titular", "Quiénes somos", f'''          <p><b>{esc(DATOS["marca"])}</b> es un portal informativo sobre productos, servicios y destinos con origen, con foco en Argentina y la región. Publicamos notas, guías, herramientas y recomendaciones de productos y viajes. Para cualquier consulta podés escribirnos a {correo()}.</p>
           <p>Al usar el sitio aceptás estos términos. Si no estás de acuerdo con ellos, te pedimos que no lo uses.</p>'''),
         ("servicios", "Qué ofrece el sitio", '''          <ul>
-            <li><b>Tienda:</b> venta de productos propios y de vendedores aliados, en el mercado local y en International Shop.</li>
-            <li><b>Hub de Oportunidades:</b> un espacio para publicar y buscar productos y servicios de comercio exterior, con una Mesa de negociación.</li>
+            <li><b>Contenido informativo:</b> notas del blog, guías de viaje, recursos y calculadoras de uso libre y gratuito.</li>
+            <li><b>Recomendaciones de productos:</b> selecciones de productos que se compran en tiendas de terceros, a través de enlaces.</li>
+            <li><b>Hub de Oportunidades:</b> un espacio para publicar y buscar productos y servicios de comercio exterior.</li>
             <li><b>Cuponera:</b> descuentos de comercios aliados.</li>
-            <li><b>Blog, Viajes y Recursos digitales:</b> contenido y herramientas de uso libre y gratuito.</li>
           </ul>'''),
-        ("compras", "Compras en la Tienda", '''          <ul>
-            <li><b>Precios:</b> los precios se muestran en la moneda de cada tienda e incluyen los impuestos que correspondan, salvo que se indique lo contrario. El costo de envío se informa antes de confirmar la compra.</li>
-            <li><b>Disponibilidad:</b> las ventas están sujetas al stock disponible. Si un producto no está disponible después de tu compra, te avisamos y te devolvemos el dinero.</li>
-            <li><b>Pago:</b> los pagos se procesan a través de plataformas de pago de terceros. No guardamos los datos de tu tarjeta.</li>
-            <li><b>Envíos:</b> los plazos, costos y condiciones de cada zona están en la sección <a href="../../envios/">Envíos</a>.</li>
-            <li><b>Productos de vendedores aliados:</b> cuando un producto lo vende un tercero, el nombre del vendedor figura en la página del producto. El vendedor es responsable del producto, de su descripción y de su garantía.</li>
-          </ul>'''),
-        ("arrepentimiento", "Derecho de arrepentimiento y devoluciones", f'''          <p>Si compraste a distancia (por internet), tenés derecho a arrepentirte de la compra dentro de los <b>10 días corridos</b> desde que recibiste el producto o desde que se celebró el contrato, lo último que ocurra, sin tener que dar explicaciones y sin costo, según el artículo 34 de la Ley 24.240 de Defensa del Consumidor y el artículo 1110 del Código Civil y Comercial de la Nación.</p>
-          <p>Podés hacerlo desde el <a href="../arrepentimiento/">Botón de arrepentimiento</a>, sin necesidad de registrarte. Dentro de las 24 horas te enviamos un código de identificación de tu solicitud. El producto tiene que estar en las mismas condiciones en que lo recibiste. Los gastos de devolución corren por nuestra cuenta.</p>'''),
-        ("garantia", "Garantía", '''          <p>Los productos nuevos tienen la garantía legal que establece la Ley 24.240 de Defensa del Consumidor. Si un producto llega dañado o con defectos, escribinos y lo resolvemos con un cambio, una reparación o la devolución del dinero.</p>'''),
-        ("hub", "Hub de Oportunidades y Mesa de negociación", '''          <p>En el Hub, Umarti Origen pone en contacto a compradores y vendedores. Salvo que se acuerde lo contrario por escrito, no somos parte de las operaciones que surjan de ese contacto, no garantizamos su resultado y no intervenimos en los pagos. Cada parte es responsable de verificar a su contraparte, la mercadería, los permisos y las condiciones de la operación.</p>
-          <p>Quien publica una oferta o una búsqueda declara que la información es verdadera y que tiene derecho a ofrecerla.</p>'''),
-        ("cupones", "Cupones", '''          <p>Cada cupón tiene sus condiciones y su fecha de vencimiento, que figuran en el propio cupón. El comercio que lo ofrece es el responsable de respetarlo. Umarti Origen no responde por cambios o cancelaciones que el comercio haga sin aviso, aunque vamos a intervenir para ayudarte si eso pasa.</p>'''),
-        ("herramientas", "Contenido y herramientas", '''          <p>Las notas, guías y calculadoras son informativas y de referencia. No reemplazan el asesoramiento de un profesional (contador, despachante de aduana, abogado). Las cotizaciones de monedas provienen de fuentes externas y pueden diferir de las de tu banco.</p>'''),
-        ("afiliados", "Publicidad y enlaces de afiliados", '''          <p>El sitio puede mostrar avisos publicitarios y enlaces de afiliados. Algunos productos de la Tienda se compran en tiendas externas, como Amazon México, Mercado Libre y AliExpress: los reconocés porque el botón dice "Ver en" y el nombre de esa tienda, y te lleva a su sitio. En esos casos la venta, el pago, el envío, las devoluciones y la garantía están a cargo de esa tienda, con sus propias condiciones.</p>
-          <p>Si comprás a través de esos enlaces, podemos recibir una comisión, sin costo adicional para vos. Como Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>'''),
-        ("propiedad", "Propiedad intelectual", '''          <p>Los textos, fotos, logos, diseños y herramientas del sitio pertenecen a Umarti Origen o a sus autores, y están protegidos por las leyes de propiedad intelectual. Podés compartir enlaces a nuestras páginas, pero no copiar el contenido sin autorización.</p>'''),
+        ("compras", "Compras en sitios de terceros", '''          <p>Por ahora Umarti Origen <b>no vende productos de forma directa</b>. Cuando un producto o servicio te interesa, el botón te lleva al sitio de la tienda o plataforma que lo vende (por ejemplo Mercado Libre, Amazon o plataformas de viaje). La compra, el precio, el pago, el envío, las devoluciones, el derecho de arrepentimiento y la garantía quedan a cargo de ese vendedor, con sus propias condiciones. Te recomendamos leerlas antes de comprar.</p>
+          <p>Los precios, la disponibilidad y las características que mostramos son orientativos y pueden cambiar sin aviso en el sitio del vendedor, que es el que vale.</p>'''),
+        ("afiliados", "Enlaces de afiliados y publicidad", '''          <p>Algunos enlaces del sitio son <b>enlaces de afiliados</b>: si comprás a través de ellos, podemos recibir una comisión, sin costo adicional para vos. Esto no cambia el precio que pagás. Como Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+          <p>El sitio también puede mostrar <b>avisos publicitarios</b>, propios o de redes como Google AdSense. Los avisos se identifican como tales y no son recomendaciones de Umarti Origen.</p>'''),
+        ("terceros", "Enlaces a sitios de terceros", '''          <p>El sitio incluye enlaces a sitios que no controlamos. No somos responsables de su contenido, de sus políticas de privacidad ni de los productos o servicios que ofrecen. Al entrar a esos sitios se aplican sus propios términos.</p>'''),
+        ("hub", "Hub de Oportunidades", '''          <p>En el Hub, Umarti Origen facilita el contacto entre compradores y vendedores. No somos parte de las operaciones que surjan de ese contacto, no garantizamos su resultado y no intervenimos en los pagos. Cada parte es responsable de verificar a su contraparte, la mercadería, los permisos y las condiciones de la operación. Quien publica una oferta o una búsqueda declara que la información es verdadera y que tiene derecho a ofrecerla.</p>'''),
+        ("cupones", "Cupones", '''          <p>Cada cupón tiene sus condiciones y su fecha de vencimiento, que figuran en el propio cupón. El comercio que lo ofrece es el responsable de respetarlo.</p>'''),
+        ("herramientas", "Carácter informativo del contenido", '''          <p>Las notas, guías y calculadoras son informativas y de referencia. No reemplazan el asesoramiento de un profesional (contador, despachante de aduana, abogado, médico). Las cotizaciones de monedas y otros datos provienen de fuentes externas y pueden diferir de los oficiales o de los de tu banco.</p>'''),
+        ("propiedad", "Propiedad intelectual", '''          <p>Los textos, fotos, logos, diseños y herramientas del sitio pertenecen a Umarti Origen o a sus autores, y están protegidos por las leyes de propiedad intelectual. Podés compartir enlaces a nuestras páginas, pero no copiar el contenido sin autorización. Las marcas de terceros mencionadas pertenecen a sus titulares.</p>'''),
         ("responsabilidad", "Uso del sitio", '''          <p>Te comprometés a usar el sitio de buena fe: no publicar información falsa, no intentar acceder a áreas restringidas y no usarlo para actividades ilegales. Podemos dar de baja publicaciones que no cumplan estos términos.</p>
           <p>Hacemos lo posible para que el sitio funcione sin interrupciones y con información correcta, pero puede haber errores o demoras. Los corregimos apenas los detectamos.</p>'''),
-        ("cambios", "Cambios en estos términos", '''          <p>Podemos actualizar estos términos. La fecha de la última actualización figura arriba. Los cambios no afectan a las compras ya realizadas.</p>'''),
-        ("ley", "Ley aplicable y reclamos", f'''          <p>Estos términos se rigen por las leyes de la República Argentina. Para cualquier controversia son competentes {esc(DATOS["jurisdiccion"])}, sin perjuicio de los derechos que te otorga la ley de defensa del consumidor de elegir el tribunal de tu domicilio.</p>
-          <p>Si tenés un reclamo, escribinos primero a {d("email")}. También podés iniciarlo en la <a href="{DEFENSA_CONSUMIDOR}" target="_blank" rel="noopener">Ventanilla Única Federal de Defensa de las y los Consumidores</a>.</p>'''),
+        ("cambios", "Cambios en estos términos", '''          <p>Podemos actualizar estos términos. La fecha de la última actualización figura arriba.</p>'''),
+        ("ley", "Ley aplicable y consultas", f'''          <p>Estos términos se rigen por las leyes de la República Argentina. Para cualquier controversia son competentes {esc(DATOS["jurisdiccion"])}, sin perjuicio de los derechos que la ley de defensa del consumidor te reconozca.</p>
+          <p>Si tenés una consulta o un reclamo sobre el sitio, escribinos a {correo()}.</p>'''),
     ])
-    return page("terminos", "Términos y condiciones", "Condiciones de uso del sitio, compras, devoluciones, arrepentimiento, Hub de Oportunidades y cupones de Umarti Origen.", s, toc)
+    return page("terminos", "Términos y condiciones", "Condiciones de uso de Umarti Origen: portal informativo, enlaces de afiliados, publicidad, enlaces a terceros, Hub de Oportunidades y cupones.", s, toc)
 
 
 # ---------- Privacidad ----------
 def privacidad():
     s, toc = secciones([
-        ("responsable", "Responsable de tus datos", f'''          <p>El responsable de los datos personales que se recolectan en este sitio es {d("razon_social")}, {d("id_fiscal")}, con domicilio en {d("domicilio")}. Para cualquier consulta sobre tus datos escribinos a {d("email")}.</p>'''),
+        ("responsable", "Responsable", f'''          <p>Esta política explica cómo <b>{esc(DATOS["marca"])}</b>, portal informativo, trata la información de quienes visitan el sitio. Para cualquier consulta sobre tus datos escribinos a {correo()}.</p>'''),
         ("datos", "Qué datos recolectamos", '''          <ul>
-            <li><b>Datos que nos das:</b> nombre, correo, teléfono, empresa, país y mensajes, cuando completás un formulario (consultas, Mesa de negociación, publicación de productos, cupones o publicidad, botón de arrepentimiento).</li>
-            <li><b>Datos de compra:</b> lo que compraste, la dirección de entrega y los datos necesarios para facturar. Los datos de tu tarjeta los procesa directamente la plataforma de pago; nosotros no los vemos ni los guardamos.</li>
-            <li><b>Datos de navegación:</b> páginas visitadas, tipo de dispositivo y país aproximado, de forma agregada, a través de cookies y herramientas de medición (ver la <a href="../cookies/">Política de cookies</a>).</li>
+            <li><b>Datos que nos das:</b> nombre, correo, teléfono, empresa, país y mensajes, cuando nos escribís o completás un formulario (consultas, Hub de Oportunidades, cupones o publicidad).</li>
+            <li><b>Datos de navegación:</b> páginas visitadas, tipo de dispositivo, navegador y país o ciudad aproximados, a través de cookies y herramientas de medición y publicidad (ver más abajo y la <a href="../cookies/">Política de cookies</a>).</li>
             <li><b>Datos guardados en tu navegador:</b> tus favoritos se guardan solo en tu dispositivo y no nos llegan.</li>
-          </ul>'''),
+          </ul>
+          <p>No vendemos productos de forma directa, así que no recolectamos datos de pago ni de entrega: cuando comprás en una tienda de terceros, esos datos los trata esa tienda según su propia política.</p>'''),
         ("finalidad", "Para qué los usamos", '''          <ul>
-            <li>Responder tus consultas y gestionar tus compras, envíos, devoluciones y reclamos.</li>
-            <li>Poner en contacto a compradores y vendedores en el Hub, cuando vos lo pedís.</li>
-            <li>Mejorar el sitio a partir de estadísticas de uso.</li>
-            <li>Enviarte novedades u ofertas, solo si nos diste tu consentimiento. Podés darte de baja en cualquier momento.</li>
+            <li>Responder tus consultas y, en el Hub, poner en contacto a compradores y vendedores cuando vos lo pedís.</li>
+            <li>Medir el uso del sitio de forma agregada para mejorarlo.</li>
+            <li>Mostrar publicidad y medir su rendimiento.</li>
+            <li>Registrar las visitas que llegan a tiendas de terceros desde nuestros enlaces de afiliados.</li>
+            <li>Enviarte novedades, solo si nos diste tu consentimiento. Podés darte de baja en cualquier momento.</li>
           </ul>
           <p>No vendemos tus datos.</p>'''),
-        ("terceros", "Con quién los compartimos", '''          <p>Solo con quienes nos ayudan a prestar el servicio y en la medida necesaria: proveedores de alojamiento y base de datos, plataformas de pago, empresas de envío, herramientas de medición y, en el Hub, la contraparte con la que pediste contactarte. Algunos de estos proveedores pueden almacenar datos fuera de tu país; en ese caso exigimos que los protejan con un nivel adecuado de seguridad.</p>
-          <p>También podemos compartirlos si una autoridad competente lo exige por ley.</p>'''),
-        ("conservacion", "Cuánto tiempo los guardamos", '''          <p>Mientras sean necesarios para la finalidad para la que los diste, y después durante los plazos que exigen las normas fiscales y de defensa del consumidor.</p>'''),
-        ("derechos", "Tus derechos", f'''          <p>Podés pedir en cualquier momento <b>acceder</b> a tus datos, <b>rectificarlos</b>, <b>actualizarlos</b>, <b>cancelarlos o suprimirlos</b>, y <b>oponerte</b> a que los usemos con fines de publicidad. Escribinos a {d("email")} con tu nombre y lo que necesitás. Te respondemos dentro de los plazos legales.</p>
+        ("analytics", "Google Analytics", '''          <p>Usamos <b>Google Analytics</b>, un servicio de medición de Google, que usa cookies para saber, de forma agregada, cuántas personas visitan el sitio, qué páginas ven y desde dónde llegan. Google trata esa información según su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad</a>. Podés evitar que Google Analytics registre tus visitas con el <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google Analytics</a> para tu navegador.</p>'''),
+        ("publicidad", "Publicidad de Google AdSense", '''          <p>El sitio puede mostrar anuncios de <b>Google AdSense</b> y de otros proveedores de publicidad. Estos proveedores, incluido Google, usan <b>cookies de terceros</b> para mostrar anuncios según tus visitas anteriores a este y a otros sitios web.</p>
+          <ul>
+            <li>Las cookies publicitarias permiten a Google y a sus socios mostrarte <b>anuncios personalizados</b> en función de tus visitas a este y a otros sitios de internet.</li>
+            <li>Podés desactivar los anuncios personalizados en la <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configuración de anuncios de Google</a>. También podés desactivar las cookies de otros proveedores de publicidad en <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info</a>.</li>
+            <li>Si desactivás la personalización, vas a seguir viendo anuncios, pero no basados en tus intereses.</li>
+            <li>Para saber cómo usa Google la información de los sitios que usan sus servicios, consultá <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cómo utiliza Google la información de sitios web o aplicaciones que usan sus servicios</a>.</li>
+          </ul>'''),
+        ("afiliados", "Enlaces de afiliados", '''          <p>Cuando hacés clic en un enlace de afiliado (por ejemplo, a Mercado Libre, Amazon o plataformas de viaje), la tienda de destino puede guardar una cookie en tu navegador para saber que llegaste desde Umarti Origen y asignarnos una comisión si comprás. Esa cookie la coloca y la gestiona la tienda de destino, según su propia política de privacidad y de cookies.</p>'''),
+        ("terceros", "Con quién compartimos datos", '''          <p>Solo con quienes nos ayudan a prestar el servicio y en la medida necesaria: proveedores de alojamiento y base de datos, herramientas de medición y publicidad (como Google), y, en el Hub, la contraparte con la que pediste contactarte. Algunos de estos proveedores pueden almacenar datos fuera de tu país. También podemos compartirlos si una autoridad competente lo exige por ley.</p>'''),
+        ("conservacion", "Cuánto tiempo los guardamos", '''          <p>Mientras sean necesarios para la finalidad para la que los diste, o hasta que nos pidas borrarlos.</p>'''),
+        ("derechos", "Tus derechos", f'''          <p>Podés pedir en cualquier momento <b>acceder</b> a tus datos, <b>rectificarlos</b>, <b>actualizarlos</b>, <b>suprimirlos</b> y <b>oponerte</b> a que los usemos con fines de publicidad. Escribinos a {correo()} con lo que necesitás. Te respondemos dentro de los plazos legales.</p>
           <p><b>Si estás en Argentina:</b> el titular de los datos personales tiene la facultad de ejercer el derecho de acceso a ellos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto, conforme lo establecido en el artículo 14, inciso 3 de la Ley N° 25.326. La Agencia de Acceso a la Información Pública, en su carácter de Órgano de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.</p>
-          <p><b>Si estás en México:</b> podés ejercer tus derechos de acceso, rectificación, cancelación y oposición (derechos ARCO) en los términos de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, escribiendo al correo indicado.</p>'''),
-        ("seguridad", "Seguridad", '''          <p>Usamos conexiones cifradas y proveedores con medidas de seguridad reconocidas. El acceso a la información está limitado a las personas que la necesitan para prestar el servicio.</p>'''),
-        ("menores", "Menores de edad", '''          <p>El sitio no está dirigido a menores de 18 años. Si sos menor, pedile a una persona adulta que haga las compras o consultas por vos.</p>'''),
+          <p><b>Si estás en México:</b> podés ejercer tus derechos de acceso, rectificación, cancelación y oposición (derechos ARCO) escribiendo al correo indicado.</p>
+          <p><b>Si estás en la Unión Europea o en España:</b> además podés pedir la portabilidad o la limitación del tratamiento, y presentar un reclamo ante la autoridad de protección de datos de tu país.</p>'''),
+        ("seguridad", "Seguridad", '''          <p>Usamos conexiones cifradas y proveedores con medidas de seguridad reconocidas. El acceso a la información está limitado a las personas que la necesitan.</p>'''),
+        ("menores", "Menores de edad", '''          <p>El sitio no está dirigido a menores de 13 años y no recolectamos a sabiendas datos de menores.</p>'''),
         ("cambios", "Cambios en esta política", '''          <p>Si cambiamos esta política, lo publicamos en esta página con la nueva fecha de actualización.</p>'''),
     ])
-    return page("privacidad", "Política de privacidad", "Qué datos personales recolecta Umarti Origen, para qué los usa, con quién los comparte y cómo ejercer tus derechos en Argentina y México.", s, toc)
+    return page("privacidad", "Política de privacidad", "Qué datos trata Umarti Origen, cómo usa Google Analytics, Google AdSense y enlaces de afiliados, y cómo desactivar los anuncios personalizados.", s, toc)
 
 
 # ---------- Cookies ----------
 def cookies():
     s, toc = secciones([
-        ("que-son", "Qué son las cookies", '''          <p>Son pequeños archivos que un sitio guarda en tu navegador para recordar información, como tus preferencias o tu sesión. También usamos el almacenamiento local del navegador, que funciona de forma parecida.</p>'''),
+        ("que-son", "Qué son las cookies", '''          <p>Son pequeños archivos que un sitio guarda en tu navegador para recordar información, como tus preferencias. También usamos el almacenamiento local del navegador, que funciona de forma parecida.</p>'''),
         ("cuales", "Cuáles usamos", '''          <div class="table-wrap"><table>
-            <thead><tr><th>Tipo</th><th>Para qué</th><th>Ejemplos</th></tr></thead>
+            <thead><tr><th>Tipo</th><th>Para qué</th><th>Quién la coloca</th></tr></thead>
             <tbody>
-              <tr><td><b>Necesarias</b></td><td>Que el sitio funcione: recordar tus favoritos y mantener la sesión del panel de administración.</td><td>Favoritos de la Tienda, sesión del Panel</td></tr>
-              <tr><td><b>De medición</b></td><td>Saber cuántas personas visitan cada página, de forma agregada, para mejorar el sitio.</td><td>Google Analytics (cuando se active)</td></tr>
-              <tr><td><b>De publicidad</b></td><td>Mostrar avisos y medir su rendimiento.</td><td>Google AdSense u otras redes (cuando se activen)</td></tr>
-              <tr><td><b>De afiliados</b></td><td>Que la tienda de destino sepa que llegaste desde nuestro enlace.</td><td>Enlaces de afiliados de tiendas y plataformas de viaje</td></tr>
+              <tr><td><b>Necesarias</b></td><td>Que el sitio funcione: recordar tus favoritos.</td><td>Umarti Origen</td></tr>
+              <tr><td><b>De medición</b></td><td>Saber cuántas personas visitan cada página, de forma agregada, para mejorar el sitio.</td><td>Google Analytics</td></tr>
+              <tr><td><b>De publicidad</b></td><td>Mostrar anuncios, también personalizados según tus visitas a este y a otros sitios, y medir su rendimiento.</td><td>Google AdSense y otros proveedores de publicidad</td></tr>
+              <tr><td><b>De afiliados</b></td><td>Que la tienda de destino sepa que llegaste desde nuestro enlace.</td><td>Tiendas y plataformas de viaje de destino</td></tr>
             </tbody>
           </table></div>
-          <p>Las de medición, publicidad y afiliados las colocan terceros, con sus propias políticas de privacidad.</p>'''),
-        ("control", "Cómo controlarlas", '''          <p>Podés borrar o bloquear las cookies desde la configuración de tu navegador. Si bloqueás las necesarias, algunas funciones, como los favoritos, pueden dejar de funcionar.</p>'''),
+          <p>Las de medición, publicidad y afiliados las colocan terceros, con sus propias políticas de privacidad. Más detalle en la <a href="../privacidad/">Política de privacidad</a>.</p>'''),
+        ("control", "Cómo controlarlas", '''          <ul>
+            <li>Podés borrar o bloquear las cookies desde la configuración de tu navegador. Si bloqueás las necesarias, algunas funciones, como los favoritos, pueden dejar de funcionar.</li>
+            <li>Anuncios personalizados de Google: desactivalos en la <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configuración de anuncios de Google</a>. Otros proveedores: <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info</a>.</li>
+            <li>Google Analytics: <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación</a>.</li>
+          </ul>'''),
     ])
-    return page("cookies", "Política de cookies", "Qué cookies usa Umarti Origen y cómo podés controlarlas desde tu navegador.", s, toc)
+    return page("cookies", "Política de cookies", "Qué cookies usa Umarti Origen (medición, publicidad de Google AdSense y afiliados) y cómo podés controlarlas.", s, toc)
 
 
-# ---------- Botón de arrepentimiento ----------
+# ---------- Compras y arrepentimiento ----------
 def arrepentimiento():
-    cuerpo = f'''          <p class="lead-lg">Si compraste en Umarti Origen y te arrepentiste, podés cancelar la compra dentro de los <b>10 días corridos</b> desde que recibiste el producto, sin dar explicaciones y sin costo.</p>
-          <form class="arr-form" id="arr-form">
-            <div class="arr-grid">
-              <label>Nombre y apellido<input name="nombre" required autocomplete="name"></label>
-              <label>Correo electrónico<input name="email" type="email" required autocomplete="email"></label>
-              <label>Número de pedido<input name="pedido" required placeholder="Figura en el correo de tu compra"></label>
-              <label>Fecha de compra<input name="fecha" type="date" required></label>
-              <label class="full">Teléfono (opcional)<input name="tel" autocomplete="tel"></label>
-              <label class="full">Comentario (opcional)<textarea name="comentario" rows="3"></textarea></label>
-            </div>
-            <button class="btn btn-primary" type="submit">Enviar solicitud de arrepentimiento</button>
-            <div class="arr-ok" hidden role="status">
-              <strong>Recibimos tu solicitud.</strong>
-              <p>Dentro de las 24 horas te enviamos por correo el código de identificación de tu arrepentimiento y los pasos para la devolución. Si el producto ya te llegó, coordinamos el retiro sin costo.</p>
-              <p class="muted small">Prototipo: el formulario todavía no envía datos.</p>
-            </div>
-          </form>
-          <h2 id="como-funciona">Cómo funciona</h2>
+    cuerpo = f'''          <p class="lead-lg">Por ahora <b>Umarti Origen no vende productos de forma directa</b>. Las compras se hacen en los sitios de las tiendas y plataformas a las que te llevan nuestros enlaces.</p>
+          <h2 id="como-arrepentirte">Si querés arrepentirte de una compra</h2>
           <ol>
-            <li><b>Completás el formulario.</b> No hace falta registrarte ni tener una cuenta.</li>
-            <li><b>Recibís un código.</b> Dentro de las 24 horas te enviamos por correo el código de identificación de tu solicitud.</li>
-            <li><b>Devolvés el producto.</b> Tiene que estar en las mismas condiciones en que lo recibiste. Los gastos de devolución corren por nuestra cuenta.</li>
-            <li><b>Te devolvemos el dinero</b> por el mismo medio de pago que usaste.</li>
+            <li><b>Identificá dónde compraste.</b> Es el sitio al que te llevó el botón "Ver en..." (por ejemplo Mercado Libre o Amazon) y figura en el correo de confirmación de tu compra.</li>
+            <li><b>Usá el botón de arrepentimiento o la política de devoluciones de ese vendedor.</b> La venta, el pago, el envío, las devoluciones y la garantía están a cargo de ese vendedor, según sus propias condiciones.</li>
+            <li><b>Si estás en Argentina:</b> en las compras a distancia tenés derecho a arrepentirte dentro de los 10 días corridos, según el artículo 34 de la Ley 24.240 de Defensa del Consumidor y el artículo 1110 del Código Civil y Comercial de la Nación. Ese derecho lo ejercés ante el vendedor.</li>
           </ol>
-          <p>Este derecho surge del artículo 34 de la Ley 24.240 de Defensa del Consumidor, del artículo 1110 del Código Civil y Comercial de la Nación y de la Resolución 424/2020 de la Secretaría de Comercio Interior.</p>
-          <p>Si tenés un reclamo, también podés iniciarlo en la <a href="{DEFENSA_CONSUMIDOR}" target="_blank" rel="noopener">Ventanilla Única Federal de Defensa de las y los Consumidores</a>.</p>'''
-    return page("arrepentimiento", "Botón de arrepentimiento", "Cancelá tu compra en Umarti Origen dentro de los 10 días corridos, sin registrarte y sin costo.", cuerpo, [])
+          <p>Si el vendedor no te responde, podés iniciar un reclamo en la <a href="{DEFENSA_CONSUMIDOR}" target="_blank" rel="noopener">Ventanilla Única Federal de Defensa de las y los Consumidores</a>. Y si necesitás ayuda para saber a quién dirigirte, escribinos a {correo()}.</p>'''
+    return page("arrepentimiento", "Compras y arrepentimiento", "Cómo arrepentirte de una compra hecha desde un enlace de Umarti Origen: las compras se hacen en sitios de terceros y aplica la política de cada vendedor.", cuerpo, [])
+
+
+# ---------- Quiénes somos ----------
+def quienes_somos():
+    cuerpo = f'''          <p class="lead-lg"><b>Umarti Origen</b> es un portal sobre productos, servicios y destinos que se eligen por su origen, empezando por Argentina y la región.</p>
+          <h2 id="que-hacemos">Qué vas a encontrar</h2>
+          <ul>
+            <li><b>Productos con origen:</b> notas y selecciones de productos regionales (mate, café, alimentos, artículos regionales y más), con enlaces a las tiendas donde se compran.</li>
+            <li><b>Viajes:</b> guías de destinos de Argentina y México, con ideas para organizar el viaje.</li>
+            <li><b>Comercio exterior:</b> notas, recursos y calculadoras para quienes quieren exportar o importar, y el Hub de Oportunidades para conectar compradores y vendedores.</li>
+            <li><b>Cupones y recursos:</b> descuentos de comercios aliados y herramientas gratuitas de uso diario.</li>
+          </ul>
+          <h2 id="como-se-financia">Cómo se financia el sitio</h2>
+          <p>El contenido es gratuito. El sitio se sostiene con publicidad y con enlaces de afiliados: si comprás a través de algunos de nuestros enlaces, la tienda nos paga una comisión, sin costo adicional para vos. Por ahora no vendemos productos de forma directa. Más detalle en los <a href="../legal/terminos/">Términos y condiciones</a>.</p>
+          <h2 id="ecosistema">Parte del Ecosistema Umarti</h2>
+          <p>Umarti Origen forma parte del Ecosistema Umarti, junto con <a href="https://www.umartidigital.com" target="_blank" rel="noopener">Umarti Digital</a>, consultoría y evolución digital.</p>
+          <h2 id="contacto">Contacto</h2>
+          <p>Para consultas, propuestas o publicidad escribinos a {correo()} o entrá a <a href="../contacto/">Contacto</a>.</p>'''
+    return page("quienes-somos", "Quiénes somos", "Umarti Origen es un portal sobre productos, servicios y destinos con origen: productos regionales, viajes y comercio exterior, empezando por Argentina.", cuerpo, [], seccion="inst")
+
+
+# ---------- Contacto ----------
+def contacto():
+    cuerpo = f'''          <p class="lead-lg">Escribinos a <b>{correo()}</b>.</p>
+          <h2 id="motivos">¿Sobre qué podés escribirnos?</h2>
+          <ul>
+            <li><b>Consultas sobre el contenido</b> o errores que encuentres en una nota o una herramienta.</li>
+            <li><b>Publicidad:</b> si querés anunciar tu marca, mirá también <a href="../publicidad/">Anunciá en Umarti</a>.</li>
+            <li><b>Hub de Oportunidades y cupones:</b> para publicar una oferta, una búsqueda o un descuento.</li>
+            <li><b>Privacidad:</b> para ejercer tus derechos sobre tus datos (ver la <a href="../legal/privacidad/">Política de privacidad</a>).</li>
+          </ul>
+          <h2 id="compras">¿Compraste un producto?</h2>
+          <p>Las compras se hacen en el sitio de cada vendedor. Para envíos, cambios o devoluciones contactá directamente a la tienda donde compraste. Más información en <a href="../legal/arrepentimiento/">Compras y arrepentimiento</a>.</p>'''
+    return page("contacto", "Contacto", "Cómo contactar a Umarti Origen: consultas, publicidad, Hub de Oportunidades y privacidad.", cuerpo, [], seccion="inst")
 
 
 def main():
@@ -220,6 +237,8 @@ def main():
     escribir("legal/privacidad/index.html", privacidad())
     escribir("legal/cookies/index.html", cookies())
     escribir("legal/arrepentimiento/index.html", arrepentimiento())
+    escribir("quienes-somos/index.html", quienes_somos())
+    escribir("contacto/index.html", contacto())
 
 
 if __name__ == "__main__":

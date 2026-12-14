@@ -18,6 +18,11 @@ sys.path.insert(0, AQUI)
 import comun  # noqa: E402
 from comun import escribir, slug, SITIO  # noqa: E402
 
+# Venta propia (carrito y pago). El interruptor es comun.VENTA_PROPIA_ACTIVA, porque también oculta el
+# carrito del encabezado en todo el sitio. Con False, los productos propios muestran solo su enlace de
+# afiliado (si tienen url_afiliado) o "Próximamente", sin carrito, sin "Comprar ahora" y sin precio de venta.
+VENTA_PROPIA_ACTIVA = comun.VENTA_PROPIA_ACTIVA
+
 esc = html.escape
 CATALOGO = os.path.join(AQUI, "tienda", "catalogo.json")
 
@@ -248,7 +253,12 @@ def card(p, depth, cb, cv, modo="local"):
     else:
         pr, mon = precio_principal(p)
     zs = " · ".join(z["nombre"] for z in zonas(p))
-    linea = (f'<span class="envio origen">{ICON["pin"]}<span>Origen: <b>{esc(p["pais"])}</b> · Envío internacional</span></span>' if modo == "intl"
+    if not VENTA_PROPIA_ACTIVA:
+        precio_html = (f'<span class="price">Ver en {TIENDA_EXT.get(p.get("plataforma_afiliado"), ("la tienda", ""))[0]}</span>'
+                       if p.get("url_afiliado") else '<span class="price">Próximamente</span>')
+    else:
+        precio_html = f'<span class="price">{pr}<small>{mon}</small></span>'
+    linea = "" if not VENTA_PROPIA_ACTIVA else (f'<span class="envio origen">{ICON["pin"]}<span>Origen: <b>{esc(p["pais"])}</b> · Envío internacional</span></span>' if modo == "intl"
              else f'<span class="envio">{ICON_TRUCK}<span>Envío disponible <b>{esc(zs)}</b></span></span>')
     pn = precio_num(p, modo)
     num = "".join(ch for ch in p["codigo"] if ch.isdigit()) or "0"
@@ -257,7 +267,7 @@ def card(p, depth, cb, cv, modo="local"):
           <a class="info" href="{href}">
             <span class="kick">{esc(p['subcategoria'])}</span>
             <h3>{esc(p['nombre'])}</h3>
-            <span class="price">{pr}<small>{mon}</small></span>
+            {precio_html}
             {linea}
           </a>
         </article>'''
@@ -485,9 +495,19 @@ def pagina_producto(p, productos, temas, notas, cb, cv):
         carrito = '<div class="buy-row"><a class="btn-buy" href="#" aria-disabled="true">Precio a consultar</a></div>'
     if p.get("link_pago"):
         carrito += f'<a class="btn-buy alt" href="{esc(p["link_pago"])}" rel="noopener">Comprar ahora</a>'
+    if not VENTA_PROPIA_ACTIVA:
+        if p.get("url_afiliado"):
+            tienda_ext = TIENDA_EXT.get(p.get("plataforma_afiliado"), ("la tienda", ""))[0]
+            carrito = (f'<div class="buy-row"><a class="btn-buy" href="{esc(p["url_afiliado"])}" target="_blank" '
+                       f'rel="sponsored nofollow noopener">Ver en {esc(tienda_ext)}</a></div>')
+        else:
+            carrito = '<div class="buy-row"><span class="btn-buy" aria-disabled="true">Próximamente</span></div>'
+        envio = []
     consultas = (f'<div class="buy-2"><button class="btn-outline" type="button" data-dialog="dlg-conv">{ICON["msg"]}<span>Consultar</span></button>'
                  f'<button class="btn-outline" type="button" data-dialog="dlg-cant">{ICON["box"]}<span>Consultar precio mayorista</span></button></div>')
     seguro = f'<a class="buy-seguro" href="{rel(d, "legal/arrepentimiento/")}">{ICON_LOCK}<span><b>Comprá seguro:</b> pago protegido y 10 días para arrepentirte.</span></a>'
+    if not VENTA_PROPIA_ACTIVA:
+        seguro = ""
     links = []
     if dest:
         links.append(f'<a class="link-card origen" href="{rel(d, f"viajes/{dest["pais"]}/{dest["slug"]}/")}"><span class="ic">{ICON["pin"]}</span><span><strong>Origen: {esc(p["region"])}, {esc(p["pais"])}</strong><small>Conocé el lugar en la guía de viaje de {esc(dest["nombre"])}</small></span></a>')
@@ -514,7 +534,7 @@ def pagina_producto(p, productos, temas, notas, cb, cv):
           <h1>{esc(p['nombre'])}</h1>
           <p class="lead">{esc(p['descripcion'])}</p>
           <div class="buy-box" data-producto="{esc(p['nombre'])}">
-            <div class="buy-price">{pr or "Precio a consultar"}<small>{mon if pr else ""}</small></div>
+            {f'<div class="buy-price">{pr or "Precio a consultar"}<small>{mon if pr else ""}</small></div>' if VENTA_PROPIA_ACTIVA else ""}
             <p class="envio-line">{"".join(envio)}</p>
             {carrito}
             {consultas}
@@ -522,7 +542,7 @@ def pagina_producto(p, productos, temas, notas, cb, cv):
           </div>
           <div class="seller">
             <div class="seller-av">{esc(p['vendedor'][0])}</div>
-            <div><small>Vendido por</small><strong>{esc(p['vendedor'])}</strong></div>
+            <div><small>{"Vendido por" if VENTA_PROPIA_ACTIVA else "Elaborado por"}</small><strong>{esc(p['vendedor'])}</strong></div>
           </div>
           <div class="link-cards">{"".join(links)}</div>
         </div>
@@ -543,7 +563,7 @@ def pagina_producto(p, productos, temas, notas, cb, cv):
       </div>
     </section>'''}'''
     ld = None
-    if p["estado"] == "Publicado":
+    if p["estado"] == "Publicado" and VENTA_PROPIA_ACTIVA:  # sin venta propia no se declaran ofertas (Product sin offers no es válido para Google)
         offers = []
         if p["tienda_ar"] and p["precio_ars"]: offers.append({"@type": "Offer", "price": p["precio_ars"], "priceCurrency": "USD" if p.get("moneda_local") == "USD" else "ARS", "availability": "https://schema.org/InStock"})
         if p["international"] and p["precio_usd"]: offers.append({"@type": "Offer", "price": p["precio_usd"], "priceCurrency": "USD", "availability": "https://schema.org/InStock"})
@@ -635,7 +655,7 @@ def pagina_envio(e, envios, productos):
     </div>'''
     main = (barra_intl(d) if e["slug"] == "internacional" else barra_tienda(d, "envios", e["zona"])) + main
     return page(d, f"{titulo}: condiciones | Umarti Origen", f"Plazos, costos, seguimiento y cambios de los {titulo.lower()} de Umarti Origen.",
-                main, ["blog", "viajes", "tienda"], noindex=borrador, en=e["slug"] == "internacional")
+                main, ["blog", "viajes", "tienda"], noindex=borrador, en=e["slug"] == "internacional")  # con "A confirmar" no se indexa
 
 
 BANDERA = {
@@ -653,7 +673,7 @@ def barra_tienda(d, actual, pais="Argentina"):
       <div class="wrap-wide">
         <a class="ts-marca" href="{rel(d, p_portada(pais))}">{BANDERA.get(pais, "")}<span><b>Tienda {esc(pais)}</b><small>Umarti Origen</small></span></a>
         <nav class="ts-nav" aria-label="Tienda {esc(pais)}">{links}</nav>
-        <a class="ts-seguro" href="{rel(d, 'legal/arrepentimiento/')}">{ICON_LOCK}Comprá seguro</a>
+        <a class="ts-seguro" href="{rel(d, 'legal/arrepentimiento/')}">{ICON_LOCK}{"Comprá seguro" if VENTA_PROPIA_ACTIVA else "Cómo comprar"}</a>
       </div>
     </div>
 '''
@@ -673,7 +693,7 @@ def barra_intl(d):
       <div class="wrap-wide">
         <a class="ts-marca" href="{rel(d, "international-shop/")}"><span class="is-globo">{ICON_GLOBO}</span><span><b>International Shop</b><small>Umarti Origen</small></span></a>
         <nav class="ts-nav" aria-label="International Shop">{links}</nav>
-        <a class="ts-seguro" href="{rel(d, 'legal/arrepentimiento/')}">{ICON_LOCK}Comprá seguro</a>
+        <a class="ts-seguro" href="{rel(d, 'legal/arrepentimiento/')}">{ICON_LOCK}{"Comprá seguro" if VENTA_PROPIA_ACTIVA else "Cómo comprar"}</a>
       </div>
     </div>
 '''
@@ -734,11 +754,11 @@ def portada_pais(productos, temas, cb, cv, pais="Argentina"):
       </div>
     </section>
     <div class="wrap">
-      <ul class="ts-confianza" aria-label="Comprá seguro">
+{f'''      <ul class="ts-confianza" aria-label="Comprá seguro">
         <li>{ICON_LOCK}<span><b>Pago protegido</b> con plataformas seguras</span></li>
         <li>{ICON_TRUCK}<span><b>Envío a todo el país</b> con seguimiento</span></li>
         <li>{ICON["box"]}<span><b>10 días para arrepentirte</b>, sin costo</span></li>
-      </ul>
+      </ul>''' if VENTA_PROPIA_ACTIVA else ""}
       <section class="ts-exterior" aria-labelledby="h-ext">
         <div class="tx-txt"><span class="tx-globo" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><div><h2 id="h-ext">¿Estás fuera de {esc(pais)}?</h2><p lang="en">Visiting from abroad? We ship Argentine products worldwide.</p></div></div>
         <div class="tx-btns">
@@ -907,8 +927,7 @@ def indice_envios(envios):
       <div style="height:88px"></div>
     </div>'''
     main = barra_tienda(d, "envios") + main
-    return page(d, "Envíos | Umarti Origen", "Condiciones de envío de Umarti Origen para Argentina e internacional.", main, ["blog", "viajes", "tienda"],
-                noindex=all(e.get("estado") != "Publicado" for e in envios))
+    return page(d, "Envíos | Umarti Origen", "Condiciones de envío de Umarti Origen para Argentina e internacional.", main, ["blog", "viajes", "tienda"])  # indexable desde el lanzamiento (15/12/2026)
 
 
 def pagina_favoritos():

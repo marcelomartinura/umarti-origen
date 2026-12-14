@@ -26,10 +26,27 @@ def fecha_larga(iso):
     return f"{int(d)} de {MESES[int(m) - 1]} de {y}"
 
 
+# Venta propia en la Tienda (carrito y pago de productos propios). Con False el sitio funciona como
+# portal: los productos propios muestran "Próximamente" (o solo su enlace de afiliado, si tienen) y el
+# ícono del carrito del encabezado queda comentado. Para reactivar la venta, poner True y reconstruir.
+VENTA_PROPIA_ACTIVA = False
+
+_CARRITO_RE = re.compile(r'<a href="[^"]*carrito/" class="icon-link" aria-label="Carrito">.*?</a>', re.S)
+_CARRITO_OCULTO_RE = re.compile(r'<!-- carrito oculto \(VENTA_PROPIA_ACTIVA\): (.*?) -->', re.S)
+
+
+def carrito_header(txt):
+    """Muestra u oculta (comentado en el HTML) el ícono del carrito del encabezado, según VENTA_PROPIA_ACTIVA. Idempotente."""
+    txt = _CARRITO_OCULTO_RE.sub(lambda m: m.group(1), txt)
+    if VENTA_PROPIA_ACTIVA:
+        return txt
+    return _CARRITO_RE.sub(lambda m: f"<!-- carrito oculto (VENTA_PROPIA_ACTIVA): {m.group(0)} -->", txt)
+
+
 def header(prefijo):
     """Copia el encabezado de la portada y ajusta los enlaces relativos a la profundidad de la página."""
     s = open(os.path.join(RAIZ, "index.html"), encoding="utf-8").read()
-    h = re.search(r'  <header class="site-header".*?</header>', s, re.S).group(0)
+    h = carrito_header(re.search(r'  <header class="site-header".*?</header>', s, re.S).group(0))
 
     def fix(m):
         v = m.group(1)
@@ -98,6 +115,9 @@ def banner_profesionales(prefijo, ubicacion, compacto=False):
       </aside>'''
 
 
+# Correo de contacto público del sitio (legales, /contacto/ y Quiénes somos). Un único lugar para cambiarlo.
+CONTACTO_EMAIL = "origen@umartidigital.com"
+
 FACEBOOK = "https://www.facebook.com/umartiorigen"
 REDES = f'''
         <div class="foot-redes"><span>Seguinos</span>
@@ -109,7 +129,7 @@ def footer(prefijo, tienda=False):
     """tienda=True agrega el botón de arrepentimiento y el link a Defensa del Consumidor (solo en las páginas de la Tienda)."""
     consumo = f'''
       <div class="foot-consumo">
-        <a class="btn-arrep" href="{prefijo}legal/arrepentimiento/">Botón de arrepentimiento</a>
+        <a class="btn-arrep" href="{prefijo}legal/arrepentimiento/">Compras y arrepentimiento</a>
         <a class="def-cons" href="{DEFENSA_CONSUMIDOR}" target="_blank" rel="noopener">Defensa de las y los Consumidores. Para reclamos <b>ingrese aquí</b></a>
       </div>''' if tienda else ""
     return f'''  <footer>
@@ -122,7 +142,10 @@ def footer(prefijo, tienda=False):
     </div>
     <div class="wrap foot-legal">
       <nav aria-label="Información legal">
-        <a href="{prefijo}legal/terminos/">Términos y Privacidad</a>
+        <a href="{prefijo}quienes-somos/">Quiénes somos</a>
+        <a href="{prefijo}contacto/">Contacto</a>
+        <a href="{prefijo}legal/terminos/">Términos</a>
+        <a href="{prefijo}legal/privacidad/">Privacidad</a>
         <a href="{prefijo}legal/cookies/">Cookies</a>
         <a href="{prefijo}envios/">Envíos</a>
         <span class="foot-copy">© 2026 Umarti · <a href="{prefijo}publicidad/">Anunciá en Umarti</a></span>
