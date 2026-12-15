@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-15",
-  "huella": "7ac24cafb7ac214f244205bdb8b9b39e"
+  "huella": "5095b1ac02812714b903af7ef4b11ad7"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-15",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-15",
-  "huella": "9b9219db83094554bd2d1e5ec8860ddb"
+  "huella": "1d35d0103a0dad069cb46d901de84a99"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-14",
@@ -45,7 +45,7 @@
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-15",
-  "huella": "76a5c02afcbd0f5c74ce04f2b23eeec2"
+  "huella": "e70b565e9ad780436d6834fe24f6f8db"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-14",
@@ -77,11 +77,11 @@
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2026-12-15",
-  "huella": "89e1e540194fe041b3c749af164571d2"
+  "huella": "6390b62522f10edfe5903b2e4df24644"
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-15",
-  "huella": "86016bcc595b77d29f20fd725594f16d"
+  "huella": "9723f5f943f08c0da74769af39f0bc61"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-14",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-15",
-  "huella": "bb2ffcaefaeae6f9a976ff9c1eb1be09"
+  "huella": "4bce76535302b156d36519abdf62a58c"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-14",
@@ -97,7 +97,7 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-15",
-  "huella": "86cd0832b3e305762c73f4061cce1e06"
+  "huella": "72a0db3a9c5c4f91e98bfa51956994d7"
  },
  "blog/": {
   "fecha": "2026-12-14",
@@ -393,7 +393,7 @@
  },
  "viajes/": {
   "fecha": "2026-12-15",
-  "huella": "7631e649d31736f308616af9ed2ce7bd"
+  "huella": "8a70dffd9b9fb74d7fcd42527ab1c139"
  },
  "viajes/argentina/": {
   "fecha": "2026-12-14",
