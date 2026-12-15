@@ -13,11 +13,11 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-15",
-  "huella": "f3c1685a475dddced2e1244678bc6d61"
+  "huella": "7ac24cafb7ac214f244205bdb8b9b39e"
  },
  "argentina/tienda/articulos-regionales/": {
-  "fecha": "2026-12-14",
-  "huella": "5ba5c7a82e343b22f1b5ffcbabdc23fb"
+  "fecha": "2026-12-15",
+  "huella": "350f35e6f945ed4ea1f9c1a1c1725114"
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-14",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-15",
-  "huella": "1d35d0103a0dad069cb46d901de84a99"
+  "huella": "9b9219db83094554bd2d1e5ec8860ddb"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-14",
@@ -37,7 +37,7 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-15",
-  "huella": "369c9cb202900fb1fecafc387c641252"
+  "huella": "a529b557cb818ef88c874b398f3789ae"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-15",
@@ -45,7 +45,7 @@
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-15",
-  "huella": "5aff517732422e68957059da36a80269"
+  "huella": "76a5c02afcbd0f5c74ce04f2b23eeec2"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-14",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-15",
-  "huella": "4bed16d682c562ed282dd27f00bc1719"
+  "huella": "86016bcc595b77d29f20fd725594f16d"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-14",
@@ -97,7 +97,7 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-15",
-  "huella": "80efc801a8f8a6fad45cdb8762c36c3b"
+  "huella": "86cd0832b3e305762c73f4061cce1e06"
  },
  "blog/": {
   "fecha": "2026-12-14",
