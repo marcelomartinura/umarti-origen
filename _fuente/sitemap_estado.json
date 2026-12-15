@@ -1,7 +1,7 @@
 {
  "": {
-  "fecha": "2026-12-14",
-  "huella": "8887b12f8a8ccaf49ee133d840f4ba2e"
+  "fecha": "2026-12-15",
+  "huella": "3850c7c10b0c563b51ddf1e9b74fee37"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-14",
@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-15",
-  "huella": "5095b1ac02812714b903af7ef4b11ad7"
+  "huella": "7ac24cafb7ac214f244205bdb8b9b39e"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-15",
@@ -29,15 +29,15 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-15",
-  "huella": "1d35d0103a0dad069cb46d901de84a99"
+  "huella": "306241f525bdbd0b5b354e4db016b702"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
-  "fecha": "2026-12-14",
-  "huella": "e021783205f14ec68df6d59350fd9015"
+  "fecha": "2026-12-15",
+  "huella": "6a2a52502957d8acde2419c399cab4c4"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-15",
-  "huella": "a529b557cb818ef88c874b398f3789ae"
+  "huella": "746021a8c47f5aacb43b6ea8572ed8ca"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-15",
@@ -77,11 +77,11 @@
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2026-12-15",
-  "huella": "6390b62522f10edfe5903b2e4df24644"
+  "huella": "fb6ee2356d2276b2939882aebeea7e82"
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-15",
-  "huella": "9723f5f943f08c0da74769af39f0bc61"
+  "huella": "de7c8bda0eb192d9d5e9ee8b82d72851"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-14",
@@ -393,7 +393,7 @@
  },
  "viajes/": {
   "fecha": "2026-12-15",
-  "huella": "8a70dffd9b9fb74d7fcd42527ab1c139"
+  "huella": "0749bf591cb478ef177024df2f7d25f6"
  },
  "viajes/argentina/": {
   "fecha": "2026-12-14",
