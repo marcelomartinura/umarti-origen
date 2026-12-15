@@ -1,9 +1,9 @@
 ---
 titulo: Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe
 resumen: El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.
-seccion: opinion
-tema: Experiencias
-autor: marcelo-uranga
+seccion: productos
+categoria: Productos para viajes
+subcategoria: Accesorios de viaje
 tags: nostalgia, años 90, argentina, mexico
 fecha: 2026-12-21
 imagen: assets/img/blog/la-cuadra-de-los-90.jpg
