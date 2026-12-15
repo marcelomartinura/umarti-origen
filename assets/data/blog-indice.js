@@ -1,6 +1,88 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
+  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
+  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
+  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
+  "seccion": "opinion",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Experiencias",
+  "fecha": "2026-12-21",
+  "tags": [
+   "nostalgia",
+   "años 90",
+   "argentina",
+   "mexico"
+  ],
+  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
+ },
+ {
+  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
+  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
+  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
+  "seccion": "productos",
+  "categoria": "Productos para viajes",
+  "subcategoria": "Accesorios de viaje",
+  "tema": "",
+  "fecha": "2026-12-21",
+  "tags": [
+   "buenos aires",
+   "viajes",
+   "argentina"
+  ],
+  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
+ },
+ {
+  "slug": "como-planificabamos-un-viaje-antes-de-internet",
+  "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
+  "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
+  "seccion": "opinion",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Experiencias",
+  "fecha": "2026-12-21",
+  "tags": [
+   "nostalgia",
+   "viajes",
+   "años 90"
+  ],
+  "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
+ },
+ {
+  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina-o-mexico",
+  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina o México sin sorpresas",
+  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina o México para que el precio final no te sorprenda.",
+  "seccion": "negocios",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Ecommerce y ventas",
+  "fecha": "2026-12-21",
+  "tags": [
+   "compras online",
+   "aduana",
+   "argentina",
+   "mexico"
+  ],
+  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina-o-mexico/"
+ },
+ {
+  "slug": "oaxaca-costumbres-que-comer-y-errores-del-turista",
+  "titulo": "Oaxaca: costumbres, qué comer y errores típicos del turista",
+  "resumen": "Mole, tlayudas, mezcal a sorbos y mercados con pasillo de humo. Consejos para viajar a Oaxaca: qué comer, cuándo ir, cómo comprar artesanías y los errores que conviene evitar.",
+  "seccion": "productos",
+  "categoria": "Productos para viajes",
+  "subcategoria": "Accesorios de viaje",
+  "tema": "",
+  "fecha": "2026-12-21",
+  "tags": [
+   "oaxaca",
+   "viajes",
+   "mexico"
+  ],
+  "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
+ },
+ {
   "slug": "tips-para-una-mejor-higiene-bucal",
   "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
   "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
