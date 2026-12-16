@@ -471,7 +471,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_703421-MLA104225933254_012026-P.webp"
    ],
-   "precio_ars": 79984,
+   "precio_ars": 54310,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -633,7 +633,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_876203-MLA83180899150_042025-P.webp"
    ],
-   "precio_ars": 59990,
+   "precio_ars": 32448,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -741,7 +741,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_923265-MLA111597639005_052026-P.webp"
    ],
-   "precio_ars": 69999,
+   "precio_ars": 72999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -760,6 +760,24 @@
     "https://http2.mlstatic.com/D_NQ_NP_846580-MLA99922821403_112025-P.webp"
    ],
    "precio_ars": 9949,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0044",
+   "nombre": "Mate San Lorenzo Camionero + Bombilla + Grabado Láser Negro San Lorenzo Ver 2",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Mates y bombillas",
+   "url_afiliado": "https://meli.la/19gkccH",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_670814-MLA79138176107_092024-P.webp"
+   ],
+   "precio_ars": 41990,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -867,7 +885,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_858783-MLA99450297124_112025-P.webp"
    ],
-   "precio_ars": 89249,
+   "precio_ars": 90999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -939,7 +957,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
    ],
-   "precio_ars": 6194,
+   "precio_ars": 4099,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -957,7 +975,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_865852-MLA99871152863_112025-P.webp"
    ],
-   "precio_ars": 7008,
+   "precio_ars": 7146,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1065,7 +1083,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_715678-MLU78765136521_082024-P.webp"
    ],
-   "precio_ars": 25280,
+   "precio_ars": 27590,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
