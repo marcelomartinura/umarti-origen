@@ -1,6 +1,23 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
+  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
+  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
+  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
+  "fecha": "2026-12-21",
+  "tags": [
+   "nostalgia",
+   "años 90",
+   "argentina",
+   "mexico"
+  ],
+  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
+ },
+ {
   "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
   "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
   "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
@@ -16,39 +33,6 @@ window.BLOG_INDICE = [
    "courier"
   ],
   "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
- },
- {
-  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
-  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
-  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
-  "fecha": "2026-12-21",
-  "tags": [
-   "nostalgia",
-   "años 90",
-   "argentina",
-   "mexico"
-  ],
-  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
- },
- {
-  "slug": "como-planificabamos-un-viaje-antes-de-internet",
-  "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
-  "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
-  "fecha": "2026-12-21",
-  "tags": [
-   "nostalgia",
-   "viajes",
-   "años 90"
-  ],
-  "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
  },
  {
   "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
@@ -67,6 +51,22 @@ window.BLOG_INDICE = [
   "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
  },
  {
+  "slug": "como-planificabamos-un-viaje-antes-de-internet",
+  "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
+  "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
+  "fecha": "2026-12-21",
+  "tags": [
+   "nostalgia",
+   "viajes",
+   "años 90"
+  ],
+  "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
+ },
+ {
   "slug": "oaxaca-costumbres-que-comer-y-errores-del-turista",
   "titulo": "Oaxaca: costumbres, qué comer y errores típicos del turista",
   "resumen": "Mole, tlayudas, mezcal a sorbos y mercados con pasillo de humo. Consejos para viajar a Oaxaca: qué comer, cuándo ir, cómo comprar artesanías y los errores que conviene evitar.",
@@ -83,52 +83,20 @@ window.BLOG_INDICE = [
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
  },
  {
-  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
-  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
-  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
+  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
+  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
   "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
+  "categoria": "Bebidas",
+  "subcategoria": "Vinos",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "café",
-   "variedades de café",
-   "preparación"
+   "vino",
+   "malbec",
+   "maridaje"
   ],
-  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
- },
- {
-  "slug": "tipos-de-te-y-sus-beneficios",
-  "titulo": "Tipos de té y sus beneficios: una guía para descubrir nuevas variedades",
-  "resumen": "Té verde, negro, blanco, oolong e infusiones: cómo es cada variedad, qué aporta y a qué temperatura y por cuánto tiempo prepararla.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Té",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "té",
-   "infusiones",
-   "preparación"
-  ],
-  "url": "blog/tipos-de-te-y-sus-beneficios/"
- },
- {
-  "slug": "como-preparar-un-desayuno-especial",
-  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
-  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "desayuno",
-   "café",
-   "recetas"
-  ],
-  "url": "blog/como-preparar-un-desayuno-especial/"
+  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
  },
  {
   "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
@@ -147,6 +115,22 @@ window.BLOG_INDICE = [
   "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
  },
  {
+  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
+  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
+  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "café",
+   "variedades de café",
+   "preparación"
+  ],
+  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+ },
+ {
   "slug": "como-organizar-la-maleta-antes-de-viajar",
   "titulo": "Cómo organizar la maleta antes de salir de viaje: consejos para aprovechar cada espacio",
   "resumen": "Cómo planificar el equipaje, qué llevar, cómo aprovechar cada espacio de la valija, qué va en el equipaje de mano y qué revisar antes de salir.",
@@ -163,20 +147,36 @@ window.BLOG_INDICE = [
   "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
  },
  {
-  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
-  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
-  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
+  "slug": "como-preparar-un-desayuno-especial",
+  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
+  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
   "seccion": "productos",
-  "categoria": "Bebidas",
-  "subcategoria": "Vinos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "vino",
-   "malbec",
-   "maridaje"
+   "desayuno",
+   "café",
+   "recetas"
   ],
-  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
+  "url": "blog/como-preparar-un-desayuno-especial/"
+ },
+ {
+  "slug": "tipos-de-te-y-sus-beneficios",
+  "titulo": "Tipos de té y sus beneficios: una guía para descubrir nuevas variedades",
+  "resumen": "Té verde, negro, blanco, oolong e infusiones: cómo es cada variedad, qué aporta y a qué temperatura y por cuánto tiempo prepararla.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Té",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "té",
+   "infusiones",
+   "preparación"
+  ],
+  "url": "blog/tipos-de-te-y-sus-beneficios/"
  },
  {
   "slug": "tips-para-una-mejor-higiene-bucal",

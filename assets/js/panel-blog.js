@@ -8,7 +8,7 @@
 
   var datosDemo = [
     { id: 'n1', slug: 'que-es-el-mate', titulo: 'Qué es el mate: origen, tradición y cómo se toma', resumen: 'Una infusión de origen guaraní que se volvió símbolo de amistad.', seccion: 'productos', categoria: 'Café, Té y Mate', subcategoria: 'Mates y bombillas', tema: '', autor: '', tags: ['mate', 'yerba mate', 'historia'], fecha: '2026-10-18', imagen: 'assets/img/blog/mate-galeria-de-piedra.jpg', imagen_alt: 'Mate', imagen_pos: '', cuerpo: 'El mate es una infusión.\n\n## De dónde viene\n\nTexto.', destacada: true, estado: 'Publicado' },
-    { id: 'n2', slug: 'por-que-empezamos-por-el-origen', titulo: 'Por qué empezamos por el origen', resumen: 'Detrás de cada producto hay un lugar.', seccion: 'opinion', categoria: '', subcategoria: '', tema: 'Negocios', autor: 'marcelo-uranga', tags: ['emprender'], fecha: '2026-10-18', imagen: '', imagen_alt: '', imagen_pos: '', cuerpo: 'Texto corto.\n\n> **Borrador:** reescribilo con tu voz.', destacada: false, estado: 'Borrador' }
+    { id: 'n2', slug: 'por-que-empezamos-por-el-origen', titulo: 'Por qué empezamos por el origen', resumen: 'Detrás de cada producto hay un lugar.', seccion: 'opinion', categoria: '', subcategoria: '', tema: 'Negocios', autor: 'marcelo-saint-girons', tags: ['emprender'], fecha: '2026-10-18', imagen: '', imagen_alt: '', imagen_pos: '', cuerpo: 'Texto corto.\n\n> **Borrador:** reescribilo con tu voz.', destacada: false, estado: 'Borrador' }
   ];
   var api = demo ? {
     listar: function () { return Promise.resolve(datosDemo.slice()); },
@@ -29,7 +29,7 @@
     }
   };
 
-  var SECCION = { productos: 'Productos', negocios: 'Negocios', opinion: 'Opinión' };
+  var SECCION = { productos: 'Productos', negocios: 'Negocios', interes: 'Interés general', opinion: 'Opinión' };
   function verFoto(u) { return !u ? '' : /^(https?:|blob:)/.test(u) ? u : '../' + u; }
   function palabras(t) { return (String(t || '').replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').match(/[\wáéíóúñü]+/gi) || []).length; }
   function fecha(d) { if (!d) return '—'; var p = d.slice(0, 10).split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
@@ -124,7 +124,7 @@
     if (v && (P.categorias[f.categoria.value] || []).indexOf(v) >= 0) f.subcategoria.value = v;
   }
   function temas() {
-    var v = f.tema.value, xs = f.seccion.value === 'opinion' ? B.temas_opinion : B.temas;
+    var v = f.tema.value, xs = f.seccion.value === 'opinion' ? B.temas_opinion : f.seccion.value === 'interes' ? (B.temas_interes || []) : B.temas;
     f.tema.innerHTML = xs.map(function (t) { return '<option>' + esc(t) + '</option>'; }).join('');
     if (xs.indexOf(v) >= 0) f.tema.value = v;
   }
