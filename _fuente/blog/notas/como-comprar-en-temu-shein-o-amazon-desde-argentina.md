@@ -1,18 +1,18 @@
 ---
-titulo: Cómo comprar en Temu, Shein o Amazon desde Argentina o México sin sorpresas
-resumen: Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina o México para que el precio final no te sorprenda.
+titulo: Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas
+resumen: Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.
 seccion: negocios
 tema: Ecommerce y ventas
-tags: compras online, aduana, argentina, mexico
+tags: compras online, aduana, argentina, courier
 fecha: 2026-12-21
 imagen: assets/img/blog/compras-internacionales-paquetes.jpg
 imagen_alt: Ilustración de paquetes de cartón con etiquetas de envío internacional en la puerta de una casa de barrio al atardecer, con la vereda mojada
 imagen_pos: center 60%
 fuente: repositorio
 ---
-Comprar en plataformas internacionales como Temu, Shein o Amazon es cada vez más común en Argentina y en México. Los precios suelen ser tentadores, el catálogo es enorme y la compra se hace en minutos. Pero entre el clic en "pagar" y el paquete en tu puerta hay varias etapas, y en cada una puede aparecer un costo o una demora que no tenías en cuenta.
+Comprar en plataformas internacionales como Temu, Shein o Amazon es cada vez más común en Argentina. Los precios suelen ser tentadores, el catálogo es enorme y la compra se hace en minutos. Pero entre el clic en "pagar" y el paquete en tu puerta hay varias etapas, y en cada una puede aparecer un costo o una demora que no tenías en cuenta.
 
-En esta nota te explicamos **cómo funciona el proceso**, qué revisar antes de comprar y qué hacer si algo sale mal. No vas a encontrar tasas ni montos de impuestos: las reglas de importación por envíos cambiaron varias veces en los dos países en los últimos años, y cualquier número puede quedar viejo de un mes a otro. Por eso te indicamos dónde consultar la información oficial vigente.
+En esta nota te explicamos **cómo funciona el proceso**, qué revisar antes de comprar y qué hacer si algo sale mal. No vas a encontrar tasas ni montos de impuestos: las reglas de importación por envíos cambiaron varias veces en los últimos años, y cualquier número puede quedar viejo de un mes a otro. Por eso te indicamos dónde consultar la información oficial vigente.
 
 ## El precio que ves no siempre es el precio final
 
@@ -22,11 +22,11 @@ Cuando comprás en una plataforma del exterior, el costo total puede tener varia
 2. **El envío internacional**, que a veces está incluido y a veces no, o que es gratis solo a partir de cierto monto.
 3. **Los impuestos y aranceles de importación**, que dependen del país, del tipo de producto, de su valor y del régimen por el que entra.
 4. **Cargos del operador logístico**, como la gestión aduanera o la entrega final.
-5. **El costo de pagar en moneda extranjera** con tu tarjeta, que puede incluir conversión, comisiones o percepciones según la normativa de cada país.
+5. **El costo de pagar en moneda extranjera** con tu tarjeta, que puede incluir conversión, comisiones o percepciones según la normativa vigente.
 
 La pregunta clave antes de pagar es: **¿el precio que estoy viendo incluye impuestos y envío, o se cobran aparte?** Algunas plataformas lo muestran en el carrito; otras los cobran al momento de la entrega. Leé el detalle del checkout antes de confirmar.
 
-## Cómo funciona desde Argentina
+## Cómo funciona la compra desde Argentina
 
 ### Courier o correo postal
 
@@ -46,26 +46,14 @@ En Argentina, las compras del exterior suelen llegar por dos vías:
 
 Los consumos en moneda extranjera con tarjeta pueden tener percepciones o recargos según la normativa vigente al momento del pago. Revisá el resumen de tu tarjeta y consultá las reglas actuales en ARCA o en tu banco. Para estimar el valor en pesos, podés usar nuestro [conversor de monedas](../../recursos/conversor-de-monedas/), que muestra el dólar oficial, el MEP y el blue.
 
-## Cómo funciona desde México
+### Compras en Amazon
 
-### Paquetería y plataformas
-
-En México, la mayoría de las compras internacionales llegan por **empresas de mensajería y paquetería**. En muchos casos, la plataforma o la paquetería cobra los impuestos de importación al momento de la compra o antes de la entrega, y el comprador no tiene que hacer ningún trámite adicional. En otros, te pueden contactar para pagar antes de liberar el paquete.
-
-### Qué cambió
-
-Entre 2025 y 2026, México modificó varias veces las reglas para las importaciones por paquetería y los aranceles para productos que vienen de países con los que no tiene tratado comercial. En la práctica, eso significa que **el costo de comprar en algunas plataformas puede cambiar de un mes a otro**.
-
-> **Importante:** las tasas vigentes se publican en el **Diario Oficial de la Federación** ([dof.gob.mx](https://www.dof.gob.mx/)) y en las Reglas Generales de Comercio Exterior del **SAT** ([sat.gob.mx](https://www.sat.gob.mx/)). Antes de una compra grande, revisá la información oficial y el detalle de impuestos que te muestra la plataforma.
-
-### Compras desde Amazon
-
-Amazon tiene sitio en México, con productos de vendedores locales y productos importados. Fijate en la ficha del producto **desde dónde se envía**: un producto que se vende y se envía desde México no pasa por la aduana en tu compra y suele llegar antes.
+Amazon no tiene un sitio local en Argentina: lo que comprás llega desde el exterior por courier. Antes de pagar, fijate en la ficha si el producto **se envía a Argentina** y revisá en el checkout el detalle de envío e impuestos de importación, para saber si se cobran en ese momento o al recibir el paquete.
 
 ## Antes de comprar: la lista de control
 
 - **Mirá quién vende.** En las plataformas grandes conviven la tienda oficial y vendedores externos. Revisá la calificación y las opiniones del vendedor.
-- **Calculá el precio total en tu moneda.** Producto + envío + impuestos. Usá el [conversor de monedas](../../recursos/conversor-de-monedas/).
+- **Calculá el precio total en pesos.** Producto + envío + impuestos. Usá el [conversor de monedas](../../recursos/conversor-de-monedas/).
 - **Revisá los talles.** La ropa y el calzado asiáticos suelen tener otra numeración. Compará en nuestra [tabla de talles](../../recursos/tabla-de-talles/) y leé las medidas en centímetros de la ficha.
 - **Convertí las medidas.** Pulgadas, onzas o libras: pasalas con el [conversor de unidades](../../recursos/conversor-de-unidades/).
 - **Revisá el voltaje.** Un aparato pensado para otra red eléctrica puede no funcionar o necesitar un transformador. Más información en [enchufes y corriente](../../recursos/enchufes-y-corriente/).
@@ -83,11 +71,11 @@ Devolver una compra internacional no siempre es tan fácil como devolver algo co
 - **Leé la política de devoluciones antes de comprar.** Plazo, quién paga el envío de vuelta y si te devuelven el dinero o te dan crédito en la plataforma.
 - **El envío de vuelta puede costar más que el producto.** En productos baratos, algunas plataformas reembolsan sin pedir la devolución; en otros casos, no.
 - **Los impuestos pagados no siempre se recuperan.** Si devolvés el producto, puede que no te devuelvan lo que pagaste de importación.
-- **Usá los canales de reclamo.** Si el producto no llega o no es lo que compraste, abrí el reclamo en la plataforma dentro del plazo. Si pagaste con tarjeta, consultá también con tu banco. Y si no tenés respuesta, en México podés acudir a la [Profeco](https://www.gob.mx/profeco) y en Argentina a [Defensa del Consumidor](https://www.argentina.gob.ar/produccion/defensadelconsumidor).
+- **Usá los canales de reclamo.** Si el producto no llega o no es lo que compraste, abrí el reclamo en la plataforma dentro del plazo. Si pagaste con tarjeta, consultá también con tu banco. Y si no tenés respuesta, podés acudir a [Defensa del Consumidor](https://www.argentina.gob.ar/produccion/defensadelconsumidor).
 
 ## ¿Y si conviene comprarlo en el país?
 
-Antes de comprar afuera, compará con el mercado local. Para muchos productos, sobre todo los voluminosos, los que tienen garantía o los que necesitás rápido, comprar en tu país puede salir parecido o mejor cuando sumás envío, impuestos y tiempo de espera.
+Antes de comprar afuera, compará con el mercado local. Para muchos productos, sobre todo los voluminosos, los que tienen garantía o los que necesitás rápido, comprar en Argentina puede salir parecido o mejor cuando sumás envío, impuestos y tiempo de espera.
 
 <!-- AFILIADO: producto equivalente de alta demanda en Mercado Libre (por ejemplo, organizadores de equipaje o accesorios de tecnología) para comparar precio local -->
 
@@ -100,9 +88,9 @@ Si tenés un emprendimiento, todo esto también te sirve para entender a tu clie
 Antes de tu próxima compra internacional, hacé este ejercicio de cinco minutos:
 
 1. Anotá el **precio del producto y el envío** en la moneda de la plataforma.
-2. Pasalo a tu moneda con el [conversor de monedas](../../recursos/conversor-de-monedas/).
-3. Revisá en el checkout si los **impuestos** están incluidos y, si no, consultá las reglas vigentes en [ARCA](https://www.arca.gob.ar/) o en el [SAT](https://www.sat.gob.mx/).
+2. Pasalo a pesos con el [conversor de monedas](../../recursos/conversor-de-monedas/).
+3. Revisá en el checkout si los **impuestos** están incluidos y, si no, consultá las reglas vigentes en [ARCA](https://www.arca.gob.ar/).
 4. Verificá el **talle** en la [tabla de talles](../../recursos/tabla-de-talles/) y las medidas con el [conversor de unidades](../../recursos/conversor-de-unidades/).
-5. Compará el total con lo que te cuesta el mismo producto en tu país.
+5. Compará el total con lo que te cuesta el mismo producto en Argentina.
 
 Si el número sigue cerrando, comprá tranquilo. Y si no, ya sabés por qué.

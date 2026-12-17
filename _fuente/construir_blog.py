@@ -42,7 +42,7 @@ esc = html.escape
 # ---------- taxonomía: mismas categorías y subcategorías que la Tienda ----------
 CATEGORIAS = {
     # Las 5 primeras son las principales: se muestran con sus subcategorías en el menú Productos.
-    "Café, Té y Mate": ["Mates y bombillas", "Termos y pavas eléctricas", "Café", "Té", "Chocolate"],
+    "Café, Té y Mate": ["Mates y bombillas", "Yerba", "Termos y pavas eléctricas", "Café", "Té", "Chocolate"],
     "Regalos y Kits": ["Kits de mate y café", "Regalos corporativos", "Personalizados"],
     "Artículos Regionales": ["Bolsos materos", "Marroquinería y riñoneras", "Juegos de asado", "Portatermos y llaveros"],
     "Bebidas": ["Vinos", "Cervezas y destilados", "Sin alcohol"],
@@ -58,7 +58,7 @@ CATEGORIAS = {
 }
 PRINCIPALES = 5  # cuántas categorías se muestran con subcategorías en el menú
 TIENDA_TEXTO = {
-    "Café, Té y Mate": "Mates, bombillas, termos, pavas eléctricas, cafés, tés y chocolates seleccionados.",
+    "Café, Té y Mate": "Mates, bombillas, yerba, termos, pavas eléctricas, cafés, tés y chocolates seleccionados.",
     "Regalos y Kits": "Kits armados, regalos personalizados y para empresas.",
     "Artículos Regionales": "Bolsos materos, marroquinería, juegos de asado y artículos con identidad argentina.",
     "Bebidas": "Vinos, cervezas, destilados y bebidas sin alcohol.",

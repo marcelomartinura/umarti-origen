@@ -787,7 +787,8 @@ def portada_pais(productos, temas, cb, cv, pais="Argentina"):
 
 # Detalle de cada subcategoría para la página "Todas las categorías"
 DETALLE = {
-    "Mates y bombillas": ["Mates de madera", "Mates de vidrio", "Mates de calabaza", "Acero y otros", "Bombillas", "Yerba"],
+    "Mates y bombillas": ["Mates de madera", "Mates de vidrio", "Mates de calabaza", "Acero y otros", "Bombillas"],
+    "Yerba": ["Con palo", "Sin palo", "Compuesta y saborizada"],
     "Café": ["En grano", "Molido", "Cápsulas"],
     "Té": ["Tés en hebras", "En saquitos", "Infusiones"],
     "Chocolate": ["Tabletas", "Bombones", "Chocolate en rama"],

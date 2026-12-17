@@ -18,6 +18,23 @@ window.BLOG_INDICE = [
   "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
  },
  {
+  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
+  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
+  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
+  "seccion": "negocios",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Ecommerce y ventas",
+  "fecha": "2026-12-21",
+  "tags": [
+   "compras online",
+   "aduana",
+   "argentina",
+   "courier"
+  ],
+  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
+ },
+ {
   "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
   "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
   "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
@@ -48,23 +65,6 @@ window.BLOG_INDICE = [
    "años 90"
   ],
   "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
- },
- {
-  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina-o-mexico",
-  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina o México sin sorpresas",
-  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina o México para que el precio final no te sorprenda.",
-  "seccion": "negocios",
-  "categoria": "",
-  "subcategoria": "",
-  "tema": "Ecommerce y ventas",
-  "fecha": "2026-12-21",
-  "tags": [
-   "compras online",
-   "aduana",
-   "argentina",
-   "mexico"
-  ],
-  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina-o-mexico/"
  },
  {
   "slug": "oaxaca-costumbres-que-comer-y-errores-del-turista",
