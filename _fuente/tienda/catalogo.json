@@ -1054,6 +1054,492 @@
    "tienda_mx": false,
    "international": false,
    "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0066",
+   "nombre": "Detergente Líquido Lavavajillas Magistral Limón Ultra 750 Ml",
+   "categoria": "Limpieza e Higiene",
+   "subcategoria": "Productos de limpieza",
+   "url_afiliado": "https://meli.la/27JfMTN",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_633156-MLA99335084590_112025-P.webp"
+   ],
+   "precio_ars": 9615,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0067",
+   "nombre": "Pack Cerveza Quilmes Sin Alcohol 473cc X6 Unidades",
+   "categoria": "Bebidas",
+   "subcategoria": "Cervezas y destilados",
+   "url_afiliado": "https://meli.la/2Mr11PV",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_805859-MLA98002586133_112025-P.webp"
+   ],
+   "precio_ars": 9303,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0068",
+   "nombre": "Lysoform Aerosol Lavanda X 495 Ml",
+   "categoria": "Limpieza e Higiene",
+   "subcategoria": "Productos de limpieza",
+   "url_afiliado": "https://meli.la/2x5NSmy",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_693135-MLA99915378143_112025-P.webp"
+   ],
+   "precio_ars": 7539,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0069",
+   "nombre": "Vino Alamos Malbec 750cc",
+   "categoria": "Bebidas",
+   "subcategoria": "Vinos",
+   "url_afiliado": "https://meli.la/1W77mav",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_663024-MLA99935671481_112025-P.webp"
+   ],
+   "precio_ars": 7856,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0070",
+   "nombre": "Juego Cuchillo Y Tenedor Asado Parrillero Tramontina Plenus Color Negro",
+   "categoria": "Artículos Regionales",
+   "subcategoria": "Juegos de asado",
+   "url_afiliado": "https://meli.la/27zKAxg",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_953126-MLA100058455775_122025-P.webp"
+   ],
+   "precio_ars": 10650,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0074",
+   "nombre": "Candado TSA PLANETA ZENOK Negro Combinación 3 Dígitos Aleación Zinc Seguridad Equipaje",
+   "categoria": "Herramientas y Jardín",
+   "subcategoria": "Herramientas",
+   "url_afiliado": "https://meli.la/1cuGY4J",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_871196-MLA99510222756_112025-P.webp"
+   ],
+   "precio_ars": 9999,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0071",
+   "nombre": "Termo Lumilagro de acero inoxidable Luminox 1 litro pico matero Bala",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Termos y pavas eléctricas",
+   "url_afiliado": "https://meli.la/17dEmC3",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_951457-MLA116912331443_082026-P.webp"
+   ],
+   "precio_ars": 51990,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0073",
+   "nombre": "Carpa Iglu Tronador 4 Personas Impermeable Camping Trn4p Kushiro",
+   "categoria": "Deportes y aire libre",
+   "subcategoria": "Camping",
+   "url_afiliado": "https://meli.la/1VzvSxe",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_679147-MLA99948372761_112025-P.webp"
+   ],
+   "precio_ars": 103955,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0077",
+   "nombre": "Panetone Bauducco Panettone Frutas 400g Vanilla",
+   "categoria": "Alimentos",
+   "subcategoria": "Productos dulces",
+   "url_afiliado": "https://meli.la/2uJeehq",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_996805-MLA115914246006_092026-P.webp"
+   ],
+   "precio_ars": 7350,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0078",
+   "nombre": "Aperitivo Aperol 750ml",
+   "categoria": "Bebidas",
+   "subcategoria": "Cervezas y destilados",
+   "url_afiliado": "https://meli.la/2781ZjQ",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_910453-MLA99920841277_112025-P.webp"
+   ],
+   "precio_ars": 17694,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0075",
+   "nombre": "Conservadora Coleman Bolso Termico Plegable P/ 54 Latas 32hs",
+   "categoria": "Deportes y aire libre",
+   "subcategoria": "Camping",
+   "url_afiliado": "https://meli.la/2wQeGs3",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_904788-MLA99475126624_112025-P.webp"
+   ],
+   "precio_ars": 72999,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0079",
+   "nombre": "Mate Stanley Classic Termico Acero Inoxidable Azul",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Mates y bombillas",
+   "url_afiliado": "https://meli.la/2nfoX4b",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_623507-MLA99520222778_112025-P.webp"
+   ],
+   "precio_ars": 38500,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0076",
+   "nombre": "Amoladora Angular 115mm 820w Black & Decker G720",
+   "categoria": "Herramientas y Jardín",
+   "subcategoria": "Herramientas",
+   "url_afiliado": "https://meli.la/2vcKPf2",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_985301-MLA120493623981_102026-P.webp"
+   ],
+   "precio_ars": 66003,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0080",
+   "nombre": "Manguera Expandible 30 Metros con Pico 7 usos",
+   "categoria": "Herramientas y Jardín",
+   "subcategoria": "Jardín",
+   "url_afiliado": "https://meli.la/2J2EEEv",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_650474-MLA96140230597_102025-P.webp"
+   ],
+   "precio_ars": 24699,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0084",
+   "nombre": "Palitos Salados Krachitos Snacks 500gr",
+   "categoria": "Alimentos",
+   "subcategoria": "Snacks",
+   "url_afiliado": "https://meli.la/2H476Lm",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_940474-MLA99928636317_112025-P.webp"
+   ],
+   "precio_ars": 12280,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0083",
+   "nombre": "Set Puntas Y Mechas Bosch P Atornillar Y Perforar",
+   "categoria": "Herramientas y Jardín",
+   "subcategoria": "Herramientas",
+   "url_afiliado": "https://meli.la/11rctuj",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_934423-MLA100031521869_122025-P.webp"
+   ],
+   "precio_ars": 140000,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0085",
+   "nombre": "Alfajor Cachafaz Chocolate Negro Con Dulce De Leche caja x 12 Unidades",
+   "categoria": "Alimentos",
+   "subcategoria": "Alfajores",
+   "url_afiliado": "https://meli.la/1jtwJC4",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_943970-MLA118636286607_102026-P.webp"
+   ],
+   "precio_ars": 29990,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0087",
+   "nombre": "Chocolate De Taza Familiar Aguila 150gr",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Chocolate",
+   "url_afiliado": "https://meli.la/2pXvH2K",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_642545-MLA115644541558_092026-P.webp"
+   ],
+   "precio_ars": 8910,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0086",
+   "nombre": "Cafe Tostado Molido Espresso La Virginia 500 G Sin Tacc",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Café",
+   "url_afiliado": "https://meli.la/2YGNV97",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_868112-MLA99910344201_112025-P.webp"
+   ],
+   "precio_ars": 26127,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0090",
+   "nombre": "Bombones De Chocolate Bon O Bon Pack X 30 Unidades",
+   "categoria": "Alimentos",
+   "subcategoria": "Golosinas",
+   "url_afiliado": "https://meli.la/1XY1Nqc",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_731059-MLA99818418641_112025-P.webp"
+   ],
+   "precio_ars": 12155,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0094",
+   "nombre": "Yerba Mate Mañanita 4 Flex Con Palo Sin Tacc 1kg",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Yerba",
+   "url_afiliado": "https://meli.la/1b3Z2HF",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_758065-MLA99884706925_112025-P.webp"
+   ],
+   "precio_ars": 4050,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0091",
+   "nombre": "Juego Set X 3 Piezas Para Parrilla Con Estuche Kit Asador",
+   "categoria": "Artículos Regionales",
+   "subcategoria": "Juegos de asado",
+   "url_afiliado": "https://meli.la/21DVGJ5",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_906196-MLA95235840152_102025-P.webp"
+   ],
+   "precio_ars": 29000,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0093",
+   "nombre": "Zapatillas Topper Tie Break Amortiguación Para Hombre Liso 44",
+   "categoria": "Moda",
+   "subcategoria": "Zapatos",
+   "url_afiliado": "https://meli.la/1BgicxU",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_750160-MLA99472738542_112025-P.webp"
+   ],
+   "precio_ars": 85283,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0092",
+   "nombre": "Yerba Mate Canarias Tradicional 1 Kg",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Yerba",
+   "url_afiliado": "https://meli.la/1rusjK1",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_814674-MLA99917512495_112025-P.webp"
+   ],
+   "precio_ars": 16731,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0096",
+   "nombre": "Jabón Liquido Skip Bio-enzimas Doypack 3 L",
+   "categoria": "Limpieza e Higiene",
+   "subcategoria": "Productos de limpieza",
+   "url_afiliado": "https://meli.la/2tyDxGr",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_770064-MLA99929778933_112025-P.webp"
+   ],
+   "precio_ars": 16134,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0099",
+   "nombre": "Mochila Matera Eco Cuero Equipo Para Mate Porta Termo Color Negro Con Marrón",
+   "categoria": "Artículos Regionales",
+   "subcategoria": "Bolsos materos",
+   "url_afiliado": "https://meli.la/2QjwVPA",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_740185-MLA81801018984_012025-P.webp"
+   ],
+   "precio_ars": 19500,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
+   "codigo": "UM-0098",
+   "nombre": "Yerba Mate Taragui 4flex 1kg",
+   "categoria": "Café, Té y Mate",
+   "subcategoria": "Yerba",
+   "url_afiliado": "https://meli.la/2ynvd7H",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_832515-MLA99418796462_112025-P.webp"
+   ],
+   "precio_ars": 4265,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
   }
  ]
 }
