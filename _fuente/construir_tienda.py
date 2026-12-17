@@ -461,7 +461,7 @@ def international(productos, cb, cv):
     </div>'''
     main = barra_intl(d) + main
     return page(d, "International Shop: productos con origen y envío internacional | Umarti Origen",
-                f"Productos con origen de distintos países, con envío a {', '.join(paises)}.", main, ["blog", "viajes", "tienda"], en=True)
+                f"Productos con origen de distintos países, con envío a {', '.join(paises)}.", main, ["blog", "viajes", "tienda"], noindex=True, en=True)  # sin catálogo propio todavía: no se indexa (AdSense, 17/12/2026)
 
 
 def notas_relacionadas(p_or_tema, notas, etiquetas=None):
@@ -927,7 +927,7 @@ def indice_envios(envios):
       <div style="height:88px"></div>
     </div>'''
     main = barra_tienda(d, "envios") + main
-    return page(d, "Envíos | Umarti Origen", "Condiciones de envío de Umarti Origen para Argentina e internacional.", main, ["blog", "viajes", "tienda"])  # indexable desde el lanzamiento (15/12/2026)
+    return page(d, "Envíos | Umarti Origen", "Condiciones de envío de Umarti Origen para Argentina e internacional.", main, ["blog", "viajes", "tienda"], noindex=True)  # página índice sin contenido propio: no se indexa (AdSense, 17/12/2026)
 
 
 def pagina_favoritos():
