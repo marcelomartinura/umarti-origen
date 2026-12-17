@@ -119,8 +119,9 @@ def crumbs(depth, items):
     return construir_blog.crumbs(depth, items)
 
 
-def page(depth, title, desc, main, jsonld=None):
+def page(depth, title, desc, main, jsonld=None, noindex=False):
     pre = rel(depth)
+    robots = '\n  <!-- En preparación: se indexa cuando tenga contenido propio -->\n  <meta name="robots" content="noindex, follow">' if noindex else ""
     ld = f'\n  <script type="application/ld+json">\n{json.dumps(jsonld, ensure_ascii=False, indent=2)}\n  </script>' if jsonld else ""
     return f'''<!doctype html>
 <html lang="es">
@@ -128,7 +129,7 @@ def page(depth, title, desc, main, jsonld=None):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
-  <meta name="description" content="{esc(desc)}">
+  <meta name="description" content="{esc(desc)}">{robots}
   <meta property="og:type" content="website">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(desc)}">
@@ -686,6 +687,11 @@ def video_html(url):
     return ""
 
 
+def tiene_detalle(x):
+    """La subpágina En detalle solo se enlaza e indexa cuando el destino tiene contenido propio cargado."""
+    return bool(detalle_html(((x.get("panel") or {}).get("detalle"))))
+
+
 def detalle_html(bloques):
     out = []
     for b in bloques or []:
@@ -731,11 +737,11 @@ def pagina_destino_panel(x):
                "donde_alojarse": (url_servicio("alojamiento", d, x["slug"]), f"Dónde alojarse en {n}: hoteles, cabañas y cupones")}
     for ancla, titulo, corto, campo, fn in secciones:
         extra = clima_html(f.get("clima"), n) if campo == "cuando_ir" else ""
-        if campo == "por_que":
+        if campo == "por_que" and tiene_detalle(x):
             u, _ = enlaces[campo]
             extra += (f'<a class="d-destacado" href="{u}"><span class="dd-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h2l2-2h6l2 2h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="4"/></svg></span>'
                       f'<span class="dd-txt"><b>Conocé {esc(n)} en detalle</b><small>Fotos, videos e historias del destino</small></span><em>Ver →</em></a>')
-        elif campo in enlaces:
+        elif campo in enlaces and campo != "por_que":
             u, t = enlaces[campo]
             extra += f'<a class="d-mas" href="{u}">{esc(t)} →</a>'
         if campo == "como_llegar":
@@ -1090,6 +1096,7 @@ def pagina_sub(x, clave):
               "donde-comer": f"Restaurantes, bares y cafés recomendados, con cupones de descuento.",
               "donde-alojarse": f"Barrios recomendados, hoteles, cabañas y departamentos, con cupones de descuento."}[clave]
     partes = []
+    vacia = clave == "en-detalle" and not tiene_detalle(x)  # sin contenido propio: noindex y sin publicidad (política de AdSense)
     if clave == "en-detalle":
         det = detalle_html(f.get("detalle"))
         if det:
@@ -1119,8 +1126,8 @@ def pagina_sub(x, clave):
             partes.append(f'<div class="of-vacio"><b>Próximamente</b><p>Estamos sumando {"restaurantes" if serv == "gastronomia" else "alojamientos"} y cupones en {esc(n)}.</p></div>')
         pregunta = "¿Tenés un restaurante, bar o café?" if serv == "gastronomia" else "¿Tenés un hotel, una cabaña o un departamento?"
         partes.append(f'<a class="of-publica" href="{rel(d, "mi-empresa/")}?publicar=viajes"><span><b>{pregunta}</b><small>Publicalo en la guía de {esc(n)} y sumá un cupón de descuento.</small></span><em>Publicar →</em></a>')
-    nav = (f'<a href="{rel(d, p_dest(x))}">Guía de {esc(n)}</a><a href="{rel(d, p_dest(x) + "en-detalle/")}" aria-current="page">En detalle</a>'
-           f'<a href="{url_servicio("gastronomia", d, x["slug"])}">Dónde comer</a><a href="{url_servicio("alojamiento", d, x["slug"])}">Dónde alojarse</a>')
+    nav = (f'<a href="{rel(d, p_dest(x))}">Guía de {esc(n)}</a>' + (f'<a href="{rel(d, p_dest(x) + "en-detalle/")}" aria-current="page">En detalle</a>' if tiene_detalle(x) else "")
+           + f'<a href="{url_servicio("gastronomia", d, x["slug"])}">Dónde comer</a><a href="{url_servicio("alojamiento", d, x["slug"])}">Dónde alojarse</a>')
     foto = f.get("foto")
     hero_bg = f' style="--sub-foto:url(\'{esc(foto)}\')"' if foto else ""
     main = f'''    <div class="wrap">
@@ -1131,9 +1138,9 @@ def pagina_sub(x, clave):
       </section>
       {"".join(partes)}
       <a class="d-volver" href="{rel(d, p_dest(x))}">← Volver a la guía de {esc(n)}</a>
-      <div class="ad-fila">{aviso(d, 3)}</div>
+      {"" if vacia else f'<div class="ad-fila">{aviso(d, 3)}</div>'}
     </div>'''
-    return page(d, f"{titulo} | Umarti Viajes", f"{bajada}", main)
+    return page(d, f"{titulo} | Umarti Viajes", f"{bajada}", main, noindex=vacia)
 
 
 def destinos_por_nota():

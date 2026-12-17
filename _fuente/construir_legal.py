@@ -208,6 +208,16 @@ def quienes_somos():
             <li><b>Comercio exterior:</b> notas, recursos y calculadoras para quienes quieren exportar o importar, y el Hub de Oportunidades para conectar compradores y vendedores.</li>
             <li><b>Cupones y recursos:</b> descuentos de comercios aliados y herramientas gratuitas de uso diario.</li>
           </ul>
+          <h2 id="como-trabajamos">Cómo elaboramos el contenido</h2>
+          <ul>
+            <li><b>Fuentes verificables:</b> las notas y guías se arman a partir de fuentes oficiales y públicas (organismos de turismo, aduanas, normativa vigente, datos de los propios productores y comercios) y las citamos cuando un dato es importante.</li>
+            <li><b>Fecha y actualización:</b> cada nota indica su fecha de publicación. Cuando cambia un dato relevante (precios de referencia, requisitos de viaje o de exportación, normativa), la revisamos y actualizamos.</li>
+            <li><b>Recomendaciones independientes:</b> elegimos los productos, destinos y recursos por su origen y su utilidad para el lector. Que un enlace sea de afiliado no cambia lo que recomendamos ni cómo lo presentamos.</li>
+            <li><b>Herramientas con fórmulas explicadas:</b> las calculadoras muestran en qué se basan sus resultados, que son orientativos y no reemplazan el asesoramiento de un profesional (despachante, contador o agente de viajes).</li>
+            <li><b>Correcciones:</b> si encontrás un error o un dato desactualizado, escribinos y lo corregimos.</li>
+          </ul>
+          <h2 id="publicidad">Publicidad y contenido patrocinado</h2>
+          <p>La publicidad se muestra separada del contenido y está identificada como tal. Si alguna vez publicamos una nota patrocinada o en alianza con una marca, lo vamos a indicar claramente al comienzo de la nota.</p>
           <h2 id="como-se-financia">Cómo se financia el sitio</h2>
           <p>El contenido es gratuito. El sitio se sostiene con publicidad y con enlaces de afiliados: si comprás a través de algunos de nuestros enlaces, la tienda nos paga una comisión, sin costo adicional para vos. Por ahora no vendemos productos de forma directa. Más detalle en los <a href="../legal/terminos/">Términos y condiciones</a>.</p>
           <h2 id="ecosistema">Parte del Ecosistema Umarti</h2>
