@@ -1,7 +1,7 @@
 {
  "": {
   "fecha": "2026-12-17",
-  "huella": "c668b88c95e0248303cf66c41a1b92af"
+  "huella": "e51c22f9e2498f70bee8ba42e86545ff"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-14",
@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-17",
-  "huella": "83813e66846ad6f407df67cd47a4cc10"
+  "huella": "b5ab0c2e3649e1ced2b0f5b56e017eb7"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-17",
@@ -25,11 +25,11 @@
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-17",
-  "huella": "afd1da2ebae94b66d093885b1692cd61"
+  "huella": "c6bb398e9cfb0d2277b7098f72885d44"
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-17",
-  "huella": "7afd5e3612ea09800b815a4e61be72ba"
+  "huella": "347006f6990cefd93668e7b132f35515"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-16",
@@ -37,7 +37,7 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-17",
-  "huella": "746021a8c47f5aacb43b6ea8572ed8ca"
+  "huella": "20064040287d3446d9be79364b5658ee"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-17",
@@ -45,31 +45,31 @@
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-17",
-  "huella": "04a545fb79594c29a127b705db7184ec"
+  "huella": "55817219cccdd1f40ea9d7f78e2bb22e"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-17",
-  "huella": "9531fc2ccd3dcd25bc93be743cbfd714"
+  "huella": "a5c0751ffe5f20a730af7b7875c68522"
  },
  "argentina/tienda/mate-de-acero-esmaltado-blanco-con-asas/": {
   "fecha": "2026-12-17",
-  "huella": "b05a1610e438b9d2b85bc00245f70cda"
+  "huella": "26d25922fafaba9c9722d7a4c3b353a9"
  },
  "argentina/tienda/mate-de-madera-torneado-con-pie/": {
   "fecha": "2026-12-17",
-  "huella": "d78cdc4d1aa604be0581e1c563ae2824"
+  "huella": "770ec1ba23fbab7858cf443971ed0b1d"
  },
  "argentina/tienda/mate-de-vidrio-forrado-de-simil-cuero-con-guarda-pampa/": {
   "fecha": "2026-12-17",
-  "huella": "1f1ab07c92ead7e5ab870612c055c9a7"
+  "huella": "48075cfb0048e294f1b1d5817630ba40"
  },
  "argentina/tienda/mate-enlozado-blanco-con-dos-asas/": {
   "fecha": "2026-12-17",
-  "huella": "f788fdf5317fe442c8ee4e8c834ae05b"
+  "huella": "adb7c756db4b882ebeb1239b26c36471"
  },
  "argentina/tienda/mate-forrado-en-simil-cuero-croco/": {
   "fecha": "2026-12-17",
-  "huella": "1729994334638fd5c606750ed3113828"
+  "huella": "82c8b6ae05b71ffcccecd4292a94869c"
  },
  "argentina/tienda/moda/": {
   "fecha": "2026-12-14",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-17",
-  "huella": "0adbde148f8a7e268ed10227eb36f438"
+  "huella": "4c6e73da317f18373aee184433ae61fa"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-14",
@@ -93,15 +93,15 @@
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-17",
-  "huella": "2a07f15302160d243acbd60f90ef9f5d"
+  "huella": "c87cd2a7fd28e6905946bb8578045498"
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-17",
-  "huella": "6af1560fcf8eb36f535f2beeff71c34f"
+  "huella": "6294d29767adb848d69534436ce9cd9e"
  },
  "blog/": {
   "fecha": "2026-12-17",
-  "huella": "817aae6542271f7a3cb52dd0aa6da9b7"
+  "huella": "1be6907ec95690d6cddef79c91e6383b"
  },
  "blog/autor/marcelo-uranga/": {
   "fecha": "2026-12-14",
@@ -109,7 +109,7 @@
  },
  "blog/como-curar-un-mate-de-palo-santo/": {
   "fecha": "2026-12-17",
-  "huella": "5e68717f110a629b3f316d03eb6a6bc5"
+  "huella": "606cb75c29c6f0b2cfd084b3302a21b9"
  },
  "blog/como-curar-un-mate/": {
   "fecha": "2026-12-14",
@@ -117,11 +117,11 @@
  },
  "blog/como-limpiar-la-bombilla-del-mate/": {
   "fecha": "2026-12-17",
-  "huella": "08ef2c531cb761b7c3c97954ab0e15f4"
+  "huella": "731df4db391b6faac48e8ede22b1368a"
  },
  "blog/como-preparar-un-buen-mate/": {
   "fecha": "2026-12-17",
-  "huella": "34c9889e8651e37ebfba3c8382045fa4"
+  "huella": "24ffa1569000d6474237857374998da8"
  },
  "blog/como-usar-la-mesa-de-negociacion/": {
   "fecha": "2026-12-14",
@@ -181,7 +181,7 @@
  },
  "blog/etiqueta/mate/": {
   "fecha": "2026-12-17",
-  "huella": "57b1610d56b4164f1115b0a69a9fc419"
+  "huella": "afe9d5a77c71987ffae1587ffe27376e"
  },
  "blog/etiqueta/mates-artesanales/": {
   "fecha": "2026-12-14",
@@ -233,7 +233,7 @@
  },
  "blog/molienda-de-cafe-segun-tu-cafetera/": {
   "fecha": "2026-12-17",
-  "huella": "f84f72ebcc7e712a30b98f9f3f640f83"
+  "huella": "770cd36a7ab3caaf48b24212c6f058ba"
  },
  "blog/negocios/": {
   "fecha": "2026-12-14",
@@ -261,11 +261,11 @@
  },
  "blog/productos/": {
   "fecha": "2026-12-17",
-  "huella": "458f57308c0a0078b914e4cd9e720a50"
+  "huella": "8501d8ccf3deed63c392176371412c4a"
  },
  "blog/productos/cafe-te-y-mate/": {
   "fecha": "2026-12-17",
-  "huella": "06fcd9416a6b373316be6de53b9cbd14"
+  "huella": "b52597538f77d0287d00bcc3f6e5b121"
  },
  "blog/productos/cafe-te-y-mate/cafe/": {
   "fecha": "2026-12-14",
@@ -273,7 +273,7 @@
  },
  "blog/productos/cafe-te-y-mate/mates-y-bombillas/": {
   "fecha": "2026-12-17",
-  "huella": "3b4a53a989f89ee056959e3a557a8b61"
+  "huella": "a2e9bc1c20fd8507fe3a540d53dd2744"
  },
  "blog/productos/salud-y-bienestar/": {
   "fecha": "2026-12-14",
@@ -293,11 +293,11 @@
  },
  "blog/tipos-de-mate/": {
   "fecha": "2026-12-17",
-  "huella": "07aed72ea92cf5fac2914e3d0cec31f9"
+  "huella": "d02d3609d743e43c9dba77661698356b"
  },
  "blog/tips-para-una-mejor-higiene-bucal/": {
   "fecha": "2026-12-17",
-  "huella": "3651fa23de1b22763dec915c898454dd"
+  "huella": "20926b0dbb300b61cb9ed57385488569"
  },
  "contacto/": {
   "fecha": "2026-12-14",
@@ -329,7 +329,7 @@
  },
  "mate/": {
   "fecha": "2026-12-17",
-  "huella": "bd4f518d134d9d73e35ba1d753b0d34a"
+  "huella": "e51487a7c691036345cb67de7a62c162"
  },
  "oportunidades-globales/como-funciona/": {
   "fecha": "2026-12-14",
