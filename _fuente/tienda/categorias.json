@@ -7,6 +7,7 @@
    "mate"
   ],
   "recursos": [
+   "calculadora-de-consumo-de-yerba",
    "conversor-de-monedas"
   ],
   "imagen": "assets/img/categorias/cafe-te-y-mate.jpg",
@@ -25,6 +26,7 @@
   "bajada": "Bolsos materos, marroquinería, juegos de asado y artículos con identidad argentina.",
   "temas": [],
   "recursos": [
+   "calculadora-de-asado-por-persona",
    "tabla-de-talles"
   ]
  },
@@ -99,6 +101,8 @@
   "bajada": "Mochilas, bolsos, valijas, organizadores de equipaje, adaptadores y accesorios para tu próximo viaje.",
   "temas": [],
   "recursos": [
+   "calculadora-de-presupuesto-de-viaje",
+   "calculadora-de-nafta-para-viajes",
    "enchufes-y-corriente",
    "diferencia-horaria",
    "conversor-de-unidades"

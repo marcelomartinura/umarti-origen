@@ -17,7 +17,7 @@
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-17",
-  "huella": "29dbea6fa23399933b4b80548ccb3cdf"
+  "huella": "29f27b342581c7364a5a9e08e78e8caf"
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-17",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-17",
-  "huella": "f529453a1fa12fa809f71326410fd62c"
+  "huella": "3c6c8bed905faad4ddc3e440a8f4bba0"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-17",
@@ -77,7 +77,7 @@
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2026-12-17",
-  "huella": "9ba054b4cb2123e1d22ceb59b31115d0"
+  "huella": "95c13d39d68e0754805ecaff726b3e32"
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-17",
@@ -409,19 +409,59 @@
  },
  "recursos/": {
   "fecha": "2026-12-17",
-  "huella": "62c7062c26fb0875cffa4dc64d7b8d22"
+  "huella": "dd969486509fe15245918ee09713b82b"
+ },
+ "recursos/calculadora-cuotas-o-contado/": {
+  "fecha": "2026-12-17",
+  "huella": "096a7f65ab8599ff93eccf900487b4e3"
+ },
+ "recursos/calculadora-de-asado-por-persona/": {
+  "fecha": "2026-12-17",
+  "huella": "2a4f47887c3288ea5795e813f268b520"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
   "huella": "7a5d4704020a62a56b415579cef7ccdb"
  },
+ "recursos/calculadora-de-consumo-de-yerba/": {
+  "fecha": "2026-12-17",
+  "huella": "3910cb4bf474bcf793ce522868723a87"
+ },
+ "recursos/calculadora-de-consumo-electrico/": {
+  "fecha": "2026-12-17",
+  "huella": "81f38e5cc75169f605540cce29698cd8"
+ },
  "recursos/calculadora-de-exportacion/": {
   "fecha": "2026-12-17",
   "huella": "6fd5558a75278ef038b62f00e28b7fe7"
  },
+ "recursos/calculadora-de-impuestos-por-compras-en-el-exterior/": {
+  "fecha": "2026-12-17",
+  "huella": "228e519ee7e70cc7badd5bcf89ec0357"
+ },
+ "recursos/calculadora-de-interes-compuesto/": {
+  "fecha": "2026-12-17",
+  "huella": "d9bdc557c28c0acfc60d2bb6ee11dbe8"
+ },
+ "recursos/calculadora-de-nafta-para-viajes/": {
+  "fecha": "2026-12-17",
+  "huella": "7487f4a3fe9f8e40433e1d42210f69fd"
+ },
  "recursos/calculadora-de-precio-y-margen/": {
   "fecha": "2026-12-17",
   "huella": "10f38b9c6c5e96c62445694a7b24bc56"
+ },
+ "recursos/calculadora-de-presupuesto-de-viaje/": {
+  "fecha": "2026-12-17",
+  "huella": "99ff57269e5582c142ee0e818e1d508d"
+ },
+ "recursos/calculadora-de-propinas/": {
+  "fecha": "2026-12-17",
+  "huella": "b8f050951849a2e7fecba7e4c7bf57ec"
+ },
+ "recursos/calculadora-dolar-tarjeta/": {
+  "fecha": "2026-12-17",
+  "huella": "29dbf5b6b8fa739925469a084a6811ca"
  },
  "recursos/conversor-de-monedas/": {
   "fecha": "2026-12-17",
@@ -433,15 +473,15 @@
  },
  "recursos/conversor-de-unidades/": {
   "fecha": "2026-12-17",
-  "huella": "3d3e560a0ee59c96eed41be05ced4af6"
+  "huella": "cec16d42f6809536ee5e36246351e345"
  },
  "recursos/diferencia-horaria/": {
   "fecha": "2026-12-17",
-  "huella": "b56a1f7333de073ea7ffe664f423ec4d"
+  "huella": "f63b52c7b69a2be43616f1cdfed9c2e4"
  },
  "recursos/enchufes-y-corriente/": {
   "fecha": "2026-12-17",
-  "huella": "16b258b3303403cd22ee638f93c5591a"
+  "huella": "ca202a39ec4c0b97d433defd4169e110"
  },
  "recursos/tabla-de-talles/": {
   "fecha": "2026-12-17",

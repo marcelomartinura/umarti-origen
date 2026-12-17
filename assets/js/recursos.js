@@ -401,6 +401,279 @@
     pintar();
   })();
 
+  /* =====================================================================
+     Calculadoras, tanda 1 (diciembre de 2026)
+     ===================================================================== */
+  var n1 = nf(1);
+  function vacio(id) { var e = $('#' + id); return !e || e.value.trim() === ''; }
+  function pesos(v, dec) { return '$ ' + plata(v, dec === undefined ? (Math.abs(v) >= 1000 ? 0 : 2) : dec); }
+  function segmento(sel, attr, fn) {
+    var bs = $$(sel + ' [data-' + attr + ']');
+    bs.forEach(function (b) {
+      b.addEventListener('click', function () { bs.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); fn(b.dataset[attr]); });
+    });
+  }
+  function barras(partes) {
+    var tot = partes.reduce(function (s, p) { return s + Math.max(p[1], 0); }, 0);
+    return '<div class="stack">' + partes.map(function (p) { return '<span class="' + p[2] + '" style="flex:' + Math.max(p[1], 0) + '" title="' + p[0] + '"></span>'; }).join('') + '</div>' +
+      kv(partes.map(function (p) { return ['<i class="dot ' + p[2] + '"></i>' + p[0], p[3] + ' <small>' + pct(tot ? p[1] / tot : 0) + '</small>']; }));
+  }
+  /* dólar oficial de referencia (DolarApi): completa el campo si el usuario no escribió nada */
+  function dolarOficial(idCampo, idNota, fn) {
+    fetch('https://dolarapi.com/v1/dolares').then(function (r) { return r.json(); }).then(function (lista) {
+      var of = lista.filter(function (x) { return x.casa === 'oficial'; })[0];
+      var tj = lista.filter(function (x) { return x.casa === 'tarjeta'; })[0];
+      if (!of || !of.venta) throw new Error('sin datos');
+      var campo = $('#' + idCampo);
+      if (campo.value.trim() === '') campo.value = of.venta;
+      campo.placeholder = 'Pesos por dólar';
+      var f = Date.parse(of.fechaActualizacion);
+      $('#' + idNota).textContent = 'Dólar oficial de referencia (venta): $ ' + plata(of.venta, 2) + (f ? ', actualizado el ' + new Date(f).toLocaleString('es-AR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '') + '. Podés cambiarlo.';
+      if (fn) fn(of, tj);
+    }).catch(function () {
+      var campo = $('#' + idCampo);
+      campo.placeholder = 'Ej.: el dólar oficial de hoy';
+      $('#' + idNota).textContent = 'No se pudo cargar la cotización: escribí el dólar oficial de hoy.';
+      if (fn) fn(null, null);
+    });
+  }
+
+  /* ---------- 10. Impuestos por compras en el exterior ---------- */
+  if ($('[data-tool="imp-exterior"]')) (function () {
+    function calc() {
+      $('#ie-perc-fld').hidden = !$('#ie-tarjeta').checked;
+      var base = num('ie-precio') + num('ie-envio'), franq = num('ie-franq'), tc = num('ie-tc');
+      var exc = Math.max(0, base - franq), trib = exc * num('ie-trib') / 100;
+      var baseIva = $('#ie-iva-base').value === 'tot' ? base + trib : exc + trib, iva = baseIva * num('ie-iva') / 100;
+      var gastos = num('ie-gastos'), totUsd = base + trib + iva + gastos;
+      var perc = $('#ie-tarjeta').checked ? base * num('ie-perc') / 100 : 0;
+      var faltan = vacio('ie-trib') && vacio('ie-iva');
+      var html = '';
+      if (tc > 0) {
+        var totArs = (totUsd + perc) * tc;
+        html += '<div class="res-hero"><small>Total estimado en pesos</small><b>' + pesos(totArs, 0) + '</b><span>US$ ' + plata(totUsd + perc, 2) + ' al tipo de cambio de $ ' + plata(tc, 2) + '</span></div>';
+      } else {
+        html += '<div class="res-hero"><small>Total estimado en dólares</small><b>US$ ' + plata(totUsd + perc, 2) + '</b><span>Cargá el tipo de cambio para verlo en pesos.</span></div>';
+      }
+      var fila = function (v) { return 'US$ ' + plata(v, 2) + (tc > 0 ? ' <small>$ ' + plata(v * tc, 0) + '</small>' : ''); };
+      html += kv([
+        ['Productos + envío', fila(base)],
+        ['Excedente sobre la franquicia', fila(exc)],
+        ['Tributos de importación', fila(trib)],
+        ['IVA', fila(iva)],
+        ['Gastos del courier', fila(gastos)]].concat($('#ie-tarjeta').checked ? [['Percepción con tarjeta', fila(perc)]] : []).concat([
+        ['Impuestos sobre el precio', pct(base ? (trib + iva + perc) / base : 0), 'big']]));
+      if (faltan) html += '<p class="res-alert">Completá los tributos y el IVA vigentes (están en arca.gob.ar) para ver cuánto pagás de impuestos.</p>';
+      else if (franq > 0 && base <= franq) html += '<p class="res-note">Tu compra no supera la franquicia que cargaste: no pagás tributos sobre el excedente. Revisá si se aplica IVA sobre el total.</p>';
+      $('#ie-out').innerHTML = html;
+    }
+    on(['ie-precio', 'ie-envio', 'ie-franq', 'ie-trib', 'ie-iva', 'ie-iva-base', 'ie-gastos', 'ie-tc', 'ie-tarjeta', 'ie-perc'], calc); calc();
+    dolarOficial('ie-tc', 'ie-tc-nota', calc);
+  })();
+
+  /* ---------- 11. Dólar tarjeta ---------- */
+  if ($('[data-tool="dolar-tarjeta"]')) (function () {
+    function calc() {
+      var usd = num('dt-monto'), tc = num('dt-tc');
+      if (!(tc > 0)) { $('#dt-out').innerHTML = '<p class="res-alert">Cargá el dólar oficial de hoy para calcular.</p>'; return; }
+      var base = usd * tc, perc = base * num('dt-perc') / 100, iva = base * num('dt-iva') / 100, iibb = base * num('dt-iibb') / 100;
+      var tot = base + perc + iva + iibb;
+      var html = '<div class="res-hero"><small>Pagás en pesos</small><b>' + pesos(tot, 2) + '</b><span>dólar tarjeta resultante: $ ' + plata(usd ? tot / usd : tc, 2) + ' por dólar</span></div>' +
+        barras([['Consumo al dólar oficial', base, 'c1', pesos(base, 2)], ['Percepciones', perc, 'c2', pesos(perc, 2)], ['IVA servicios digitales', iva, 'c3', pesos(iva, 2)], ['Impuesto provincial', iibb, 'c4', pesos(iibb, 2)]]);
+      if (vacio('dt-perc') && vacio('dt-iva')) html += '<p class="res-note">Sin percepciones ni impuestos cargados, el resultado es solo el consumo al dólar oficial. Completalos con los valores vigentes.</p>';
+      $('#dt-out').innerHTML = html;
+    }
+    on(['dt-monto', 'dt-tc', 'dt-perc', 'dt-iva', 'dt-iibb'], calc); calc();
+    dolarOficial('dt-tc', 'dt-tc-nota', function (of, tj) {
+      if (tj && tj.venta) $('#dt-ref').innerHTML = 'Como referencia, DolarApi informa un dólar tarjeta de $ ' + plata(tj.venta, 2) + ' (fuente no oficial). Compará con tu resultado.';
+      calc();
+    });
+  })();
+
+  /* ---------- 12. Cuotas o contado ---------- */
+  if ($('[data-tool="cuotas"]')) (function () {
+    function va(cuota, n, i, dif) { var s = 0; for (var k = 0; k < n; k++) s += cuota / Math.pow(1 + i, k + (dif ? 1 : 0)); return s; }
+    function calc() {
+      var lista = num('cc-precio'), n = Math.max(1, Math.round(num('cc-n'))), dif = $('#cc-dif').checked;
+      var contado = lista * (1 - num('cc-desc') / 100), totalCuotas = lista * (1 + num('cc-rec') / 100), cuota = totalCuotas / n;
+      var i = num('cc-inf') / 100, v = va(cuota, n, i, dif), dif2 = contado - v;
+      var conviene = Math.abs(dif2) < 0.005 * contado ? 'igual' : dif2 > 0 ? 'cuotas' : 'contado';
+      // inflación mensual a la que las dos opciones dan lo mismo (búsqueda binaria)
+      var eq = null;
+      if (va(cuota, n, 0, dif) > contado) {
+        var lo = 0, hi = 1;
+        if (va(cuota, n, hi, dif) <= contado) { for (var it = 0; it < 80; it++) { var mid = (lo + hi) / 2; if (va(cuota, n, mid, dif) > contado) lo = mid; else hi = mid; } eq = (lo + hi) / 2; }
+      } else eq = 0;
+      var titulo = conviene === 'igual' ? 'Da prácticamente lo mismo' : conviene === 'cuotas' ? 'Conviene pagar en cuotas' : 'Conviene pagar de contado';
+      var html = '<div class="res-hero' + (conviene === 'contado' ? ' neg' : '') + '"><small>Con ' + nf(1).format(i * 100) + '% de inflación mensual</small><b>' + titulo + '</b><span>' +
+        (conviene === 'igual' ? 'La diferencia es menor al 0,5% del precio.' : 'Ahorrás ' + pesos(Math.abs(dif2), 0) + ' en pesos de hoy') + '</span></div>' +
+        kv([['Precio de contado con descuento', pesos(contado, 0)],
+            [n + ' cuotas de', pesos(cuota, 2)],
+            ['Total en cuotas (sin descontar inflación)', pesos(totalCuotas, 0)],
+            ['Valor actual de las cuotas', pesos(v, 0), 'big'],
+            ['Inflación mensual que las iguala', eq === null ? 'más de 100%' : eq === 0 && va(cuota, n, 0, dif) <= contado ? 'las cuotas ya son más baratas' : nf(2).format(eq * 100) + '%']]) +
+        '<p class="res-note">' + (eq !== null && eq > 0 ? 'Si esperás una inflación mensual mayor a <b>' + nf(2).format(eq * 100) + '%</b>, conviene financiar; si esperás menos, conviene el contado.' : '') + '</p>';
+      $('#cc-out').innerHTML = html;
+    }
+    on(['cc-precio', 'cc-desc', 'cc-n', 'cc-rec', 'cc-inf', 'cc-dif'], calc); calc();
+  })();
+
+  /* ---------- 13. Interés compuesto ---------- */
+  if ($('[data-tool="interes"]')) (function () {
+    function calc() {
+      var ini = num('ic-ini'), mes = num('ic-mes'), tasa = num('ic-tasa') / 100, anios = Math.min(50, Math.max(1, Math.round(num('ic-anios')))), cap = +$('#ic-cap').value;
+      var r = Math.pow(1 + tasa / cap, cap / 12) - 1, saldo = ini, aportado = ini, filas = [];
+      for (var m = 1; m <= anios * 12; m++) {
+        saldo = saldo * (1 + r) + mes; aportado += mes;
+        if (m % 12 === 0) filas.push([m / 12, aportado, saldo - aportado, saldo]);
+      }
+      var gan = saldo - aportado;
+      $('#ic-out').innerHTML = '<div class="res-hero"><small>Saldo al cabo de ' + anios + (anios === 1 ? ' año' : ' años') + '</small><b>$ ' + plata(saldo, 0) + '</b><span>tasa efectiva anual: ' + nf(2).format((Math.pow(1 + r, 12) - 1) * 100) + '%</span></div>' +
+        barras([['Lo que aportaste', aportado, 'c1', '$ ' + plata(aportado, 0)], ['Intereses ganados', gan, 'c5', '$ ' + plata(gan, 0)]]);
+      var max = saldo || 1;
+      $('#ic-tabla tbody').innerHTML = filas.map(function (f) {
+        return '<tr><td><b>' + f[0] + '</b></td><td>$ ' + plata(f[1], 0) + '</td><td>$ ' + plata(f[2], 0) + '</td><td><b>$ ' + plata(f[3], 0) + '</b><span class="bar" style="width:' + (f[3] / max * 100).toFixed(1) + '%"></span></td></tr>';
+      }).join('');
+    }
+    on(['ic-ini', 'ic-mes', 'ic-tasa', 'ic-anios', 'ic-cap'], calc); calc();
+  })();
+
+  /* ---------- 14. Presupuesto de viaje ---------- */
+  if ($('[data-tool="presupuesto"]')) (function () {
+    var D = window.PV_DESTINOS || [];
+    var EJ = { ARS: [70000, 30000, 10000, 40000], MXN: [1500, 600, 250, 1000], USD: [80, 35, 15, 50] };
+    var CAMPOS = ['pv-aloj', 'pv-com', 'pv-trans', 'pv-exc'], tocado = false;
+    var SIM = { ARS: '$', MXN: 'MX$', USD: 'US$' };
+    function ejemplo() { var e = EJ[$('#pv-mon').value]; CAMPOS.forEach(function (id, k) { $('#' + id).value = e[k]; }); $('#pv-ej').hidden = false; }
+    function destino() {
+      var s = $('#pv-dest').value, x = D.filter(function (d) { return d.s === s; })[0];
+      if (x) {
+        $('#pv-mon').value = x.k === 'argentina' ? 'ARS' : x.k === 'mexico' ? 'MXN' : 'USD';
+        $('#pv-dias').value = x.d; $('#pv-noches').value = Math.max(0, x.d - 1);
+        $('#pv-guia').innerHTML = 'Días recomendados en la guía: <b>' + esc(x.dias) + '</b>. <a href="' + esc(x.u) + '">Ver la guía de ' + esc(x.n) + ' →</a>';
+      } else $('#pv-guia').innerHTML = '<a href="../../viajes/destinos/">Ver todos los destinos de Umarti Viajes →</a>';
+      if (!tocado) ejemplo();
+      calc();
+    }
+    function calc() {
+      var s = SIM[$('#pv-mon').value], f = function (v) { return s + ' ' + plata(v, v >= 1000 || s !== 'US$' ? 0 : 2); };
+      var dias = Math.max(1, Math.round(num('pv-dias'))), noches = Math.max(0, Math.round(num('pv-noches'))), pers = Math.max(1, Math.round(num('pv-pers')));
+      var aloj = num('pv-aloj') * noches, com = num('pv-com') * pers * dias, trans = num('pv-trans') * dias, exc = num('pv-exc') * pers, pas = num('pv-pas') * pers, otros = num('pv-otros');
+      var sub = aloj + com + trans + exc + pas + otros, imp = sub * num('pv-imp') / 100, tot = sub + imp;
+      $('#pv-out').innerHTML = '<div class="res-hero"><small>Presupuesto total</small><b>' + f(tot) + '</b><span>' + f(tot / pers) + ' por persona · ' + f(tot / dias) + ' por día</span></div>' +
+        barras([['Alojamiento', aloj, 'c1', f(aloj)], ['Comidas', com, 'c2', f(com)], ['Transporte', trans, 'c3', f(trans)], ['Excursiones y entradas', exc, 'c4', f(exc)],
+                ['Pasajes y otros', pas + otros, 'c5', f(pas + otros)], ['Imprevistos', imp, 'cneg', f(imp)]]) +
+        (tocado ? '' : '<p class="res-note">Estás viendo <b>valores de ejemplo</b>. Cambialos por tus precios para tener tu presupuesto real.</p>');
+    }
+    CAMPOS.forEach(function (id) { $('#' + id).addEventListener('input', function () { tocado = true; $('#pv-ej').hidden = true; }); });
+    $('#pv-dest').addEventListener('change', destino);
+    $('#pv-mon').addEventListener('change', function () { if (!tocado) ejemplo(); calc(); });
+    on(['pv-dias', 'pv-noches', 'pv-pers', 'pv-imp', 'pv-aloj', 'pv-com', 'pv-trans', 'pv-exc', 'pv-pas', 'pv-otros'], calc);
+    var q = new URLSearchParams(location.search).get('d');
+    if (q && D.some(function (d) { return d.s === q; })) $('#pv-dest').value = q;
+    destino();
+  })();
+
+  /* ---------- 15. Nafta para viajes ---------- */
+  if ($('[data-tool="nafta"]')) (function () {
+    function calc() {
+      var iv = $('#nf-iv').checked ? 2 : 1, km = num('nf-km') * iv, litros = km * num('nf-cons') / 100;
+      var comb = litros * num('nf-precio'), peajes = num('nf-peajes') * iv, tot = comb + peajes, pers = Math.max(1, Math.round(num('nf-pers')));
+      $('#nf-out').innerHTML = '<div class="res-hero"><small>Costo total del viaje</small><b>' + pesos(tot, 0) + '</b><span>' + (pers > 1 ? pesos(tot / pers, 0) + ' por persona' : 'para ' + plata(km, 0) + ' km') + '</span></div>' +
+        kv([['Distancia total', plata(km, 0) + ' km'], ['Combustible', n1.format(litros) + ' litros'], ['Costo del combustible', pesos(comb, 0)], ['Peajes', pesos(peajes, 0)],
+            ['Costo por kilómetro', km ? pesos(tot / km, 2) : '—'], ['Por persona', pesos(tot / pers, 0), 'big']]);
+    }
+    on(['nf-km', 'nf-cons', 'nf-precio', 'nf-peajes', 'nf-pers', 'nf-iv'], calc); calc();
+  })();
+
+  /* ---------- 16. Propinas ---------- */
+  if ($('[data-tool="propinas"]')) (function () {
+    segmento('#pp-seg', 'pp', function (v) { $('#pp-pct').value = v; calc(); });
+    function calc() {
+      var monto = num('pp-monto'), p = num('pp-pct') / 100, pers = Math.max(1, Math.round(num('pp-pers'))), red = +$('#pp-red').value;
+      $$('#pp-seg [data-pp]').forEach(function (b) { b.setAttribute('aria-pressed', String(+b.dataset.pp === num('pp-pct'))); });
+      var prop = monto * p, cada = (monto + prop) / pers;
+      if (red > 0) cada = Math.ceil(cada / red - 1e-9) * red;
+      var total = red > 0 ? cada * pers : monto + prop, propFinal = total - monto;
+      $('#pp-out').innerHTML = '<div class="res-hero"><small>Paga cada persona</small><b>$ ' + plata(cada, red >= 1 ? 0 : 2) + '</b><span>' + pers + (pers === 1 ? ' persona' : ' personas') + '</span></div>' +
+        kv([['Propina (' + nf(1).format(p * 100) + '%)', '$ ' + plata(prop, 2)], ['Total con propina', '$ ' + plata(monto + prop, 2)]].concat(red > 0 ? [
+          ['Total con redondeo', '$ ' + plata(total, 0), 'big'], ['Propina final', '$ ' + plata(propFinal, 2) + ' <small>' + pct(monto ? propFinal / monto : 0) + '</small>']] : [['Total a pagar', '$ ' + plata(total, 2), 'big']]));
+    }
+    on(['pp-monto', 'pp-pct', 'pp-pers', 'pp-red'], calc); calc();
+  })();
+
+  /* ---------- 17. Asado por persona ---------- */
+  if ($('[data-tool="asado"]')) (function () {
+    var ap = 1;
+    segmento('#as-ap', 'ap', function (v) { ap = +v; calc(); });
+    function calc() {
+      var ad = Math.max(0, Math.round(num('as-ad'))), ni = Math.max(0, Math.round(num('as-ni'))), eq = (ad + ni / 2) * ap;
+      var ch = function (id) { return $('#' + id).checked; };
+      var carne = eq * 0.3, chor = ch('as-cho') ? Math.ceil(eq) : 0, morc = ch('as-cho') ? Math.ceil(eq / 2) : 0, ach = ch('as-ach') ? eq * 0.06 : 0;
+      var pan = ch('as-ens') ? eq * 0.1 : 0, ens = ch('as-ens') ? eq * 0.2 : 0;
+      var ambos = ch('as-vino') && ch('as-cer') ? 0.6 : 1;
+      var vino = ch('as-vino') ? ad * 0.35 * ambos : 0, cer = ch('as-cer') ? ad * 0.6 * ambos : 0, gas = ch('as-gas') ? ad * 0.5 + ni * 0.75 : 0;
+      var kgParrilla = carne + chor * 0.1 + morc * 0.1 + ach, carbon = ad + ni ? Math.max(3, kgParrilla) : 0;
+      var kg = function (v) { return n1.format(v) + ' kg'; };
+      var filas = [['Carne (cortes)', kg(carne), 'big']];
+      if (ch('as-cho')) filas.push(['Chorizos', chor + ' u.'], ['Morcillas', morc + ' u.']);
+      if (ch('as-ach')) filas.push(['Achuras', kg(ach)]);
+      if (ch('as-ens')) filas.push(['Pan', kg(pan)], ['Verdura para ensaladas', kg(ens)]);
+      if (ch('as-vino')) filas.push(['Vino', Math.ceil(vino / 0.75) + ' botellas de 750 ml <small>' + n1.format(vino) + ' l</small>']);
+      if (ch('as-cer')) filas.push(['Cerveza', Math.ceil(cer) + ' litros <small>' + Math.ceil(cer / 0.473) + ' latas de 473 ml</small>']);
+      if (ch('as-gas')) filas.push(['Gaseosa o agua', Math.ceil(gas / 2.25) + ' botellas de 2,25 l <small>' + n1.format(gas) + ' l</small>']);
+      filas.push(['Carbón', kg(carbon) + ' <small>' + Math.ceil(carbon / 4) + ' bolsas de 4 kg</small>']);
+      $('#as-out').innerHTML = (ad + ni ? '<div class="res-hero"><small>Para ' + (ad + ni) + ((ad + ni) === 1 ? ' persona' : ' personas') + '</small><b>' + kg(kgParrilla) + '</b><span>de carne, chorizos y achuras en total</span></div>' + kv(filas)
+        : '<p class="res-alert">Cargá la cantidad de invitados.</p>');
+    }
+    on(['as-ad', 'as-ni', 'as-ach', 'as-cho', 'as-ens', 'as-vino', 'as-cer', 'as-gas'], calc); calc();
+  })();
+
+  /* ---------- 18. Consumo de yerba ---------- */
+  if ($('[data-tool="yerba"]')) (function () {
+    function calc() {
+      var gDia = num('ym-veces') * num('ym-g') * Math.max(1, Math.round(num('ym-ceb'))), mes = gDia * 30 / 1000, anio = gDia * 365 / 1000;
+      var precio = num('ym-precio'), pers = Math.max(1, Math.round(num('ym-pers')));
+      var filas = [['Por día', plata(gDia, 0) + ' g'], ['Por mes (30 días)', plata(mes, 2) + ' kg', 'big'], ['Por año', n1.format(anio) + ' kg'],
+                   ['Un kilo te dura', gDia ? n1.format(1000 / gDia) + ' días' : '—'], ['Paquetes de 1 kg por mes', gDia ? n1.format(mes) : '—']];
+      if (precio > 0) filas.push(['Gasto por mes', pesos(mes * precio, 0)], ['Gasto por año', pesos(anio * precio, 0)]);
+      if (precio > 0 && pers > 1) filas.push(['Gasto por persona por mes', pesos(mes * precio / pers, 0)]);
+      $('#ym-out').innerHTML = '<div class="res-hero"><small>Consumís por mes</small><b>' + plata(mes, 2) + ' kg</b><span>' + n1.format(anio) + ' kg por año</span></div>' + kv(filas);
+    }
+    on(['ym-veces', 'ym-g', 'ym-ceb', 'ym-pers', 'ym-precio'], calc); calc();
+  })();
+
+  /* ---------- 19. Consumo eléctrico ---------- */
+  if ($('[data-tool="electrico"]')) (function () {
+    var tb = $('#ce-tabla tbody');
+    function calc() {
+      var precio = num('ce-precio'), dias = num('ce-dias'), tot = 0, items = [];
+      $$('tr', tb).forEach(function (tr) {
+        var v = function (c) { var x = parseFloat($(c, tr).value); return isFinite(x) ? x : 0; };
+        var kwh = v('.ce-cant') * v('.ce-w') * v('.ce-h') * dias / 1000, on = $('.ce-on', tr).checked;
+        tr.classList.toggle('off', !on);
+        $('.ce-kwh', tr).textContent = n1.format(kwh);
+        $('.ce-costo', tr).textContent = precio > 0 ? '$ ' + plata(kwh * precio, 0) : '—';
+        if (on) { tot += kwh; var n = $('.ce-nombre', tr); items.push([n ? n.value || 'Otro artefacto' : tr.cells[0].textContent.trim(), kwh]); }
+      });
+      items.sort(function (a, b) { return b[1] - a[1]; });
+      var top = items.slice(0, 3).filter(function (x) { return x[1] > 0; });
+      $('#ce-out').innerHTML = '<div class="res-hero"><small>Consumo por mes de lo que marcaste</small><b>' + n1.format(tot) + ' kWh</b><span>' +
+        (precio > 0 ? 'unos ' + pesos(tot * precio, 0) + ' por mes, sin cargos fijos ni impuestos' : 'cargá el precio del kWh para ver el costo') + '</span></div>' +
+        (top.length ? '<p class="res-note">Lo que más consume: ' + top.map(function (x) { return '<b>' + esc(x[0]) + '</b> (' + n1.format(x[1]) + ' kWh, ' + pct(tot ? x[1] / tot : 0) + ')'; }).join(', ') + '.</p>' : '');
+    }
+    tb.addEventListener('input', calc); tb.addEventListener('change', calc);
+    on(['ce-precio', 'ce-dias'], calc);
+    $('#ce-add').addEventListener('click', function () {
+      var tr = document.createElement('tr');
+      tr.innerHTML = '<td><label class="chk-line"><input type="checkbox" class="ce-on" checked><input class="ce-in ce-nombre" type="text" placeholder="Nombre del artefacto" aria-label="Nombre del artefacto"></label></td>' +
+        '<td data-l="Cantidad"><input class="ce-in ce-cant" type="number" min="0" step="1" value="1" aria-label="Cantidad"></td><td data-l="Watts"><input class="ce-in ce-w" type="number" min="0" step="any" value="100" aria-label="Potencia en W"></td>' +
+        '<td data-l="Horas/día"><input class="ce-in ce-h" type="number" min="0" max="24" step="any" value="1" aria-label="Horas por día"></td><td class="ce-kwh" data-l="kWh/mes">—</td><td class="ce-costo" data-l="Costo/mes">—</td>';
+      tb.appendChild(tr); $('.ce-nombre', tr).focus(); calc();
+    });
+    calc();
+  })();
+
   /* ---------- filtro de la portada ---------- */
   var fb = $$('.rc-filtros [data-grupo]');
   fb.forEach(function (b) {
