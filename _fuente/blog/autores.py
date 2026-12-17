@@ -5,9 +5,9 @@ Para sumar otro columnista, agregá una entrada con la misma forma.
 """
 
 AUTORES = {
-    "marcelo-uranga": {
-        "nombre": "Marcelo Uranga Martínez",
-        "iniciales": "MU",
+    "marcelo-saint-girons": {
+        "nombre": "Marcelo Saint Girons",
+        "iniciales": "MS",
         "rol": "Fundador de Umarti",
         "columna": "Ida y vuelta",
         "columna_bajada": "Negocios, origen y experiencias entre Argentina y México.",

@@ -13,7 +13,7 @@ sys.path.insert(0, AQUI)
 sys.path.insert(0, os.path.join(AQUI, "viajes"))
 import comun  # noqa: E402
 from comun import escribir  # noqa: E402
-from construir_blog import CATEGORIAS, TEMAS as TEMAS_BLOG  # noqa: E402
+from construir_blog import CATEGORIAS, TEMAS as TEMAS_BLOG, TEMAS_INTERES  # noqa: E402
 sys.path.insert(0, os.path.join(AQUI, "blog"))
 from autores import AUTORES, TEMAS_OPINION  # noqa: E402
 from destinos import DESTINOS, PAISES  # noqa: E402
@@ -36,7 +36,7 @@ DATOS = {
         "presupuestos": ["Bajo", "Medio", "Alto"],
     },
     "cupones": {"categorias": [c[0] for c in ccu.CATS], "paises": ["Argentina", "México", "En línea", "Uruguay", "Chile", "España", "Estados Unidos", "Otro"]},
-    "blog": {"temas": TEMAS_BLOG, "temas_opinion": TEMAS_OPINION, "autores": {k: a["nombre"] for k, a in AUTORES.items()}},
+    "blog": {"temas": TEMAS_BLOG, "temas_opinion": TEMAS_OPINION, "temas_interes": TEMAS_INTERES, "autores": {k: a["nombre"] for k, a in AUTORES.items()}},
     "paises_envio": ["Todos los países", "México", "Estados Unidos", "España", "Chile", "Uruguay", "Colombia", "Perú", "Canadá", "Brasil", "Italia", "Alemania"],
 }
 
@@ -513,7 +513,7 @@ html = f'''<!doctype html>
       <div class="pn-filtros">
         <input type="search" id="bl-q" placeholder="Buscar por título, tema o etiqueta" aria-label="Buscar">
         <div class="chips" id="bl-estados" role="group" aria-label="Estado"></div>
-        <select id="bl-sec" aria-label="Sección"><option value="">Todas las secciones</option><option value="productos">Productos</option><option value="negocios">Negocios</option><option value="opinion">Opinión</option></select>
+        <select id="bl-sec" aria-label="Sección"><option value="">Todas las secciones</option><option value="productos">Productos</option><option value="negocios">Negocios</option><option value="interes">Interés general</option><option value="opinion">Opinión</option></select>
       </div>
       <div class="bl-sel" id="bl-sel" hidden><b id="bl-sel-n"></b><button type="button" class="link" id="bl-sel-limpiar">Desmarcar</button><button type="button" class="btn bl-del" id="bl-sel-borrar">Eliminar</button></div>
       <div class="pn-tabla" id="bl-tabla"></div>
@@ -533,7 +533,7 @@ html = f'''<!doctype html>
           </fieldset>
           <fieldset class="card">
             <legend>Dónde va</legend>
-            <label>Sección<select name="seccion"><option value="productos">Productos: guías de la Tienda</option><option value="negocios">Negocios: comercio exterior</option><option value="opinion">Opinión: columna</option></select></label>
+            <label>Sección<select name="seccion"><option value="productos">Productos: guías de la Tienda</option><option value="negocios">Negocios: comercio exterior</option><option value="interes">Interés general: nostalgia y notas especiales</option><option value="opinion">Opinión: columna</option></select></label>
             <label id="be-cat-l">Categoría<select name="categoria"></select></label>
             <label id="be-sub-l">Subcategoría<select name="subcategoria"></select></label>
             <label id="be-tema-l">Tema<select name="tema"></select></label>

@@ -368,3 +368,9 @@
 .ad-cabecera { margin: -6px 0 28px; }
 .ad-fila { margin: 8px 0 36px; }
 .ad-adsense ins, .ad-red > *:not(.ad-label) { display: block; }
+
+/* Interés general (nostalgia y notas especiales) */
+:root { --terra: #a4532f; }
+.post-card.ig .post-kicker b { color: var(--terra); }
+.post-card.ig .cover::before { font-family: "Fraunces", serif; }
+.blk-head a.ig-link { color: var(--terra); }

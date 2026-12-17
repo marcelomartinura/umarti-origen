@@ -1,6 +1,23 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
+  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
+  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
+  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
+  "fecha": "2026-12-21",
+  "tags": [
+   "nostalgia",
+   "años 90",
+   "argentina",
+   "mexico"
+  ],
+  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
+ },
+ {
   "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
   "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
   "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
@@ -18,13 +35,29 @@ window.BLOG_INDICE = [
   "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
  },
  {
-  "slug": "como-planificabamos-un-viaje-antes-de-internet",
-  "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
-  "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
+  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
+  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
+  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
   "seccion": "productos",
   "categoria": "Productos para viajes",
   "subcategoria": "Accesorios de viaje",
   "tema": "",
+  "fecha": "2026-12-21",
+  "tags": [
+   "buenos aires",
+   "viajes",
+   "argentina"
+  ],
+  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
+ },
+ {
+  "slug": "como-planificabamos-un-viaje-antes-de-internet",
+  "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
+  "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
   "fecha": "2026-12-21",
   "tags": [
    "nostalgia",
@@ -48,55 +81,6 @@ window.BLOG_INDICE = [
    "mexico"
   ],
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
- },
- {
-  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
-  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
-  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
-  "fecha": "2026-12-21",
-  "tags": [
-   "buenos aires",
-   "viajes",
-   "argentina"
-  ],
-  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
- },
- {
-  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
-  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
-  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
-  "fecha": "2026-12-21",
-  "tags": [
-   "nostalgia",
-   "años 90",
-   "argentina",
-   "mexico"
-  ],
-  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
- },
- {
-  "slug": "tipos-de-te-y-sus-beneficios",
-  "titulo": "Tipos de té y sus beneficios: una guía para descubrir nuevas variedades",
-  "resumen": "Té verde, negro, blanco, oolong e infusiones: cómo es cada variedad, qué aporta y a qué temperatura y por cuánto tiempo prepararla.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Té",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "té",
-   "infusiones",
-   "preparación"
-  ],
-  "url": "blog/tipos-de-te-y-sus-beneficios/"
  },
  {
   "slug": "guia-de-vinos-tintos-blancos-y-rosados",
@@ -131,22 +115,6 @@ window.BLOG_INDICE = [
   "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
  },
  {
-  "slug": "como-organizar-la-maleta-antes-de-viajar",
-  "titulo": "Cómo organizar la maleta antes de salir de viaje: consejos para aprovechar cada espacio",
-  "resumen": "Cómo planificar el equipaje, qué llevar, cómo aprovechar cada espacio de la valija, qué va en el equipaje de mano y qué revisar antes de salir.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Organizadores de equipaje",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "viajes",
-   "equipaje",
-   "consejos de viaje"
-  ],
-  "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
- },
- {
   "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
   "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
   "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
@@ -161,6 +129,22 @@ window.BLOG_INDICE = [
    "preparación"
   ],
   "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+ },
+ {
+  "slug": "como-organizar-la-maleta-antes-de-viajar",
+  "titulo": "Cómo organizar la maleta antes de salir de viaje: consejos para aprovechar cada espacio",
+  "resumen": "Cómo planificar el equipaje, qué llevar, cómo aprovechar cada espacio de la valija, qué va en el equipaje de mano y qué revisar antes de salir.",
+  "seccion": "productos",
+  "categoria": "Productos para viajes",
+  "subcategoria": "Organizadores de equipaje",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "viajes",
+   "equipaje",
+   "consejos de viaje"
+  ],
+  "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
  },
  {
   "slug": "como-preparar-un-desayuno-especial",
@@ -179,20 +163,20 @@ window.BLOG_INDICE = [
   "url": "blog/como-preparar-un-desayuno-especial/"
  },
  {
-  "slug": "tipos-de-mate",
-  "titulo": "Tipos de mate: una tradición argentina en diferentes formas",
-  "resumen": "Calabaza, madera, vidrio, cerámica, metal, cuero, camionero e imperial: los principales tipos de mate, cómo es cada uno y cuál conviene según tu forma de tomarlo.",
+  "slug": "tipos-de-te-y-sus-beneficios",
+  "titulo": "Tipos de té y sus beneficios: una guía para descubrir nuevas variedades",
+  "resumen": "Té verde, negro, blanco, oolong e infusiones: cómo es cada variedad, qué aporta y a qué temperatura y por cuánto tiempo prepararla.",
   "seccion": "productos",
   "categoria": "Café, Té y Mate",
-  "subcategoria": "Mates y bombillas",
+  "subcategoria": "Té",
   "tema": "",
-  "fecha": "2026-11-27",
+  "fecha": "2026-12-17",
   "tags": [
-   "mate",
-   "tipos de mate",
-   "mates artesanales"
+   "té",
+   "infusiones",
+   "preparación"
   ],
-  "url": "blog/tipos-de-mate/"
+  "url": "blog/tipos-de-te-y-sus-beneficios/"
  },
  {
   "slug": "tips-para-una-mejor-higiene-bucal",
@@ -211,20 +195,20 @@ window.BLOG_INDICE = [
   "url": "blog/tips-para-una-mejor-higiene-bucal/"
  },
  {
-  "slug": "como-curar-un-mate",
-  "titulo": "Cómo curar un mate de calabaza o de madera antes de estrenarlo",
-  "resumen": "Curar el mate sella sus poros, mejora el sabor y evita hongos y grietas. Qué mates hay que curar, el método con yerba usada paso a paso y otras dos técnicas tradicionales.",
+  "slug": "tipos-de-mate",
+  "titulo": "Tipos de mate: una tradición argentina en diferentes formas",
+  "resumen": "Calabaza, madera, vidrio, cerámica, metal, cuero, camionero e imperial: los principales tipos de mate, cómo es cada uno y cuál conviene según tu forma de tomarlo.",
   "seccion": "productos",
   "categoria": "Café, Té y Mate",
   "subcategoria": "Mates y bombillas",
   "tema": "",
-  "fecha": "2026-10-18",
+  "fecha": "2026-11-27",
   "tags": [
    "mate",
-   "curado",
-   "calabaza"
+   "tipos de mate",
+   "mates artesanales"
   ],
-  "url": "blog/como-curar-un-mate/"
+  "url": "blog/tipos-de-mate/"
  },
  {
   "slug": "que-es-el-mate",
@@ -241,6 +225,22 @@ window.BLOG_INDICE = [
    "historia"
   ],
   "url": "blog/que-es-el-mate/"
+ },
+ {
+  "slug": "como-curar-un-mate",
+  "titulo": "Cómo curar un mate de calabaza o de madera antes de estrenarlo",
+  "resumen": "Curar el mate sella sus poros, mejora el sabor y evita hongos y grietas. Qué mates hay que curar, el método con yerba usada paso a paso y otras dos técnicas tradicionales.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Mates y bombillas",
+  "tema": "",
+  "fecha": "2026-10-18",
+  "tags": [
+   "mate",
+   "curado",
+   "calabaza"
+  ],
+  "url": "blog/como-curar-un-mate/"
  },
  {
   "slug": "como-curar-un-mate-de-palo-santo",

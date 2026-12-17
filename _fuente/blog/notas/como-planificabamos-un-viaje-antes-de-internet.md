@@ -1,9 +1,8 @@
 ---
 titulo: Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)
 resumen: Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.
-seccion: productos
-categoria: Productos para viajes
-subcategoria: Accesorios de viaje
+seccion: interes
+tema: Nostalgia
 tags: nostalgia, viajes, años 90
 fecha: 2026-12-21
 imagen: assets/img/blog/viajar-antes-de-internet.jpg
