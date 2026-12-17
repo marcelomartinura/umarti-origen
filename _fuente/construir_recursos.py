@@ -158,6 +158,10 @@ def app_ld(nombre, desc):
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 
 
+AVISO_LEGAL = ("Las herramientas de Umarti Origen son informativas y sus resultados, orientativos: no constituyen asesoramiento contable, impositivo, aduanero, financiero ni legal. "
+               "Verificá los valores vigentes en las fuentes oficiales o con un profesional antes de tomar decisiones.")
+
+
 def pagina_herramienta(clave, cuerpo, faqs, relacionadas, aviso, como="", fuentes="", productos="", hermanas=()):
     """Página de una herramienta. Opcionales: `como` (explicación del cálculo), `fuentes` (fecha de revisión y
     fuentes oficiales), `productos` (bloque de productos relacionados, va debajo del resultado) y `hermanas`
@@ -185,7 +189,7 @@ def pagina_herramienta(clave, cuerpo, faqs, relacionadas, aviso, como="", fuente
         </div>
       </header>
 {cuerpo}
-{extra}      <p class="rc-aviso">{aviso}</p>
+{extra}      <p class="rc-aviso">{aviso} {AVISO_LEGAL}</p>
       <div class="ad-fila">{avisos.espacio("herramienta-1", d, "herramientas para vender y exportar")}</div>
       <div class="rc-bottom">
 {comun.banner_profesionales(rel(d), "recursos-herramienta", compacto=True)}
