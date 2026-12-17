@@ -8,6 +8,10 @@ Solo se traen las notas Publicadas. Las que dejan de estar publicadas (o se borr
 se quitan de la carpeta, y el generador del blog borra sus páginas.
 Una nota con datos que no cierran (categoría que no existe, sin texto) se saltea con un aviso,
 para que nunca frene la actualización del resto del sitio.
+
+Notas escritas directo en el repositorio (no cargadas en el Panel): llevan la línea
+"fuente: repositorio" en el encabezado y este script no las borra. Si después se carga en el Panel
+una nota publicada con la misma dirección (slug), la versión del Panel la reemplaza.
 """
 import json, os, re, sys, urllib.request
 
@@ -71,6 +75,16 @@ def a_markdown(f):
     return "---\n" + "\n".join(f"{k}: {v}" for k, v in m) + "\n---\n" + cuerpo
 
 
+def es_del_repositorio(ruta):
+    """True si la nota se escribió en el repositorio (encabezado con "fuente: repositorio")."""
+    try:
+        txt = open(ruta, encoding="utf-8").read()
+    except OSError:
+        return False
+    m = re.match(r"---\n(.*?)\n---\n", txt, re.S)
+    return bool(m and re.search(r"^fuente:\s*repositorio\s*$", m.group(1), re.M))
+
+
 def main():
     from construir_blog import CATEGORIAS, TEMAS  # noqa: E402
     from autores import AUTORES, TEMAS_OPINION  # noqa: E402
@@ -94,6 +108,8 @@ def main():
         escritas.add(f["slug"])
     for nombre in os.listdir(NOTAS):
         if nombre.endswith(".md") and nombre[:-3] not in escritas:
+            if es_del_repositorio(os.path.join(NOTAS, nombre)):
+                continue
             os.remove(os.path.join(NOTAS, nombre)); cambios += 1
             print(f"quitada: {nombre}")
     print(f"ok {len(escritas)} notas -> {cambios} cambios")

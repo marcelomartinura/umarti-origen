@@ -16,11 +16,13 @@ tags: mate, yerba mate, preparación   (dos o tres)
 fecha: 2026-10-08
 destacada: si                 (opcional)
 borrador: si                  (opcional: se genera la página pero no aparece en el blog ni en Google)
+fuente: repositorio           (opcional: nota escrita en el repositorio; importar_notas.py no la borra)
 ---
 y después el texto. Formato: ## título, ### subtítulo, **negrita**, *cursiva*, [enlace](url),
 listas con "- " o "1. ", tablas con |, "> " para un recuadro de consejo, y fotos con
 ![descripción](assets/img/blog/foto.jpg "Epígrafe opcional") en una línea sola
 (dos o más fotos seguidas se muestran una al lado de la otra).
+Las líneas <!-- ... --> son comentarios internos (por ejemplo <!-- AFILIADO: producto sugerido -->) y no se publican.
 Foto principal (opcional): imagen: assets/img/blog/foto.jpg  e  imagen_alt: descripción
   imagen_pos: center 70%   (opcional: qué parte de la foto se ve en las tarjetas; 0% arriba, 100% abajo)
 """
@@ -40,7 +42,7 @@ esc = html.escape
 # ---------- taxonomía: mismas categorías y subcategorías que la Tienda ----------
 CATEGORIAS = {
     # Las 5 primeras son las principales: se muestran con sus subcategorías en el menú Productos.
-    "Café, Té y Mate": ["Mates y bombillas", "Termos y pavas eléctricas", "Café", "Té", "Chocolate"],
+    "Café, Té y Mate": ["Mates y bombillas", "Yerba", "Termos y pavas eléctricas", "Café", "Té", "Chocolate"],
     "Regalos y Kits": ["Kits de mate y café", "Regalos corporativos", "Personalizados"],
     "Artículos Regionales": ["Bolsos materos", "Marroquinería y riñoneras", "Juegos de asado", "Portatermos y llaveros"],
     "Bebidas": ["Vinos", "Cervezas y destilados", "Sin alcohol"],
@@ -56,7 +58,7 @@ CATEGORIAS = {
 }
 PRINCIPALES = 5  # cuántas categorías se muestran con subcategorías en el menú
 TIENDA_TEXTO = {
-    "Café, Té y Mate": "Mates, bombillas, termos, pavas eléctricas, cafés, tés y chocolates seleccionados.",
+    "Café, Té y Mate": "Mates, bombillas, yerba, termos, pavas eléctricas, cafés, tés y chocolates seleccionados.",
     "Regalos y Kits": "Kits armados, regalos personalizados y para empresas.",
     "Artículos Regionales": "Bolsos materos, marroquinería, juegos de asado y artículos con identidad argentina.",
     "Bebidas": "Vinos, cervezas, destilados y bebidas sin alcohol.",
@@ -200,6 +202,10 @@ def markdown(src):
     while i < len(lines):
         ln = lines[i]
         if not ln.strip():
+            i += 1; continue
+        if ln.strip().startswith("<!--"):  # comentario interno (por ejemplo, lugar para un afiliado): no se publica
+            while i < len(lines) and "-->" not in lines[i]:
+                i += 1
             i += 1; continue
         if ln.startswith("## "):
             title = ln[3:].strip(); hid = slug(title)
