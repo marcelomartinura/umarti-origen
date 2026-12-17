@@ -1,22 +1,6 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
-  "slug": "tips-para-una-mejor-higiene-bucal",
-  "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
-  "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
-  "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Odontología",
-  "tema": "",
-  "fecha": "2026-11-27",
-  "tags": [
-   "higiene bucal",
-   "cepillo dental",
-   "salud dental"
-  ],
-  "url": "blog/tips-para-una-mejor-higiene-bucal/"
- },
- {
   "slug": "tipos-de-mate",
   "titulo": "Tipos de mate: una tradición argentina en diferentes formas",
   "resumen": "Calabaza, madera, vidrio, cerámica, metal, cuero, camionero e imperial: los principales tipos de mate, cómo es cada uno y cuál conviene según tu forma de tomarlo.",
@@ -31,6 +15,22 @@ window.BLOG_INDICE = [
    "mates artesanales"
   ],
   "url": "blog/tipos-de-mate/"
+ },
+ {
+  "slug": "tips-para-una-mejor-higiene-bucal",
+  "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
+  "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
+  "seccion": "productos",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Odontología",
+  "tema": "",
+  "fecha": "2026-11-27",
+  "tags": [
+   "higiene bucal",
+   "cepillo dental",
+   "salud dental"
+  ],
+  "url": "blog/tips-para-una-mejor-higiene-bucal/"
  },
  {
   "slug": "como-curar-un-mate",

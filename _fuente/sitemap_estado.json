@@ -1,7 +1,7 @@
 {
  "": {
   "fecha": "2026-12-17",
-  "huella": "64720cde29bb02f8399a3cd31c197a32"
+  "huella": "c668b88c95e0248303cf66c41a1b92af"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-14",
@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-17",
-  "huella": "33e6669180acfdf3e3365fc98b67989b"
+  "huella": "83813e66846ad6f407df67cd47a4cc10"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-17",
@@ -41,7 +41,7 @@
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-17",
-  "huella": "96a6699c68e06764d974d41c4e9b6fc9"
+  "huella": "38200f0a088ed7578af0867dbca162e7"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-17",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-17",
-  "huella": "520e189d2a75edcc576c56b281c43181"
+  "huella": "0adbde148f8a7e268ed10227eb36f438"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-14",
@@ -97,11 +97,11 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-17",
-  "huella": "f1cadf66dc2d78abc5d9c491c93f6205"
+  "huella": "6af1560fcf8eb36f535f2beeff71c34f"
  },
  "blog/": {
   "fecha": "2026-12-17",
-  "huella": "347840b7915207e4712a9c0f82af5d85"
+  "huella": "817aae6542271f7a3cb52dd0aa6da9b7"
  },
  "blog/autor/marcelo-uranga/": {
   "fecha": "2026-12-14",
@@ -261,7 +261,7 @@
  },
  "blog/productos/": {
   "fecha": "2026-12-17",
-  "huella": "4093849825290d783cfe9d6868ea563c"
+  "huella": "458f57308c0a0078b914e4cd9e720a50"
  },
  "blog/productos/cafe-te-y-mate/": {
   "fecha": "2026-12-17",
