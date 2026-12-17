@@ -83,6 +83,102 @@ window.BLOG_INDICE = [
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
  },
  {
+  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
+  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
+  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
+  "seccion": "productos",
+  "categoria": "Bebidas",
+  "subcategoria": "Vinos",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "vino",
+   "malbec",
+   "maridaje"
+  ],
+  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
+ },
+ {
+  "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
+  "titulo": "Chocolate: diferencias entre chocolate negro, con leche y blanco",
+  "resumen": "De dónde viene el chocolate, qué diferencia al negro, al con leche y al blanco, qué significa el porcentaje de cacao y cómo elegir uno bueno.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Chocolate",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "chocolate",
+   "cacao",
+   "dulces"
+  ],
+  "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
+ },
+ {
+  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
+  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
+  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "café",
+   "variedades de café",
+   "preparación"
+  ],
+  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+ },
+ {
+  "slug": "como-organizar-la-maleta-antes-de-viajar",
+  "titulo": "Cómo organizar la maleta antes de salir de viaje: consejos para aprovechar cada espacio",
+  "resumen": "Cómo planificar el equipaje, qué llevar, cómo aprovechar cada espacio de la valija, qué va en el equipaje de mano y qué revisar antes de salir.",
+  "seccion": "productos",
+  "categoria": "Productos para viajes",
+  "subcategoria": "Organizadores de equipaje",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "viajes",
+   "equipaje",
+   "consejos de viaje"
+  ],
+  "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
+ },
+ {
+  "slug": "como-preparar-un-desayuno-especial",
+  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
+  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "desayuno",
+   "café",
+   "recetas"
+  ],
+  "url": "blog/como-preparar-un-desayuno-especial/"
+ },
+ {
+  "slug": "tipos-de-te-y-sus-beneficios",
+  "titulo": "Tipos de té y sus beneficios: una guía para descubrir nuevas variedades",
+  "resumen": "Té verde, negro, blanco, oolong e infusiones: cómo es cada variedad, qué aporta y a qué temperatura y por cuánto tiempo prepararla.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Té",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "té",
+   "infusiones",
+   "preparación"
+  ],
+  "url": "blog/tipos-de-te-y-sus-beneficios/"
+ },
+ {
   "slug": "tips-para-una-mejor-higiene-bucal",
   "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
   "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
