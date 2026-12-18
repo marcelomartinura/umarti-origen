@@ -408,6 +408,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0021",
+   "nombre": "Freidora de Aire Cuk By Gadnic Doble Canasto Antiadherente 9 Litros 2000W Panel Digital",
+   "categoria": "Hogar y Cocina",
+   "subcategoria": "Bazar y cocina",
+   "url_afiliado": "https://meli.la/24DSJNC",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_727475-MLA99948067195_112025-P.webp"
+   ],
+   "precio_ars": 160549,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0023",
    "nombre": "Freidora De Aire 4 Litros Digital Kanjihome Kjhaf1404",
    "categoria": "Hogar y Cocina",
@@ -525,7 +543,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_850162-MLA99382608602_112025-P.webp"
    ],
-   "precio_ars": 479799,
+   "precio_ars": 532999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -615,7 +633,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640980-MLA112498151866_062026-P.webp"
    ],
-   "precio_ars": 43399,
+   "precio_ars": 43299,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -831,7 +849,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_750355-MLA99944960089_112025-P.webp"
    ],
-   "precio_ars": 31340,
+   "precio_ars": 39640,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -885,7 +903,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
    ],
-   "precio_ars": 149084,
+   "precio_ars": 150000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -921,7 +939,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
    ],
-   "precio_ars": 6418,
+   "precio_ars": 6079,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1119,7 +1137,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_663024-MLA99935671481_112025-P.webp"
    ],
-   "precio_ars": 7863,
+   "precio_ars": 7856,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1281,7 +1299,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_985301-MLA120493623981_102026-P.webp"
    ],
-   "precio_ars": 66003,
+   "precio_ars": 70597,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1371,7 +1389,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_642545-MLA115644541558_092026-P.webp"
    ],
-   "precio_ars": 7281,
+   "precio_ars": 9266,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1389,7 +1407,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_868112-MLA99910344201_112025-P.webp"
    ],
-   "precio_ars": 26127,
+   "precio_ars": 26137,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1425,7 +1443,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_758065-MLA99884706925_112025-P.webp"
    ],
-   "precio_ars": 4050,
+   "precio_ars": 4080,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,

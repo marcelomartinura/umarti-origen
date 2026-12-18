@@ -1,7 +1,7 @@
 {
  "": {
   "fecha": "2026-12-18",
-  "huella": "e63975517c86ff507405a609e6d06679"
+  "huella": "71feea746b6b125200a39b942abe721a"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-17",
@@ -17,11 +17,11 @@
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-18",
-  "huella": "06de7de9e964f59716d5e91e5f8a06cb"
+  "huella": "5da2a7fe97a79c94e25ecc70fb88ffa0"
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-18",
-  "huella": "0cc9eac101b1d250a36a031992b83201"
+  "huella": "d06e76ff8d623aa6dd910ebe5a269b44"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-18",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-18",
-  "huella": "881dc4e55745de894627284d867a2acf"
+  "huella": "cdec33bf8d66d0a0fd4f3b490c243404"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-18",
@@ -37,15 +37,15 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-18",
-  "huella": "8ade78819679569bbdddb736edc6854a"
+  "huella": "29300404463461bb6f0c7b9f9e2c0854"
  },
  "argentina/tienda/hogar-y-cocina/": {
-  "fecha": "2026-12-17",
-  "huella": "e1f3ded036e49eb92216221d36157cd8"
+  "fecha": "2026-12-18",
+  "huella": "88e4027ca9754068abe92330083b5a64"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-18",
-  "huella": "03bc3fbca29554c5dddc16648ae7964b"
+  "huella": "420f6fc346a3fa8180b4cb68560b0ad8"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-18",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-18",
-  "huella": "94b5612cfb5da0b9cdf62d8e3228baa8"
+  "huella": "6f27706ca040254d7f85015d3dc8f072"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-18",
-  "huella": "0984119b8f64ec6f9296544d5e6185d6"
+  "huella": "9ef62f990268894157464cd45c2e38a1"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-18",
@@ -613,7 +613,7 @@
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-18",
-  "huella": "50a45248f32c7fabb2c330b69ffb0792"
+  "huella": "a143982fa9c4c04a6dd49405a19e0cc8"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -621,7 +621,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-18",
-  "huella": "a25ec5f4b2627589ac0197f3870879e9"
+  "huella": "12083f63e1e79c70bee4f91310d09357"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
