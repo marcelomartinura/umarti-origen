@@ -1,6 +1,23 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
+  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
+  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
+  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
+  "seccion": "negocios",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Ecommerce y ventas",
+  "fecha": "2026-12-21",
+  "tags": [
+   "compras online",
+   "aduana",
+   "argentina",
+   "courier"
+  ],
+  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
+ },
+ {
   "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
   "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
   "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
@@ -66,21 +83,20 @@ window.BLOG_INDICE = [
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
  },
  {
-  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
-  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
-  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
-  "seccion": "negocios",
-  "categoria": "",
-  "subcategoria": "",
-  "tema": "Ecommerce y ventas",
-  "fecha": "2026-12-21",
+  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
+  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
+  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
   "tags": [
-   "compras online",
-   "aduana",
-   "argentina",
-   "courier"
+   "café",
+   "variedades de café",
+   "preparación"
   ],
-  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
+  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
  },
  {
   "slug": "tipos-de-te-y-sus-beneficios",
@@ -115,36 +131,20 @@ window.BLOG_INDICE = [
   "url": "blog/snacks-saludables-alternativas-para-comer-entre-horas/"
  },
  {
-  "slug": "alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales",
-  "titulo": "Alimentos diet y saludables: cómo interpretar las etiquetas nutricionales",
-  "resumen": "Qué significa diet y light, cómo leer la tabla nutricional, la diferencia entre azúcar total y agregada, y qué indican los sellos de advertencia.",
-  "seccion": "productos",
-  "categoria": "Alimentos",
-  "subcategoria": "Alimentos diet",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "etiquetas nutricionales",
-   "alimentos diet",
-   "alimentación saludable"
-  ],
-  "url": "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/"
- },
- {
-  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
-  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
-  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
+  "slug": "como-mejorar-tu-bienestar-siete-habitos",
+  "titulo": "Cómo mejorar tu bienestar: siete hábitos para una vida más saludable",
+  "resumen": "Alimentación, movimiento, descanso, hidratación, bienestar emocional y controles: siete hábitos simples para sentirte mejor y sostenerlos en el tiempo.",
   "seccion": "productos",
   "categoria": "Salud y Bienestar",
-  "subcategoria": "Odontología",
+  "subcategoria": "Cuidado personal",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "sensibilidad dental",
-   "salud bucal",
-   "odontología"
+   "bienestar",
+   "hábitos saludables",
+   "descanso"
   ],
-  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
+  "url": "blog/como-mejorar-tu-bienestar-siete-habitos/"
  },
  {
   "slug": "como-preparar-un-desayuno-especial",
@@ -163,6 +163,22 @@ window.BLOG_INDICE = [
   "url": "blog/como-preparar-un-desayuno-especial/"
  },
  {
+  "slug": "la-importancia-de-la-hidratacion",
+  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
+  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
+  "seccion": "productos",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Cuidado personal",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "hidratación",
+   "agua",
+   "hábitos saludables"
+  ],
+  "url": "blog/la-importancia-de-la-hidratacion/"
+ },
+ {
   "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
   "titulo": "Chocolate: diferencias entre chocolate negro, con leche y blanco",
   "resumen": "De dónde viene el chocolate, qué diferencia al negro, al con leche y al blanco, qué significa el porcentaje de cacao y cómo elegir uno bueno.",
@@ -179,36 +195,20 @@ window.BLOG_INDICE = [
   "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
  },
  {
-  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
-  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
-  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
+  "slug": "alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales",
+  "titulo": "Alimentos diet y saludables: cómo interpretar las etiquetas nutricionales",
+  "resumen": "Qué significa diet y light, cómo leer la tabla nutricional, la diferencia entre azúcar total y agregada, y qué indican los sellos de advertencia.",
   "seccion": "productos",
-  "categoria": "Bebidas",
-  "subcategoria": "Vinos",
+  "categoria": "Alimentos",
+  "subcategoria": "Alimentos diet",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "vino",
-   "malbec",
-   "maridaje"
+   "etiquetas nutricionales",
+   "alimentos diet",
+   "alimentación saludable"
   ],
-  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
- },
- {
-  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
-  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
-  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "café",
-   "variedades de café",
-   "preparación"
-  ],
-  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+  "url": "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/"
  },
  {
   "slug": "como-organizar-la-maleta-antes-de-viajar",
@@ -227,52 +227,36 @@ window.BLOG_INDICE = [
   "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
  },
  {
-  "slug": "como-mejorar-tu-bienestar-siete-habitos",
-  "titulo": "Cómo mejorar tu bienestar: siete hábitos para una vida más saludable",
-  "resumen": "Alimentación, movimiento, descanso, hidratación, bienestar emocional y controles: siete hábitos simples para sentirte mejor y sostenerlos en el tiempo.",
+  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
+  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
+  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
   "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Cuidado personal",
+  "categoria": "Bebidas",
+  "subcategoria": "Vinos",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "bienestar",
-   "hábitos saludables",
-   "descanso"
+   "vino",
+   "malbec",
+   "maridaje"
   ],
-  "url": "blog/como-mejorar-tu-bienestar-siete-habitos/"
+  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
  },
  {
-  "slug": "la-importancia-de-la-hidratacion",
-  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
-  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
+  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
+  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
+  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
   "seccion": "productos",
   "categoria": "Salud y Bienestar",
-  "subcategoria": "Cuidado personal",
+  "subcategoria": "Odontología",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "hidratación",
-   "agua",
-   "hábitos saludables"
+   "sensibilidad dental",
+   "salud bucal",
+   "odontología"
   ],
-  "url": "blog/la-importancia-de-la-hidratacion/"
- },
- {
-  "slug": "tipos-de-mate",
-  "titulo": "Tipos de mate: una tradición argentina en diferentes formas",
-  "resumen": "Calabaza, madera, vidrio, cerámica, metal, cuero, camionero e imperial: los principales tipos de mate, cómo es cada uno y cuál conviene según tu forma de tomarlo.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Mates y bombillas",
-  "tema": "",
-  "fecha": "2026-11-27",
-  "tags": [
-   "mate",
-   "tipos de mate",
-   "mates artesanales"
-  ],
-  "url": "blog/tipos-de-mate/"
+  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
  },
  {
   "slug": "tips-para-una-mejor-higiene-bucal",
@@ -291,20 +275,20 @@ window.BLOG_INDICE = [
   "url": "blog/tips-para-una-mejor-higiene-bucal/"
  },
  {
-  "slug": "como-curar-un-mate",
-  "titulo": "Cómo curar un mate de calabaza o de madera antes de estrenarlo",
-  "resumen": "Curar el mate sella sus poros, mejora el sabor y evita hongos y grietas. Qué mates hay que curar, el método con yerba usada paso a paso y otras dos técnicas tradicionales.",
+  "slug": "tipos-de-mate",
+  "titulo": "Tipos de mate: una tradición argentina en diferentes formas",
+  "resumen": "Calabaza, madera, vidrio, cerámica, metal, cuero, camionero e imperial: los principales tipos de mate, cómo es cada uno y cuál conviene según tu forma de tomarlo.",
   "seccion": "productos",
   "categoria": "Café, Té y Mate",
   "subcategoria": "Mates y bombillas",
   "tema": "",
-  "fecha": "2026-10-18",
+  "fecha": "2026-11-27",
   "tags": [
    "mate",
-   "curado",
-   "calabaza"
+   "tipos de mate",
+   "mates artesanales"
   ],
-  "url": "blog/como-curar-un-mate/"
+  "url": "blog/tipos-de-mate/"
  },
  {
   "slug": "que-es-el-mate",
@@ -321,6 +305,22 @@ window.BLOG_INDICE = [
    "historia"
   ],
   "url": "blog/que-es-el-mate/"
+ },
+ {
+  "slug": "como-curar-un-mate",
+  "titulo": "Cómo curar un mate de calabaza o de madera antes de estrenarlo",
+  "resumen": "Curar el mate sella sus poros, mejora el sabor y evita hongos y grietas. Qué mates hay que curar, el método con yerba usada paso a paso y otras dos técnicas tradicionales.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Mates y bombillas",
+  "tema": "",
+  "fecha": "2026-10-18",
+  "tags": [
+   "mate",
+   "curado",
+   "calabaza"
+  ],
+  "url": "blog/como-curar-un-mate/"
  },
  {
   "slug": "como-curar-un-mate-de-palo-santo",
