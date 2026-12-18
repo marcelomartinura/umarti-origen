@@ -13,15 +13,15 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-18",
-  "huella": "6ea393a027ee980c077de3a9e5918705"
+  "huella": "2ca2d1173d73b618daa33aab6868d89d"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-18",
-  "huella": "eaba035a113c5e2d2a3fbecccc96afbf"
+  "huella": "06de7de9e964f59716d5e91e5f8a06cb"
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-18",
-  "huella": "a346818514b8b8f5af29c55da695fdcc"
+  "huella": "0cc9eac101b1d250a36a031992b83201"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-18",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-18",
-  "huella": "588a3e4c62407408d12c17d704d18bd2"
+  "huella": "881dc4e55745de894627284d867a2acf"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-18",
@@ -37,7 +37,7 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-18",
-  "huella": "99c53315391d89425c272b4e87d26af5"
+  "huella": "8ade78819679569bbdddb736edc6854a"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-17",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-18",
-  "huella": "e8f23560ce19bf83820273fdf0e75b7d"
+  "huella": "94b5612cfb5da0b9cdf62d8e3228baa8"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-18",
-  "huella": "9ef62f990268894157464cd45c2e38a1"
+  "huella": "0984119b8f64ec6f9296544d5e6185d6"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-18",
@@ -101,7 +101,7 @@
  },
  "blog/": {
   "fecha": "2026-12-18",
-  "huella": "9f4d9809bde86de75340930dc8e1011e"
+  "huella": "421547cd2b7054f67ecf50e7070d2ff1"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-18",
@@ -612,8 +612,8 @@
   "huella": "96441ccaa3257c637fd9edd9664767b6"
  },
  "recursos/calculadora-de-asado-por-persona/": {
-  "fecha": "2026-12-17",
-  "huella": "a143982fa9c4c04a6dd49405a19e0cc8"
+  "fecha": "2026-12-18",
+  "huella": "50a45248f32c7fabb2c330b69ffb0792"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
