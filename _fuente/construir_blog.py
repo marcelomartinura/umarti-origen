@@ -828,8 +828,10 @@ def pagina_publicidad():
         <div class="adf"><b>Lateral</b><p>Un aviso en la columna de la derecha, que acompaña al lector mientras recorre la nota.</p></div>
         <div class="adf"><b>Por categoría</b><p>Elegí en qué notas aparecés: solo en las de mate, en las de vinos, en las de comercio exterior o en todo el blog.</p></div>
       </div>
-      <form class="ad-form" id="ad-form">
+      <form class="ad-form" id="ad-form" action="../api/contacto.php" method="post">
         <h2>Contanos qué querés anunciar</h2>
+        <input type="hidden" name="formulario" value="publicidad">
+        <label style="position:absolute;left:-9999px" aria-hidden="true">No completar<input name="sitio_web" tabindex="-1" autocomplete="off"></label>
         <div class="ad-grid">
           <label>Nombre<input name="nombre" required></label>
           <label>Empresa o marca<input name="empresa" required></label>
@@ -839,11 +841,28 @@ def pagina_publicidad():
           <label class="full">Mensaje<textarea name="mensaje" rows="4"></textarea></label>
         </div>
         <button class="btn btn-primary" type="submit">Enviar consulta</button>
-        <p class="ad-ok" hidden>¡Gracias! Te vamos a escribir para contarte formatos y precios. (Prototipo: el formulario todavía no envía datos.)</p>
+        <p class="ad-ok" role="status" hidden></p>
+        <small>Usamos estos datos solo para responderte. <a href="../legal/privacidad/">Privacidad</a>.</small>
       </form>
     </div>
     <script>
-      document.getElementById('ad-form').addEventListener('submit', function (e) {{ e.preventDefault(); this.querySelector('.ad-ok').hidden = false; this.querySelector('button').disabled = true; }});
+      (function () {{
+        var f = document.getElementById('ad-form'), msg = f.querySelector('.ad-ok'), b = f.querySelector('button');
+        function aviso(t, err) {{ msg.textContent = t; msg.hidden = false; msg.style.color = err ? '#b3261e' : ''; }}
+        f.addEventListener('submit', function (e) {{
+          if (!window.fetch || !window.FormData) return;
+          e.preventDefault();
+          if (!f.checkValidity()) {{ f.reportValidity(); return; }}
+          b.disabled = true; aviso('Enviando…');
+          fetch(f.action, {{ method: 'POST', body: new FormData(f), headers: {{ Accept: 'application/json' }} }})
+            .then(function (r) {{ return r.json().catch(function () {{ return {{ ok: false }}; }}); }})
+            .then(function (d) {{
+              if (d.ok) {{ f.reset(); aviso(d.mensaje || '¡Gracias! Recibimos tu consulta.'); }}
+              else {{ aviso(d.mensaje || 'No se pudo enviar. Probá de nuevo en un rato.', true); b.disabled = false; }}
+            }})
+            .catch(function () {{ aviso('No se pudo enviar. Probá de nuevo en un rato.', true); b.disabled = false; }});
+        }});
+      }})();
     </script>'''
     return page(d, "Anunciá en Umarti: publicidad en el blog | Umarti Origen",
                 "Publicá tu marca en el blog de Umarti Origen, en las notas de mate, café, vinos, alimentos regionales, comercio exterior y viajes.", main)
