@@ -139,7 +139,7 @@ def privacidad():
             <li>Registrar las visitas que llegan a tiendas de terceros desde nuestros enlaces de afiliados.</li>
             <li>Enviarte novedades, solo si nos diste tu consentimiento. Podés darte de baja en cualquier momento.</li>
           </ul>
-          <p>No vendemos tus datos.</p>'''),
+          <p>Los datos que completás en los formularios (por ejemplo, el de publicidad o el de novedades) se usan solo para responderte o para enviarte las novedades que pediste. No vendemos tus datos.</p>'''),
         ("analytics", "Google Analytics", '''          <p>Usamos <b>Google Analytics</b>, un servicio de medición de Google, que usa cookies para saber, de forma agregada, cuántas personas visitan el sitio, qué páginas ven y desde dónde llegan. Google trata esa información según su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad</a>. Podés evitar que Google Analytics registre tus visitas con el <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google Analytics</a> para tu navegador.</p>'''),
         ("publicidad", "Publicidad de Google AdSense", '''          <p>El sitio puede mostrar anuncios de <b>Google AdSense</b> y de otros proveedores de publicidad. Estos proveedores, incluido Google, usan <b>cookies de terceros</b> para mostrar anuncios según tus visitas anteriores a este y a otros sitios web.</p>
           <ul>

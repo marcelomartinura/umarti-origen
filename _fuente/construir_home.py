@@ -269,7 +269,10 @@ def main_html():
           <span class="h-eyebrow">Novedades</span>
           <h2>Recibí lo nuevo de Umarti Origen</h2>
           <p>Productos nuevos, destinos, oportunidades de negocio y los primeros cupones. Un correo de vez en cuando, sin spam.</p>
-          <form class="h-sus-form" id="h-sus" data-url="{SUPABASE_URL}" data-key="{SUPABASE_KEY}" novalidate>
+          <form class="h-sus-form" id="h-sus" action="api/contacto.php" method="post" data-url="{SUPABASE_URL}" data-key="{SUPABASE_KEY}" novalidate>
+            <input type="hidden" name="formulario" value="newsletter">
+            <input type="hidden" name="origen" value="portada">
+            <label style="position:absolute;left:-9999px" aria-hidden="true">No completar<input name="sitio_web" tabindex="-1" autocomplete="off"></label>
             <input type="email" name="correo" required placeholder="Tu correo electrónico" autocomplete="email" aria-label="Tu correo electrónico">
             <button type="submit">Suscribirme</button>
           </form>

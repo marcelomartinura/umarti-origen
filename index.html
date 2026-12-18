@@ -367,7 +367,10 @@
           <span class="h-eyebrow">Novedades</span>
           <h2>Recibí lo nuevo de Umarti Origen</h2>
           <p>Productos nuevos, destinos, oportunidades de negocio y los primeros cupones. Un correo de vez en cuando, sin spam.</p>
-          <form class="h-sus-form" id="h-sus" data-url="https://tkrnwboyynvbellqnzle.supabase.co" data-key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRrcm53Ym95eW52YmVsbHFuemxlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI0MjE0NTYsImV4cCI6MjEwNzk5NzQ1Nn0.B1wq_8z8Gwd4L3ieavvpE2PKjQcj1-KVXDREmCL7wjA" novalidate>
+          <form class="h-sus-form" id="h-sus" action="api/contacto.php" method="post" data-url="https://tkrnwboyynvbellqnzle.supabase.co" data-key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRrcm53Ym95eW52YmVsbHFuemxlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI0MjE0NTYsImV4cCI6MjEwNzk5NzQ1Nn0.B1wq_8z8Gwd4L3ieavvpE2PKjQcj1-KVXDREmCL7wjA" novalidate>
+            <input type="hidden" name="formulario" value="newsletter">
+            <input type="hidden" name="origen" value="portada">
+            <label style="position:absolute;left:-9999px" aria-hidden="true">No completar<input name="sitio_web" tabindex="-1" autocomplete="off"></label>
             <input type="email" name="correo" required placeholder="Tu correo electrónico" autocomplete="email" aria-label="Tu correo electrónico">
             <button type="submit">Suscribirme</button>
           </form>
@@ -412,6 +415,6 @@
   </footer>
 
   <script src="assets/js/header.js?v=d8871187"></script>
-  <script src="assets/js/home.js?v=27cf0b3d"></script>
+  <script src="assets/js/home.js?v=04720fcf"></script>
 </body>
 </html>
