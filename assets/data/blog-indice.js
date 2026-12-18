@@ -18,23 +18,6 @@ window.BLOG_INDICE = [
   "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
  },
  {
-  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
-  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
-  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
-  "seccion": "interes",
-  "categoria": "",
-  "subcategoria": "",
-  "tema": "Nostalgia",
-  "fecha": "2026-12-21",
-  "tags": [
-   "nostalgia",
-   "años 90",
-   "argentina",
-   "mexico"
-  ],
-  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
- },
- {
   "slug": "como-planificabamos-un-viaje-antes-de-internet",
   "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
   "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
@@ -49,22 +32,6 @@ window.BLOG_INDICE = [
    "años 90"
   ],
   "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
- },
- {
-  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
-  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
-  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
-  "fecha": "2026-12-21",
-  "tags": [
-   "buenos aires",
-   "viajes",
-   "argentina"
-  ],
-  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
  },
  {
   "slug": "oaxaca-costumbres-que-comer-y-errores-del-turista",
@@ -83,20 +50,37 @@ window.BLOG_INDICE = [
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
  },
  {
-  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
-  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
-  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
+  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
+  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
   "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
+  "categoria": "Productos para viajes",
+  "subcategoria": "Accesorios de viaje",
   "tema": "",
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-21",
   "tags": [
-   "café",
-   "variedades de café",
-   "preparación"
+   "buenos aires",
+   "viajes",
+   "argentina"
   ],
-  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
+ },
+ {
+  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
+  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
+  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
+  "fecha": "2026-12-21",
+  "tags": [
+   "nostalgia",
+   "años 90",
+   "argentina",
+   "mexico"
+  ],
+  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
  },
  {
   "slug": "tipos-de-te-y-sus-beneficios",
@@ -115,20 +99,20 @@ window.BLOG_INDICE = [
   "url": "blog/tipos-de-te-y-sus-beneficios/"
  },
  {
-  "slug": "como-preparar-un-desayuno-especial",
-  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
-  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
+  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
+  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
+  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
   "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
+  "categoria": "Bebidas",
+  "subcategoria": "Vinos",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "desayuno",
-   "café",
-   "recetas"
+   "vino",
+   "malbec",
+   "maridaje"
   ],
-  "url": "blog/como-preparar-un-desayuno-especial/"
+  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
  },
  {
   "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
@@ -163,36 +147,36 @@ window.BLOG_INDICE = [
   "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
  },
  {
-  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
-  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
-  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
+  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
+  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
+  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
   "seccion": "productos",
-  "categoria": "Bebidas",
-  "subcategoria": "Vinos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "vino",
-   "malbec",
-   "maridaje"
+   "café",
+   "variedades de café",
+   "preparación"
   ],
-  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
+  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
  },
  {
-  "slug": "tips-para-una-mejor-higiene-bucal",
-  "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
-  "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
+  "slug": "como-preparar-un-desayuno-especial",
+  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
+  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
   "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Odontología",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
   "tema": "",
-  "fecha": "2026-11-27",
+  "fecha": "2026-12-17",
   "tags": [
-   "higiene bucal",
-   "cepillo dental",
-   "salud dental"
+   "desayuno",
+   "café",
+   "recetas"
   ],
-  "url": "blog/tips-para-una-mejor-higiene-bucal/"
+  "url": "blog/como-preparar-un-desayuno-especial/"
  },
  {
   "slug": "tipos-de-mate",
@@ -211,20 +195,20 @@ window.BLOG_INDICE = [
   "url": "blog/tipos-de-mate/"
  },
  {
-  "slug": "que-es-el-mate",
-  "titulo": "Qué es el mate: origen, tradición y cómo se toma",
-  "resumen": "Una infusión de origen guaraní que se volvió símbolo de amistad en el sur de América. De dónde viene, qué tiene, cómo se comparte la ronda y las formas de tomarlo, dulce, amargo o saborizado.",
+  "slug": "tips-para-una-mejor-higiene-bucal",
+  "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
+  "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
   "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Mates y bombillas",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Odontología",
   "tema": "",
-  "fecha": "2026-10-18",
+  "fecha": "2026-11-27",
   "tags": [
-   "mate",
-   "yerba mate",
-   "historia"
+   "higiene bucal",
+   "cepillo dental",
+   "salud dental"
   ],
-  "url": "blog/que-es-el-mate/"
+  "url": "blog/tips-para-una-mejor-higiene-bucal/"
  },
  {
   "slug": "como-curar-un-mate",
@@ -241,6 +225,22 @@ window.BLOG_INDICE = [
    "calabaza"
   ],
   "url": "blog/como-curar-un-mate/"
+ },
+ {
+  "slug": "que-es-el-mate",
+  "titulo": "Qué es el mate: origen, tradición y cómo se toma",
+  "resumen": "Una infusión de origen guaraní que se volvió símbolo de amistad en el sur de América. De dónde viene, qué tiene, cómo se comparte la ronda y las formas de tomarlo, dulce, amargo o saborizado.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Mates y bombillas",
+  "tema": "",
+  "fecha": "2026-10-18",
+  "tags": [
+   "mate",
+   "yerba mate",
+   "historia"
+  ],
+  "url": "blog/que-es-el-mate/"
  },
  {
   "slug": "como-curar-un-mate-de-palo-santo",
