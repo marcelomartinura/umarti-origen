@@ -13,3 +13,4 @@ RewriteRule ^ https://umartiorigen.com%{REQUEST_URI} [L,R=301]
 
 # La columna de opinión cambió de autor: la página vieja lleva a la nueva
 RewriteRule ^blog/autor/marcelo-uranga/?$ https://umartiorigen.com/blog/autor/marcelo-saint-girons/ [L,R=301]
+RewriteRule ^blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/?$ https://umartiorigen.com/blog/comercios-de-los-90-que-hicieron-historia-en-argentina/ [L,R=301]

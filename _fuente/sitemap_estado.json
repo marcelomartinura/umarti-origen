@@ -1,7 +1,7 @@
 {
  "": {
   "fecha": "2026-12-18",
-  "huella": "c6668565ffe18b71e9df012a4a179cc2"
+  "huella": "66db5ab096be665cba2857a58fea03e8"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-17",
@@ -25,11 +25,11 @@
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-18",
-  "huella": "7b8d37563a7744e765a238769d654dba"
+  "huella": "8b6aac8bc3d43a1a51947601568fa609"
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-18",
-  "huella": "03657b24856b02300200423ca30e74d0"
+  "huella": "a99abdface0a0fd530ce54b438d17f3c"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-18",
@@ -49,27 +49,27 @@
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-18",
-  "huella": "1309b4d97cb178a24286fc0528d9cb78"
+  "huella": "739f99b1367e738e91476985cf91ac20"
  },
  "argentina/tienda/mate-de-acero-esmaltado-blanco-con-asas/": {
   "fecha": "2026-12-18",
-  "huella": "75af16e7eff2139057cfaed8bfb0b8ed"
+  "huella": "d0772e7ff13c58e95a4df67291830b73"
  },
  "argentina/tienda/mate-de-madera-torneado-con-pie/": {
   "fecha": "2026-12-18",
-  "huella": "f2eea86cbbc2376fadda8d1a623363f3"
+  "huella": "9e5c5ee4d10abee6ce38b8fba17cb7f6"
  },
  "argentina/tienda/mate-de-vidrio-forrado-de-simil-cuero-con-guarda-pampa/": {
   "fecha": "2026-12-18",
-  "huella": "2bd05b9660be3070c2fecc5d113c75c2"
+  "huella": "4b1b8c54887f867c86a74cc1ae4656d4"
  },
  "argentina/tienda/mate-enlozado-blanco-con-dos-asas/": {
   "fecha": "2026-12-18",
-  "huella": "fc7baeba078af420b1097d128f084c74"
+  "huella": "f99788113563c886b77eba8541d7014c"
  },
  "argentina/tienda/mate-forrado-en-simil-cuero-croco/": {
   "fecha": "2026-12-18",
-  "huella": "3f1902071c34099be7fd65da6c8a918e"
+  "huella": "9eb21a6dfb473677c45532027d0045b4"
  },
  "argentina/tienda/moda/": {
   "fecha": "2026-12-17",
@@ -77,7 +77,7 @@
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2026-12-18",
-  "huella": "b316b23237783cfbd5aa705b41ad582f"
+  "huella": "a88cf88d1905e83616635ce64d6ec610"
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-18",
@@ -89,11 +89,11 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-18",
-  "huella": "7e97ec647ed3f77bafd65f4c24a536c0"
+  "huella": "9ef62f990268894157464cd45c2e38a1"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-18",
-  "huella": "96dabd9cbdbfb375321627da9100e82e"
+  "huella": "0896a4a65480100f30fe360c8824091b"
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-18",
@@ -101,11 +101,11 @@
  },
  "blog/": {
   "fecha": "2026-12-18",
-  "huella": "cc942e4e327ddda0f0595d1ee6585b6e"
+  "huella": "fa09a9749ff1469490128cff05388766"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-18",
-  "huella": "6539f52fd00e94a062fda912db51fadc"
+  "huella": "d94ae4d817faa335964b59df5e98edd6"
  },
  "blog/autor/marcelo-saint-girons/": {
   "fecha": "2026-12-17",
@@ -113,47 +113,51 @@
  },
  "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/": {
   "fecha": "2026-12-18",
-  "huella": "ddd9be75d109b0636e062464c7274f7f"
+  "huella": "d173891f0710186c1060c5a45d6c93b4"
  },
  "blog/chocolate-negro-con-leche-y-blanco-diferencias/": {
   "fecha": "2026-12-18",
-  "huella": "00fd77ce98e07cd1e225205d5074e4cb"
+  "huella": "a1c20b6283e6e1a2333680067021513a"
+ },
+ "blog/comercios-de-los-90-que-hicieron-historia-en-argentina/": {
+  "fecha": "2026-12-18",
+  "huella": "0f947640e41961f690ceee1a8b4c1c54"
  },
  "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/": {
   "fecha": "2026-12-18",
-  "huella": "13e3b72d7c8e2f0db27b1c6afce6c51a"
+  "huella": "b867d10f39445e21bdfa2adb07a54819"
  },
  "blog/como-curar-un-mate-de-palo-santo/": {
   "fecha": "2026-12-18",
-  "huella": "67554f3c77af1a1f48efbc2df1fe4333"
+  "huella": "da694241fc0ca88d8c2da94399c496fc"
  },
  "blog/como-curar-un-mate/": {
   "fecha": "2026-12-18",
-  "huella": "397f5d735c5e1117c1dbd6939a57a669"
+  "huella": "11b7606b821ecc507abd1d2c0e9e75f8"
  },
  "blog/como-limpiar-la-bombilla-del-mate/": {
   "fecha": "2026-12-18",
-  "huella": "94ffd03fbb85a3ab44a06c3dfc643777"
+  "huella": "a41dd171315d8e0515d88a5be6a76178"
  },
  "blog/como-mejorar-tu-bienestar-siete-habitos/": {
   "fecha": "2026-12-18",
-  "huella": "5b0e552441c2920947e3d76c332895e9"
+  "huella": "42dd8622a1651656fa229ba95b5087df"
  },
  "blog/como-organizar-la-maleta-antes-de-viajar/": {
   "fecha": "2026-12-18",
-  "huella": "68cccad72dbef3ca3258f5b87f5b0994"
+  "huella": "0d961f66d437f699359fa4492bfdfa32"
  },
  "blog/como-planificabamos-un-viaje-antes-de-internet/": {
   "fecha": "2026-12-18",
-  "huella": "1d777ab6305fe3e38b2dc8ae9dbfc5d4"
+  "huella": "86300aa3acc12588e20d99478058dbd1"
  },
  "blog/como-preparar-un-buen-mate/": {
   "fecha": "2026-12-18",
-  "huella": "4f5fe10b9b3efea807a5358f8e6fb7d2"
+  "huella": "435dcb61575d9e838304f8d987938525"
  },
  "blog/como-preparar-un-desayuno-especial/": {
   "fecha": "2026-12-18",
-  "huella": "90e4424c1a012d1d49c5db42d7e78d53"
+  "huella": "77d8eb4433e634bd279b78fd40a08f0b"
  },
  "blog/como-usar-la-mesa-de-negociacion/": {
   "fecha": "2026-12-17",
@@ -161,7 +165,7 @@
  },
  "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/": {
   "fecha": "2026-12-18",
-  "huella": "3edc54a7f8770b756209ce37045fd9e0"
+  "huella": "4b82c99e0f5211f732c2b0951a4e0c5a"
  },
  "blog/etiqueta/aduana/": {
   "fecha": "2026-12-17",
@@ -181,11 +185,11 @@
  },
  "blog/etiqueta/anos-90/": {
   "fecha": "2026-12-18",
-  "huella": "a2f398e08270731d723ac1049e8a7dd9"
+  "huella": "cad53a57bc118d50cf84ebab738de0ca"
  },
  "blog/etiqueta/argentina/": {
   "fecha": "2026-12-18",
-  "huella": "a76a04a7b2b5d0d244aa27362d6f42f7"
+  "huella": "c3e7e49bb22ce55fe796e23e1a397419"
  },
  "blog/etiqueta/bienestar/": {
   "fecha": "2026-12-17",
@@ -196,8 +200,8 @@
   "huella": "0839b776d92926f4d72cc574e5e481a6"
  },
  "blog/etiqueta/buenos-aires/": {
-  "fecha": "2026-12-17",
-  "huella": "39cba787070aa8b452f7cbb58c520a03"
+  "fecha": "2026-12-18",
+  "huella": "047e21df666bb2d27bf0c027bcb02c8c"
  },
  "blog/etiqueta/cacao/": {
   "fecha": "2026-12-17",
@@ -205,7 +209,7 @@
  },
  "blog/etiqueta/cafe/": {
   "fecha": "2026-12-18",
-  "huella": "adf7dd7d31e6784b9308aece4e2d017b"
+  "huella": "8a75fb759516c5e8cf5a94e7a2188425"
  },
  "blog/etiqueta/calabaza/": {
   "fecha": "2026-12-17",
@@ -273,7 +277,7 @@
  },
  "blog/etiqueta/habitos-saludables/": {
   "fecha": "2026-12-18",
-  "huella": "9efe7e466a6decb2b317b4ff5215ab17"
+  "huella": "d5c9eb6226d895b9e31a0fa5fa000037"
  },
  "blog/etiqueta/hidratacion/": {
   "fecha": "2026-12-17",
@@ -313,7 +317,7 @@
  },
  "blog/etiqueta/mate/": {
   "fecha": "2026-12-18",
-  "huella": "6031208ce0d60d7531266131961cfe33"
+  "huella": "1372d8142ee874e25ab5a12e92b4a5e8"
  },
  "blog/etiqueta/mates-artesanales/": {
   "fecha": "2026-12-17",
@@ -329,11 +333,11 @@
  },
  "blog/etiqueta/nostalgia/": {
   "fecha": "2026-12-18",
-  "huella": "1f7a1300ebdab7aa9c63d843c007ec1f"
+  "huella": "c17dd959d0185f104f5ac0c99cc1aeff"
  },
  "blog/etiqueta/oaxaca/": {
-  "fecha": "2026-12-17",
-  "huella": "2eda1c3f31ad2c9879c9738996d69e35"
+  "fecha": "2026-12-18",
+  "huella": "4d3e7594494963cd1bd281b56eef1e3c"
  },
  "blog/etiqueta/odontologia/": {
   "fecha": "2026-12-17",
@@ -353,7 +357,7 @@
  },
  "blog/etiqueta/preparacion/": {
   "fecha": "2026-12-18",
-  "huella": "ab1c70b95f45f61d85b9c6b48ad55af6"
+  "huella": "5bc42dd55cde6288fd89adcd8ecad1a0"
  },
  "blog/etiqueta/proveedores/": {
   "fecha": "2026-12-17",
@@ -393,7 +397,7 @@
  },
  "blog/etiqueta/viajes/": {
   "fecha": "2026-12-18",
-  "huella": "dd49dceb24dbe97733d040b903ecb83e"
+  "huella": "ca90835063359616088ba21509a46b80"
  },
  "blog/etiqueta/vino/": {
   "fecha": "2026-12-17",
@@ -405,7 +409,7 @@
  },
  "blog/guia-de-vinos-tintos-blancos-y-rosados/": {
   "fecha": "2026-12-18",
-  "huella": "1f15d1682dd4138fe1d06367e16e2773"
+  "huella": "e06c6f91140d898dde3999a148d63c1f"
  },
  "blog/incoterms-explicados-fob-cif-exw/": {
   "fecha": "2026-12-17",
@@ -413,15 +417,11 @@
  },
  "blog/interes-general/": {
   "fecha": "2026-12-18",
-  "huella": "79c9f1db2905314983727b14a869df29"
+  "huella": "aeb84e1786d16c1bca5157b6d00403fa"
  },
  "blog/interes-general/nostalgia/": {
   "fecha": "2026-12-18",
-  "huella": "3b2c076ffbafc3e2c0e5f5a64ea60be5"
- },
- "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/": {
-  "fecha": "2026-12-18",
-  "huella": "c2d99a051801aed6aee212f5c8a5ea8c"
+  "huella": "28eaa070f3d019b091b22de040dd7e64"
  },
  "blog/la-importancia-de-la-hidratacion/": {
   "fecha": "2026-12-18",
@@ -429,11 +429,11 @@
  },
  "blog/molienda-de-cafe-segun-tu-cafetera/": {
   "fecha": "2026-12-18",
-  "huella": "8567949da3ba53722095e49024e410fc"
+  "huella": "9358c7a66d19a294286e7c8510f5deeb"
  },
  "blog/negocios/": {
-  "fecha": "2026-12-17",
-  "huella": "f941669e1942b8f269ab07f50c7eb8bd"
+  "fecha": "2026-12-18",
+  "huella": "66bb622db57fc902dd8e347fc038069a"
  },
  "blog/negocios/comercio-exterior/": {
   "fecha": "2026-12-17",
@@ -453,19 +453,19 @@
  },
  "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/": {
   "fecha": "2026-12-18",
-  "huella": "01e7343d17962cf4a02ff54dae902cad"
+  "huella": "61050fc596a22758461bcec702fcca04"
  },
  "blog/opinion/": {
-  "fecha": "2026-12-17",
-  "huella": "99748dc83018ba19f0a27bfac22e5541"
+  "fecha": "2026-12-18",
+  "huella": "af80a454b128528c3fed72eba772a97b"
  },
  "blog/primeros-pasos-para-exportar-de-argentina-a-mexico/": {
   "fecha": "2026-12-18",
-  "huella": "d4b1dc22363846b98a6e89ca70f62a56"
+  "huella": "a7c478eef42ebe11832d6b58aff7d12c"
  },
  "blog/productos/": {
   "fecha": "2026-12-18",
-  "huella": "40c84700cb34ef5b66f98f55593a9b15"
+  "huella": "b3402b79cc42eaccec72f4056d079a51"
  },
  "blog/productos/alimentos/": {
   "fecha": "2026-12-18",
@@ -489,11 +489,11 @@
  },
  "blog/productos/cafe-te-y-mate/": {
   "fecha": "2026-12-18",
-  "huella": "3323624a76847575aa748e0515d8cb03"
+  "huella": "ec738cdede456d71ad58396c55cd6ac2"
  },
  "blog/productos/cafe-te-y-mate/cafe/": {
   "fecha": "2026-12-18",
-  "huella": "c276fe4af7659137a94aac2cd2ce8701"
+  "huella": "be73b4e9f99d5759f0c9a16af239bb91"
  },
  "blog/productos/cafe-te-y-mate/chocolate/": {
   "fecha": "2026-12-17",
@@ -501,7 +501,7 @@
  },
  "blog/productos/cafe-te-y-mate/mates-y-bombillas/": {
   "fecha": "2026-12-18",
-  "huella": "bcef7fc1bae45fd46f69ea79e9bfd706"
+  "huella": "08532ff4721d756af677d02083a9701b"
  },
  "blog/productos/cafe-te-y-mate/te/": {
   "fecha": "2026-12-17",
@@ -509,11 +509,7 @@
  },
  "blog/productos/productos-para-viajes/": {
   "fecha": "2026-12-18",
-  "huella": "ac1c598f7bfcf105a721d3961853a962"
- },
- "blog/productos/productos-para-viajes/accesorios-de-viaje/": {
-  "fecha": "2026-12-18",
-  "huella": "8d2f80540a4f16c835f6f133b765dac3"
+  "huella": "92291fa338c0af2729e29086cc466961"
  },
  "blog/productos/productos-para-viajes/organizadores-de-equipaje/": {
   "fecha": "2026-12-17",
@@ -521,11 +517,11 @@
  },
  "blog/productos/salud-y-bienestar/": {
   "fecha": "2026-12-18",
-  "huella": "abc8a5b60cd6f5374c7b806616e69578"
+  "huella": "727170f4876c123f3f4f805463da9d7f"
  },
  "blog/productos/salud-y-bienestar/cuidado-personal/": {
   "fecha": "2026-12-18",
-  "huella": "2b4a42295fe1012e4770ee49602e48c3"
+  "huella": "93acb55b50b5300b6166b5b95f755b87"
  },
  "blog/productos/salud-y-bienestar/odontologia/": {
   "fecha": "2026-12-17",
@@ -533,7 +529,7 @@
  },
  "blog/que-es-el-mate/": {
   "fecha": "2026-12-18",
-  "huella": "d4c93fa01613bcc0e71bf7ae6ad74151"
+  "huella": "9b799a640dd5c566cbf21d7ba1fe4191"
  },
  "blog/que-es-la-posicion-arancelaria/": {
   "fecha": "2026-12-17",
@@ -541,23 +537,31 @@
  },
  "blog/sensibilidad-dental-causas-prevencion-y-cuidados/": {
   "fecha": "2026-12-18",
-  "huella": "85001016b582c7b66369006fbd9d9b61"
+  "huella": "18c92996dd18c990cb4f0a475fcd5ed1"
  },
  "blog/snacks-saludables-alternativas-para-comer-entre-horas/": {
   "fecha": "2026-12-18",
-  "huella": "cf581797ffc728148e63abd931409be1"
+  "huella": "511ad5cb0166e5895d3feb4bcdfd07ad"
  },
  "blog/tipos-de-mate/": {
   "fecha": "2026-12-18",
-  "huella": "594e6c6c93ca57f4f658f8edf34ba573"
+  "huella": "1b7357c2c00f4a3ca746ee7f3d2ac2c0"
  },
  "blog/tipos-de-te-y-sus-beneficios/": {
   "fecha": "2026-12-18",
-  "huella": "ca6e28e6f053dd384a866ed2b4361a13"
+  "huella": "3e4bfbbac20bb563bc9952a65c75bda6"
  },
  "blog/tips-para-una-mejor-higiene-bucal/": {
   "fecha": "2026-12-18",
-  "huella": "1282666476be4c5d15617b6fed6d5b66"
+  "huella": "27639441ff6299af1774616918b1e9bc"
+ },
+ "blog/viajes/": {
+  "fecha": "2026-12-18",
+  "huella": "bcbc05cddc914cad81856da0840111cb"
+ },
+ "blog/viajes/tips-de-viaje/": {
+  "fecha": "2026-12-18",
+  "huella": "c8de500f8e16b6ff1a8ffcedc4fc3466"
  },
  "contacto/": {
   "fecha": "2026-12-17",
@@ -589,7 +593,7 @@
  },
  "mate/": {
   "fecha": "2026-12-18",
-  "huella": "6c98c73aca381edfba2adaf200800580"
+  "huella": "b6b075750c6cd76185d468244ccd7d63"
  },
  "oportunidades-globales/como-funciona/": {
   "fecha": "2026-12-17",
@@ -684,8 +688,8 @@
   "huella": "25515aa43cdb09b4607b3824ad91f352"
  },
  "viajes/": {
-  "fecha": "2026-12-17",
-  "huella": "18f412c42d22be7fb738a748ad7c73d5"
+  "fecha": "2026-12-18",
+  "huella": "e16f8e2744adaae077a21e6bd411ed9d"
  },
  "viajes/argentina/": {
   "fecha": "2026-12-17",

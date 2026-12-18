@@ -374,3 +374,8 @@
 .post-card.ig .post-kicker b { color: var(--terra); }
 .post-card.ig .cover::before { font-family: "Fraunces", serif; }
 .blk-head a.ig-link { color: var(--terra); }
+
+/* Sección Viajes del blog */
+:root { --vj: #2c7c8c; }
+.post-card.vj .post-kicker b { color: var(--vj); }
+.blk-head a.vj-link { color: var(--vj); }

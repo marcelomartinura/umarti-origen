@@ -36,7 +36,7 @@ def limpio(v):
     return re.sub(r"\s+", " ", str(v or "")).strip()
 
 
-def valida(f, categorias, temas, temas_op, autores, temas_ig=()):
+def valida(f, categorias, temas, temas_op, autores, temas_ig=(), temas_vj=()):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", f.get("slug") or ""):
         return "dirección (slug) inválida"
     if not limpio(f.get("titulo")) or not (f.get("cuerpo") or "").strip():
@@ -48,6 +48,9 @@ def valida(f, categorias, temas, temas_op, autores, temas_ig=()):
     elif s == "negocios":
         if f.get("tema") not in temas:
             return f"tema que no existe: {f.get('tema')}"
+    elif s == "viajes":
+        if f.get("tema") not in temas_vj:
+            return f"subcategoría de Viajes que no existe: {f.get('tema')}"
     elif s == "interes":
         if f.get("tema") not in temas_ig:
             return f"subcategoría de Interés general que no existe: {f.get('tema')}"
@@ -89,7 +92,7 @@ def es_del_repositorio(ruta):
 
 
 def main():
-    from construir_blog import CATEGORIAS, TEMAS, TEMAS_INTERES  # noqa: E402
+    from construir_blog import CATEGORIAS, TEMAS, TEMAS_INTERES, TEMAS_VIAJES  # noqa: E402
     from autores import AUTORES, TEMAS_OPINION  # noqa: E402
     filas = json.load(open(sys.argv[1], encoding="utf-8")) if len(sys.argv) > 1 else descargar()
     filas = [f for f in filas if f.get("estado") == "Publicado"]
@@ -99,7 +102,7 @@ def main():
     os.makedirs(NOTAS, exist_ok=True)
     escritas, cambios = set(), 0
     for f in filas:
-        error = valida(f, CATEGORIAS, TEMAS, TEMAS_OPINION, AUTORES, TEMAS_INTERES)
+        error = valida(f, CATEGORIAS, TEMAS, TEMAS_OPINION, AUTORES, TEMAS_INTERES, TEMAS_VIAJES)
         if error:
             print(f"AVISO: salteo la nota '{f.get('titulo') or f.get('slug')}': {error}")
             continue

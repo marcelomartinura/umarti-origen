@@ -29,7 +29,7 @@
     }
   };
 
-  var SECCION = { productos: 'Productos', negocios: 'Negocios', interes: 'Interés general', opinion: 'Opinión' };
+  var SECCION = { productos: 'Productos', negocios: 'Negocios', viajes: 'Viajes', interes: 'Interés general', opinion: 'Opinión' };
   function verFoto(u) { return !u ? '' : /^(https?:|blob:)/.test(u) ? u : '../' + u; }
   function palabras(t) { return (String(t || '').replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').match(/[\wáéíóúñü]+/gi) || []).length; }
   function fecha(d) { if (!d) return '—'; var p = d.slice(0, 10).split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
@@ -124,7 +124,7 @@
     if (v && (P.categorias[f.categoria.value] || []).indexOf(v) >= 0) f.subcategoria.value = v;
   }
   function temas() {
-    var v = f.tema.value, xs = f.seccion.value === 'opinion' ? B.temas_opinion : f.seccion.value === 'interes' ? (B.temas_interes || []) : B.temas;
+    var v = f.tema.value, xs = f.seccion.value === 'opinion' ? B.temas_opinion : f.seccion.value === 'interes' ? (B.temas_interes || []) : f.seccion.value === 'viajes' ? (B.temas_viajes || []) : B.temas;
     f.tema.innerHTML = xs.map(function (t) { return '<option>' + esc(t) + '</option>'; }).join('');
     if (xs.indexOf(v) >= 0) f.tema.value = v;
   }

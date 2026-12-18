@@ -1,14 +1,13 @@
 ---
 titulo: Buenos Aires: costumbres, qué comer y errores típicos del turista
 resumen: Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.
-seccion: productos
-categoria: Productos para viajes
-subcategoria: Accesorios de viaje
+seccion: viajes
+tema: Tips de viaje
 tags: buenos aires, viajes, argentina
 fecha: 2026-12-21
-imagen: assets/img/blog/buenos-aires-esquina-al-atardecer.jpg
-imagen_alt: Ilustración de una esquina de Buenos Aires al atardecer con un café en la ochava, balcones de hierro, persianas de madera y la calle mojada después de la lluvia
-imagen_pos: center 60%
+imagen: assets/img/blog/buenos-aires-gastronomia-puerto-madero-um.jpg
+imagen_alt: Bife de chorizo, empanadas, ensalada y una copa de malbec en una mesa frente al Puente de la Mujer, en Puerto Madero, de noche
+imagen_pos: center 55%
 fuente: repositorio
 ---
 Buenos Aires se disfruta más cuando entendés sus códigos. No hace falta mucho: saber a qué hora se come, cómo funciona la ronda de mate, qué pedir en una parrilla y cómo moverte sin perder tiempo. Esta nota complementa nuestra [guía de Buenos Aires](../../viajes/argentina/buenos-aires/) con las costumbres del día a día y los errores que más se repiten entre los que la visitan por primera vez.

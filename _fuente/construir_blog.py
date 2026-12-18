@@ -7,10 +7,10 @@ Cada nota es un archivo .md con un encabezado así:
 ---
 titulo: Cómo preparar un buen mate, paso a paso
 resumen: Una o dos oraciones que aparecen en las tarjetas y en Google.
-seccion: productos            (productos, negocios, interes u opinion)
+seccion: productos            (productos, negocios, viajes, interes u opinion)
 categoria: Café, Té y Mate    (solo productos: una categoría de la Tienda)
 subcategoria: Mates y bombillas
-tema: Comercio exterior       (negocios; en interes: Nostalgia; en opinion: Negocios o Experiencias)
+tema: Comercio exterior       (negocios; en viajes: Tips de viaje; en interes: Nostalgia; en opinion: Negocios o Experiencias)
 autor: marcelo-saint-girons         (solo opinion: una clave de autores.py)
 tags: mate, yerba mate, preparación   (dos o tres)
 fecha: 2026-10-08
@@ -75,6 +75,8 @@ TIENDA_TEXTO = {
 TEMAS = ["Comercio exterior", "Mercados", "Ecommerce y ventas", "Cómo usar Umarti"]
 # Interés general: notas especiales que no son de productos ni de negocios (subcategorías)
 TEMAS_INTERES = ["Nostalgia"]
+# Viajes: consejos para viajar (las guías de cada destino viven en la sección Viajes del sitio)
+TEMAS_VIAJES = ["Tips de viaje"]
 COLORES = {
     "Café, Té y Mate": ("#5b7a43", "#33472a"), "Regalos y Kits": ("#c8922a", "#8a5e0c"),
     "Artículos Regionales": ("#8a5a3c", "#55341f"), "Bebidas": ("#9a3445", "#5c1c27"),
@@ -87,8 +89,9 @@ COLORES = {
     "negocios": ("#3d87ab", "#225670"),
     "opinion": ("#7a4a8c", "#4a2a5a"),
     "interes": ("#b0603f", "#6e3420"),
+    "viajes": ("#2c7c8c", "#174a55"),
 }
-SECCION_NOMBRE = {"productos": "Productos", "negocios": "Negocios", "interes": "Interés general", "opinion": "Opinión"}
+SECCION_NOMBRE = {"productos": "Productos", "negocios": "Negocios", "viajes": "Viajes", "interes": "Interés general", "opinion": "Opinión"}
 
 NOTAS_DIR = os.path.join(AQUI, "blog", "notas")
 GENERADAS = os.path.join(AQUI, "blog", "paginas-generadas.json")
@@ -170,6 +173,10 @@ def leer_nota(ruta):
         if n.get("tema") not in TEMAS_INTERES:
             raise SystemExit(f"{n['slug']}: subcategoría de Interés general desconocida {n.get('tema')}. Opciones: {TEMAS_INTERES}")
         n["etiqueta"], n["colores"] = n["tema"], COLORES["interes"]
+    elif n["seccion"] == "viajes":
+        if n.get("tema") not in TEMAS_VIAJES:
+            raise SystemExit(f"{n['slug']}: subcategoría de Viajes desconocida {n.get('tema')}. Opciones: {TEMAS_VIAJES}")
+        n["etiqueta"], n["colores"] = n["tema"], COLORES["viajes"]
     elif n["seccion"] == "negocios":
         if n.get("tema") not in TEMAS:
             raise SystemExit(f"{n['slug']}: tema desconocido {n.get('tema')}. Opciones: {TEMAS}")
@@ -196,7 +203,7 @@ def enlace(m):
     """Un enlace a otra nota que se borró o despublicó en el Panel queda como texto, sin romperse."""
     txt, href = m.group(1), m.group(2)
     otra = re.fullmatch(r"\.\./([a-z0-9]+(?:-[a-z0-9]+)*)/", href)
-    if otra and otra.group(1) not in ("productos", "negocios", "interes-general", "opinion", "etiqueta", "autor") and not nota_existe(otra.group(1)):
+    if otra and otra.group(1) not in ("productos", "negocios", "viajes", "interes-general", "opinion", "etiqueta", "autor") and not nota_existe(otra.group(1)):
         return txt
     return f'<a href="{href}">{txt}</a>'
 
@@ -285,6 +292,8 @@ def p_sub(cat, sub): return f"blog/productos/{slug(cat)}/{slug(sub)}/"
 def p_tema(t): return f"blog/negocios/{slug(t)}/"
 def p_interes(t): return f"blog/interes-general/{slug(t)}/"
 P_INTERES = "blog/interes-general/"
+def p_viajes(t): return f"blog/viajes/{slug(t)}/"
+P_VIAJES = "blog/viajes/"
 def p_tag(t): return f"blog/etiqueta/{slug(t)}/"
 def p_autor(a): return f"blog/autor/{a}/"
 P_OPINION = "blog/opinion/"
@@ -316,7 +325,7 @@ def meta_linea(n):
 
 
 def card(n, depth):
-    neg = {"negocios": " neg", "opinion": " op", "interes": " ig"}.get(n["seccion"], "")
+    neg = {"negocios": " neg", "opinion": " op", "interes": " ig", "viajes": " vj"}.get(n["seccion"], "")
     texto = esc(" ".join([n["titulo"], n["resumen"], n.get("categoria", ""), n.get("subcategoria", ""), n.get("tema", "")] + n["tags"]).lower())
     return f'''        <a class="post-card{neg}" href="{rel(depth, p_nota(n))}" data-texto="{texto}" data-sub="{esc(n.get('subcategoria') or n.get('tema'))}">
           {cover(n, "", depth)}
@@ -347,7 +356,7 @@ def crumbs(depth, items):
 
 
 def tabs(depth, actual):
-    items = [("Todo", "blog/", "todo"), ("Productos", "blog/productos/", "productos"), ("Negocios", "blog/negocios/", "negocios"), ("Interés general", P_INTERES, "interes"), ("Opinión", P_OPINION, "opinion")]
+    items = [("Todo", "blog/", "todo"), ("Productos", "blog/productos/", "productos"), ("Negocios", "blog/negocios/", "negocios"), ("Viajes", P_VIAJES, "viajes"), ("Interés general", P_INTERES, "interes"), ("Opinión", P_OPINION, "opinion")]
     out = [f'<a href="{rel(depth, p)}"{" aria-current=\"page\"" if k == actual else ""}>{t}</a>' for t, p, k in items]
     out.append(f'<a class="ghost" href="{rel(depth, "viajes/")}">Guías de viaje, en Viajes →</a>')
     return '        <nav class="tabs" aria-label="Secciones del blog">' + "".join(out) + "</nav>"
@@ -505,12 +514,25 @@ def bloque_interes(d, inter):
       </section>'''
 
 
+def bloque_viajes(d, vj):
+    if not vj:
+        return ""
+    return f'''      <section class="blk" aria-labelledby="h-vj">
+        <div class="blk-head">
+          <div><h2 id="h-vj">Viajes</h2><p>Costumbres, comida y consejos prácticos para viajar mejor: lo que conviene saber antes de llegar.</p></div>
+          <a class="vj-link" href="{rel(d, P_VIAJES)}">Ver todas las notas de viajes →</a>
+        </div>
+{grid(vj[:3], d)}
+      </section>'''
+
+
 def portada_blog(notas):
     d = 1
     prods = [n for n in notas if n["seccion"] == "productos"]
     negs = [n for n in notas if n["seccion"] == "negocios"]
     opin = [n for n in notas if n["seccion"] == "opinion"]
     inter = [n for n in notas if n["seccion"] == "interes"]
+    vj = [n for n in notas if n["seccion"] == "viajes"]
     dest = next((n for n in prods if n["destacada"]), prods[0])
     ultimas = [n for n in notas if n is not dest][:4]
     side = "\n".join(f'''          <a class="side-item" href="{rel(d, p_nota(n))}">
@@ -528,7 +550,7 @@ def portada_blog(notas):
         <div class="pb-txt">
           <span class="eyebrow">Umarti Blog</span>
           <h1>Historias con origen</h1>
-          <p>Guías, recetas y consejos sobre los productos de la Tienda, notas para hacer negocios entre países, notas de interés general y columnas de opinión.</p>
+          <p>Guías, recetas y consejos sobre los productos de la Tienda, notas para hacer negocios entre países, consejos de viaje, notas de interés general y columnas de opinión.</p>
         </div>
       </div>
       <div class="blog-head" style="padding-top:0">
@@ -565,6 +587,7 @@ def portada_blog(notas):
     </section>
 
     <div class="wrap">
+{bloque_viajes(d, vj)}
 {bloque_interes(d, inter)}
       <div class="ad-fila">{avisos.espacio("blog-portada-2", d, "productos con origen y negocios entre países")}</div>
       <section class="blk" aria-labelledby="h-op">
@@ -624,6 +647,9 @@ def pagina_nota(n, notas):
     elif es_prod:
         cr = [("Blog", "blog/"), ("Productos", "blog/productos/"), (n["categoria"], p_cat(n["categoria"])), (n["subcategoria"], p_sub(n["categoria"], n["subcategoria"])), (n["titulo"], None)]
         kick = f'<p class="post-kicker"><b>Productos</b><a href="{rel(d, p_cat(n["categoria"]))}">{esc(n["categoria"])}</a><span>›</span><a href="{rel(d, p_sub(n["categoria"], n["subcategoria"]))}">{esc(n["subcategoria"])}</a></p>'
+    elif n["seccion"] == "viajes":
+        cr = [("Blog", "blog/"), ("Viajes", P_VIAJES), (n["tema"], p_viajes(n["tema"])), (n["titulo"], None)]
+        kick = f'<p class="post-kicker"><b style="color:var(--vj)">Viajes</b><a href="{rel(d, p_viajes(n["tema"]))}">{esc(n["tema"])}</a></p>'
     elif n["seccion"] == "interes":
         cr = [("Blog", "blog/"), ("Interés general", P_INTERES), (n["tema"], p_interes(n["tema"])), (n["titulo"], None)]
         kick = f'<p class="post-kicker"><b style="color:var(--terra)">Interés general</b><a href="{rel(d, p_interes(n["tema"]))}">{esc(n["tema"])}</a></p>'
@@ -668,6 +694,16 @@ def pagina_nota(n, notas):
         mas = ""
         if mismas:
             mas = f'<div class="box"><h2>Más sobre {esc(cat)}</h2><ul class="mini-list">' + "".join(f'<li><a href="{rel(d, p_nota(o))}">{esc(o["titulo"])}</a></li>' for o in mismas[:5]) + f'</ul><a class="all" href="{rel(d, p_cat(cat))}">Todas las notas de {esc(cat)}</a></div>'
+    elif n["seccion"] == "viajes":
+        box = f'''<div class="box hub">
+            <strong>Organizá tu viaje</strong>
+            <p>Destinos de Argentina y México con qué hacer, cuándo ir y cómo llegar, y un planificador para armar tu itinerario.</p>
+            <a class="btn-line" href="{rel(d, 'viajes/')}">Ver destinos →</a>
+          </div>'''
+        mismas = [o for o in notas if o is not n and o["seccion"] == "viajes" and not o["borrador"]]
+        mas = ""
+        if mismas:
+            mas = f'<div class="box"><h2>Más {esc(n["tema"].lower())}</h2><ul class="mini-list">' + "".join(f'<li><a href="{rel(d, p_nota(o))}">{esc(o["titulo"])}</a></li>' for o in mismas[:5]) + f'</ul><a class="all" href="{rel(d, P_VIAJES)}">Todas las notas de viajes</a></div>'
     elif n["seccion"] == "interes":
         box = ""
         mismas = [o for o in notas if o is not n and o["seccion"] == "interes"]
@@ -769,6 +805,8 @@ def pagina_nota(n, notas):
         ld["mainEntityOfPage"] = f"{SITIO}/{p_nota(n)}"
     if es_op:
         ld["articleSection"] = "Opinión"
+    elif n["seccion"] == "viajes":
+        ld["articleSection"] = f"Viajes: {n['tema']}"
     elif n["seccion"] == "interes":
         ld["articleSection"] = f"Interés general: {n['tema']}"
     if n.get("imagen") and SITIO:
@@ -895,6 +933,7 @@ def main():
     prods = [n for n in notas if n["seccion"] == "productos"]
     negs = [n for n in notas if n["seccion"] == "negocios"]
     inter = [n for n in notas if n["seccion"] == "interes"]
+    vjs = [n for n in notas if n["seccion"] == "viajes"]
 
     escribir("blog/index.html", portada_blog(notas))
 
@@ -936,6 +975,20 @@ def main():
             3, f"{t} | Blog Umarti Origen", f"Notas sobre {t}.",
             [("Blog", "blog/"), ("Negocios", "blog/negocios/"), (t, None)], "Negocios", t,
             f"Notas de la sección Negocios sobre {esc(t.lower())}.", None, [n for n in negs if n["tema"] == t]))
+
+    temas_vj = [t for t in TEMAS_VIAJES if any(n.get("tema") == t for n in vjs)]
+    if vjs:
+        escribir(P_VIAJES + "index.html", listado(
+            2, "Notas de viajes: tips, costumbres y qué comer | Blog Umarti Origen",
+            "Consejos para viajar por Argentina y México: costumbres, qué comer, cuándo ir y los errores típicos del turista.",
+            [("Blog", "blog/"), ("Viajes", None)], "Blog", "Viajes",
+            "Costumbres, comida y consejos prácticos para viajar mejor: lo que conviene saber antes de llegar.", "viajes", vjs,
+            chips_vals=temas_vj, conteo={t: sum(1 for n in vjs if n["tema"] == t) for t in temas_vj}))
+    for t in temas_vj:
+        escribir(p_viajes(t) + "index.html", listado(
+            3, f"{t} | Blog Umarti Origen", f"{t}: consejos para viajar por Argentina y México.",
+            [("Blog", "blog/"), ("Viajes", P_VIAJES), (t, None)], "Viajes", t,
+            f"Notas de viajes: {esc(t.lower())}.", None, [n for n in vjs if n["tema"] == t]))
 
     temas_ig = [t for t in TEMAS_INTERES if any(n.get("tema") == t for n in inter)]
     conteo_ig = {t: sum(1 for n in inter if n["tema"] == t) for t in temas_ig}

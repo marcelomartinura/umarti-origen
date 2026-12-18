@@ -1,14 +1,13 @@
 ---
 titulo: Oaxaca: costumbres, qué comer y errores típicos del turista
 resumen: Mole, tlayudas, mezcal a sorbos y mercados con pasillo de humo. Consejos para viajar a Oaxaca: qué comer, cuándo ir, cómo comprar artesanías y los errores que conviene evitar.
-seccion: productos
-categoria: Productos para viajes
-subcategoria: Accesorios de viaje
+seccion: viajes
+tema: Tips de viaje
 tags: oaxaca, viajes, mexico
 fecha: 2026-12-21
-imagen: assets/img/blog/oaxaca-calle-colonial-al-atardecer.jpg
-imagen_alt: Ilustración de una calle colonial de Oaxaca al atardecer, con fachadas de colores y piedra verde, papel picado colgando entre las casas y el empedrado mojado
-imagen_pos: center 60%
+imagen: assets/img/blog/oaxaca-gastronomia-santo-domingo-um.jpg
+imagen_alt: Mole negro con arroz, tlayuda, tamal y mezcal en un mercado oaxaqueño frente al templo de Santo Domingo
+imagen_pos: center 55%
 fuente: repositorio
 ---
 Oaxaca es de esos destinos que se viven con todos los sentidos: el humo de la carne asada en el mercado, el color de las fachadas, el sabor del mole y el ritmo tranquilo de un centro histórico que se recorre caminando. Para aprovecharla de verdad conviene conocer algunas costumbres locales. Esta nota complementa nuestra [guía de Oaxaca](../../viajes/mexico/oaxaca/) con consejos prácticos y los errores más comunes de quienes la visitan por primera vez.

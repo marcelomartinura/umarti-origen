@@ -1,21 +1,37 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
-  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
-  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
-  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
-  "seccion": "interes",
+  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
+  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
+  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
+  "seccion": "negocios",
   "categoria": "",
   "subcategoria": "",
-  "tema": "Nostalgia",
+  "tema": "Ecommerce y ventas",
   "fecha": "2026-12-21",
   "tags": [
-   "nostalgia",
-   "años 90",
+   "compras online",
+   "aduana",
    "argentina",
-   "mexico"
+   "courier"
   ],
-  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
+  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
+ },
+ {
+  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
+  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
+  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
+  "seccion": "viajes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Tips de viaje",
+  "fecha": "2026-12-21",
+  "tags": [
+   "buenos aires",
+   "viajes",
+   "argentina"
+  ],
+  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
  },
  {
   "slug": "como-planificabamos-un-viaje-antes-de-internet",
@@ -34,29 +50,29 @@ window.BLOG_INDICE = [
   "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
  },
  {
-  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
-  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
-  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
+  "slug": "comercios-de-los-90-que-hicieron-historia-en-argentina",
+  "titulo": "Comercios de los 90 que hicieron historia en Argentina",
+  "resumen": "El videoclub del viernes, el locutorio con contador de pulsos, el kiosco de revistas, los fichines y la pista de patinaje. Un repaso por los negocios de barrio que marcaron los años 90 en Argentina y qué fue de cada uno.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
   "fecha": "2026-12-21",
   "tags": [
-   "buenos aires",
-   "viajes",
+   "nostalgia",
+   "años 90",
    "argentina"
   ],
-  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
+  "url": "blog/comercios-de-los-90-que-hicieron-historia-en-argentina/"
  },
  {
   "slug": "oaxaca-costumbres-que-comer-y-errores-del-turista",
   "titulo": "Oaxaca: costumbres, qué comer y errores típicos del turista",
   "resumen": "Mole, tlayudas, mezcal a sorbos y mercados con pasillo de humo. Consejos para viajar a Oaxaca: qué comer, cuándo ir, cómo comprar artesanías y los errores que conviene evitar.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
+  "seccion": "viajes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Tips de viaje",
   "fecha": "2026-12-21",
   "tags": [
    "oaxaca",
@@ -66,37 +82,36 @@ window.BLOG_INDICE = [
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
  },
  {
-  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
-  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
-  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
-  "seccion": "negocios",
-  "categoria": "",
-  "subcategoria": "",
-  "tema": "Ecommerce y ventas",
-  "fecha": "2026-12-21",
-  "tags": [
-   "compras online",
-   "aduana",
-   "argentina",
-   "courier"
-  ],
-  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
- },
- {
-  "slug": "tipos-de-te-y-sus-beneficios",
-  "titulo": "Tipos de té y sus beneficios: una guía para descubrir nuevas variedades",
-  "resumen": "Té verde, negro, blanco, oolong e infusiones: cómo es cada variedad, qué aporta y a qué temperatura y por cuánto tiempo prepararla.",
+  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
+  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
+  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
   "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Té",
+  "categoria": "Bebidas",
+  "subcategoria": "Vinos",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "té",
-   "infusiones",
-   "preparación"
+   "vino",
+   "malbec",
+   "maridaje"
   ],
-  "url": "blog/tipos-de-te-y-sus-beneficios/"
+  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
+ },
+ {
+  "slug": "la-importancia-de-la-hidratacion",
+  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
+  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
+  "seccion": "productos",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Cuidado personal",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "hidratación",
+   "agua",
+   "hábitos saludables"
+  ],
+  "url": "blog/la-importancia-de-la-hidratacion/"
  },
  {
   "slug": "snacks-saludables-alternativas-para-comer-entre-horas",
@@ -131,38 +146,6 @@ window.BLOG_INDICE = [
   "url": "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/"
  },
  {
-  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
-  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
-  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
-  "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Odontología",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "sensibilidad dental",
-   "salud bucal",
-   "odontología"
-  ],
-  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
- },
- {
-  "slug": "como-preparar-un-desayuno-especial",
-  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
-  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "desayuno",
-   "café",
-   "recetas"
-  ],
-  "url": "blog/como-preparar-un-desayuno-especial/"
- },
- {
   "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
   "titulo": "Chocolate: diferencias entre chocolate negro, con leche y blanco",
   "resumen": "De dónde viene el chocolate, qué diferencia al negro, al con leche y al blanco, qué significa el porcentaje de cacao y cómo elegir uno bueno.",
@@ -177,22 +160,6 @@ window.BLOG_INDICE = [
    "dulces"
   ],
   "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
- },
- {
-  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
-  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
-  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
-  "seccion": "productos",
-  "categoria": "Bebidas",
-  "subcategoria": "Vinos",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "vino",
-   "malbec",
-   "maridaje"
-  ],
-  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
  },
  {
   "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
@@ -211,6 +178,22 @@ window.BLOG_INDICE = [
   "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
  },
  {
+  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
+  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
+  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
+  "seccion": "productos",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Odontología",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "sensibilidad dental",
+   "salud bucal",
+   "odontología"
+  ],
+  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
+ },
+ {
   "slug": "como-organizar-la-maleta-antes-de-viajar",
   "titulo": "Cómo organizar la maleta antes de salir de viaje: consejos para aprovechar cada espacio",
   "resumen": "Cómo planificar el equipaje, qué llevar, cómo aprovechar cada espacio de la valija, qué va en el equipaje de mano y qué revisar antes de salir.",
@@ -225,6 +208,22 @@ window.BLOG_INDICE = [
    "consejos de viaje"
   ],
   "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
+ },
+ {
+  "slug": "como-preparar-un-desayuno-especial",
+  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
+  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "desayuno",
+   "café",
+   "recetas"
+  ],
+  "url": "blog/como-preparar-un-desayuno-especial/"
  },
  {
   "slug": "como-mejorar-tu-bienestar-siete-habitos",
@@ -243,36 +242,20 @@ window.BLOG_INDICE = [
   "url": "blog/como-mejorar-tu-bienestar-siete-habitos/"
  },
  {
-  "slug": "la-importancia-de-la-hidratacion",
-  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
-  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
+  "slug": "tipos-de-te-y-sus-beneficios",
+  "titulo": "Tipos de té y sus beneficios: una guía para descubrir nuevas variedades",
+  "resumen": "Té verde, negro, blanco, oolong e infusiones: cómo es cada variedad, qué aporta y a qué temperatura y por cuánto tiempo prepararla.",
   "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Cuidado personal",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Té",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "hidratación",
-   "agua",
-   "hábitos saludables"
+   "té",
+   "infusiones",
+   "preparación"
   ],
-  "url": "blog/la-importancia-de-la-hidratacion/"
- },
- {
-  "slug": "tipos-de-mate",
-  "titulo": "Tipos de mate: una tradición argentina en diferentes formas",
-  "resumen": "Calabaza, madera, vidrio, cerámica, metal, cuero, camionero e imperial: los principales tipos de mate, cómo es cada uno y cuál conviene según tu forma de tomarlo.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Mates y bombillas",
-  "tema": "",
-  "fecha": "2026-11-27",
-  "tags": [
-   "mate",
-   "tipos de mate",
-   "mates artesanales"
-  ],
-  "url": "blog/tipos-de-mate/"
+  "url": "blog/tipos-de-te-y-sus-beneficios/"
  },
  {
   "slug": "tips-para-una-mejor-higiene-bucal",
@@ -291,20 +274,20 @@ window.BLOG_INDICE = [
   "url": "blog/tips-para-una-mejor-higiene-bucal/"
  },
  {
-  "slug": "como-curar-un-mate",
-  "titulo": "Cómo curar un mate de calabaza o de madera antes de estrenarlo",
-  "resumen": "Curar el mate sella sus poros, mejora el sabor y evita hongos y grietas. Qué mates hay que curar, el método con yerba usada paso a paso y otras dos técnicas tradicionales.",
+  "slug": "tipos-de-mate",
+  "titulo": "Tipos de mate: una tradición argentina en diferentes formas",
+  "resumen": "Calabaza, madera, vidrio, cerámica, metal, cuero, camionero e imperial: los principales tipos de mate, cómo es cada uno y cuál conviene según tu forma de tomarlo.",
   "seccion": "productos",
   "categoria": "Café, Té y Mate",
   "subcategoria": "Mates y bombillas",
   "tema": "",
-  "fecha": "2026-10-18",
+  "fecha": "2026-11-27",
   "tags": [
    "mate",
-   "curado",
-   "calabaza"
+   "tipos de mate",
+   "mates artesanales"
   ],
-  "url": "blog/como-curar-un-mate/"
+  "url": "blog/tipos-de-mate/"
  },
  {
   "slug": "que-es-el-mate",
@@ -321,6 +304,22 @@ window.BLOG_INDICE = [
    "historia"
   ],
   "url": "blog/que-es-el-mate/"
+ },
+ {
+  "slug": "como-curar-un-mate",
+  "titulo": "Cómo curar un mate de calabaza o de madera antes de estrenarlo",
+  "resumen": "Curar el mate sella sus poros, mejora el sabor y evita hongos y grietas. Qué mates hay que curar, el método con yerba usada paso a paso y otras dos técnicas tradicionales.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Mates y bombillas",
+  "tema": "",
+  "fecha": "2026-10-18",
+  "tags": [
+   "mate",
+   "curado",
+   "calabaza"
+  ],
+  "url": "blog/como-curar-un-mate/"
  },
  {
   "slug": "como-curar-un-mate-de-palo-santo",

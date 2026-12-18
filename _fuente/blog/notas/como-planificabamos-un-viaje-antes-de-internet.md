@@ -5,14 +5,14 @@ seccion: interes
 tema: Nostalgia
 tags: nostalgia, viajes, años 90
 fecha: 2026-12-21
-imagen: assets/img/blog/viajar-antes-de-internet.jpg
-imagen_alt: Ilustración de una agencia de viajes de barrio al atardecer, con persiana a medio subir, afiches de destinos en la vidriera, un teléfono público y la vereda mojada
-imagen_pos: center 60%
+imagen: assets/img/blog/agencia-de-viajes-anos-90-um.jpg
+imagen_alt: Pareja de los 90 planificando un viaje con una agente en una agencia de viajes, con mapas, guías y folletos de destinos
+imagen_pos: 55% center
 fuente: repositorio
 ---
 Hoy un viaje se arma en una tarde: comparás vuelos en el teléfono, mirás fotos reales del hotel, leés opiniones de otros viajeros y llegás al destino con el mapa en el bolsillo. Hace treinta años, el mismo viaje llevaba semanas de preparación, varias visitas a una oficina y una buena dosis de fe.
 
-Esta es la segunda nota de nuestra serie de nostalgia (la primera fue sobre [la cuadra de los 90 que ya no existe](../la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/)). Esta vez comparamos, paso a paso, cómo se planificaba un viaje antes de internet y cómo lo hacemos ahora. Y al final, lo que vale la pena rescatar.
+Esta es la segunda nota de nuestra serie de nostalgia (la primera fue sobre [los comercios de los 90 que hicieron historia en Argentina](../comercios-de-los-90-que-hicieron-historia-en-argentina/)). Esta vez comparamos, paso a paso, cómo se planificaba un viaje antes de internet y cómo lo hacemos ahora. Y al final, lo que vale la pena rescatar.
 
 ## Paso 1: elegir el destino
 
@@ -106,4 +106,4 @@ No se trata de volver al mapa de papel, sino de recuperar algunos hábitos que h
 
 Si esta nota te dio ganas de viajar, empezá por las [guías de destinos de Umarti Viajes](../../viajes/), con lo esencial de cada lugar en Argentina y México. Después, en [Organizá tu viaje](../../viajes/organiza/alojamiento/) encontrás opciones de alojamiento, [traslados](../../viajes/organiza/traslados/) y [seguro médico](../../viajes/organiza/seguro/) para armar tu presupuesto.
 
-Y si querés seguir con la nostalgia, volvé a [la cuadra de los 90](../la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/): el videoclub, el locutorio y la pista de patinaje del sábado.
+Y si querés seguir con la nostalgia, volvé a [los comercios de los 90](../comercios-de-los-90-que-hicieron-historia-en-argentina/): el videoclub, el locutorio y la pista de patinaje del sábado.

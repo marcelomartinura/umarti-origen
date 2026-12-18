@@ -85,7 +85,7 @@ def img_nota(x):
 
 
 def seccion_de(x):
-    return {"productos": x.get("categoria") or "Productos", "negocios": x.get("tema") or "Negocios", "interes": x.get("tema") or "Interés general", "opinion": "Opinión"}[x["seccion"]]
+    return {"productos": x.get("categoria") or "Productos", "negocios": x.get("tema") or "Negocios", "interes": x.get("tema") or "Interés general", "viajes": x.get("tema") or "Viajes", "opinion": "Opinión"}[x["seccion"]]
 
 
 def main_html():
