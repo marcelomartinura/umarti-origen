@@ -1,23 +1,6 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
-  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
-  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
-  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
-  "seccion": "interes",
-  "categoria": "",
-  "subcategoria": "",
-  "tema": "Nostalgia",
-  "fecha": "2026-12-21",
-  "tags": [
-   "nostalgia",
-   "años 90",
-   "argentina",
-   "mexico"
-  ],
-  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
- },
- {
   "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
   "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
   "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
@@ -33,22 +16,6 @@ window.BLOG_INDICE = [
    "courier"
   ],
   "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
- },
- {
-  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
-  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
-  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
-  "seccion": "productos",
-  "categoria": "Productos para viajes",
-  "subcategoria": "Accesorios de viaje",
-  "tema": "",
-  "fecha": "2026-12-21",
-  "tags": [
-   "buenos aires",
-   "viajes",
-   "argentina"
-  ],
-  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
  },
  {
   "slug": "como-planificabamos-un-viaje-antes-de-internet",
@@ -83,164 +50,37 @@ window.BLOG_INDICE = [
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
  },
  {
-  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
-  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
-  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
-  "seccion": "productos",
-  "categoria": "Bebidas",
-  "subcategoria": "Vinos",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "vino",
-   "malbec",
-   "maridaje"
-  ],
-  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
- },
- {
-  "slug": "la-importancia-de-la-hidratacion",
-  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
-  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
-  "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Cuidado personal",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "hidratación",
-   "agua",
-   "hábitos saludables"
-  ],
-  "url": "blog/la-importancia-de-la-hidratacion/"
- },
- {
-  "slug": "snacks-saludables-alternativas-para-comer-entre-horas",
-  "titulo": "Snacks saludables: alternativas para comer entre horas",
-  "resumen": "Frutos secos, frutas, yogur, hummus y otras ideas para comer entre horas, qué mirar en los snacks envasados y cómo organizarlos en la semana.",
-  "seccion": "productos",
-  "categoria": "Alimentos",
-  "subcategoria": "Snacks",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "snacks saludables",
-   "colaciones",
-   "frutos secos"
-  ],
-  "url": "blog/snacks-saludables-alternativas-para-comer-entre-horas/"
- },
- {
-  "slug": "alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales",
-  "titulo": "Alimentos diet y saludables: cómo interpretar las etiquetas nutricionales",
-  "resumen": "Qué significa diet y light, cómo leer la tabla nutricional, la diferencia entre azúcar total y agregada, y qué indican los sellos de advertencia.",
-  "seccion": "productos",
-  "categoria": "Alimentos",
-  "subcategoria": "Alimentos diet",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "etiquetas nutricionales",
-   "alimentos diet",
-   "alimentación saludable"
-  ],
-  "url": "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/"
- },
- {
-  "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
-  "titulo": "Chocolate: diferencias entre chocolate negro, con leche y blanco",
-  "resumen": "De dónde viene el chocolate, qué diferencia al negro, al con leche y al blanco, qué significa el porcentaje de cacao y cómo elegir uno bueno.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Chocolate",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "chocolate",
-   "cacao",
-   "dulces"
-  ],
-  "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
- },
- {
-  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
-  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
-  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "café",
-   "variedades de café",
-   "preparación"
-  ],
-  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
- },
- {
-  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
-  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
-  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
-  "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Odontología",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "sensibilidad dental",
-   "salud bucal",
-   "odontología"
-  ],
-  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
- },
- {
-  "slug": "como-organizar-la-maleta-antes-de-viajar",
-  "titulo": "Cómo organizar la maleta antes de salir de viaje: consejos para aprovechar cada espacio",
-  "resumen": "Cómo planificar el equipaje, qué llevar, cómo aprovechar cada espacio de la valija, qué va en el equipaje de mano y qué revisar antes de salir.",
+  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
+  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
+  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
   "seccion": "productos",
   "categoria": "Productos para viajes",
-  "subcategoria": "Organizadores de equipaje",
+  "subcategoria": "Accesorios de viaje",
   "tema": "",
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-21",
   "tags": [
+   "buenos aires",
    "viajes",
-   "equipaje",
-   "consejos de viaje"
+   "argentina"
   ],
-  "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
+  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
  },
  {
-  "slug": "como-preparar-un-desayuno-especial",
-  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
-  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
-  "tema": "",
-  "fecha": "2026-12-17",
+  "slug": "la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje",
+  "titulo": "Videoclubs, locutorios y pistas de patinaje: la cuadra de los 90 que ya no existe",
+  "resumen": "El videoclub con olor a cassette, el locutorio con contador de pulsos, la pista de patinaje del sábado y el kiosco de revistas. Un paseo de nostalgia por la cuadra de los 80 y 90, en Argentina y en México.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
+  "fecha": "2026-12-21",
   "tags": [
-   "desayuno",
-   "café",
-   "recetas"
+   "nostalgia",
+   "años 90",
+   "argentina",
+   "mexico"
   ],
-  "url": "blog/como-preparar-un-desayuno-especial/"
- },
- {
-  "slug": "como-mejorar-tu-bienestar-siete-habitos",
-  "titulo": "Cómo mejorar tu bienestar: siete hábitos para una vida más saludable",
-  "resumen": "Alimentación, movimiento, descanso, hidratación, bienestar emocional y controles: siete hábitos simples para sentirte mejor y sostenerlos en el tiempo.",
-  "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Cuidado personal",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "bienestar",
-   "hábitos saludables",
-   "descanso"
-  ],
-  "url": "blog/como-mejorar-tu-bienestar-siete-habitos/"
+  "url": "blog/la-cuadra-de-los-90-videoclubs-locutorios-y-pistas-de-patinaje/"
  },
  {
   "slug": "tipos-de-te-y-sus-beneficios",
@@ -259,20 +99,164 @@ window.BLOG_INDICE = [
   "url": "blog/tipos-de-te-y-sus-beneficios/"
  },
  {
-  "slug": "tips-para-una-mejor-higiene-bucal",
-  "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
-  "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
+  "slug": "alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales",
+  "titulo": "Alimentos diet y saludables: cómo interpretar las etiquetas nutricionales",
+  "resumen": "Qué significa diet y light, cómo leer la tabla nutricional, la diferencia entre azúcar total y agregada, y qué indican los sellos de advertencia.",
+  "seccion": "productos",
+  "categoria": "Alimentos",
+  "subcategoria": "Alimentos diet",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "etiquetas nutricionales",
+   "alimentos diet",
+   "alimentación saludable"
+  ],
+  "url": "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/"
+ },
+ {
+  "slug": "la-importancia-de-la-hidratacion",
+  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
+  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
+  "seccion": "productos",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Cuidado personal",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "hidratación",
+   "agua",
+   "hábitos saludables"
+  ],
+  "url": "blog/la-importancia-de-la-hidratacion/"
+ },
+ {
+  "slug": "guia-de-vinos-tintos-blancos-y-rosados",
+  "titulo": "Guía para conocer los vinos: tintos, blancos y rosados",
+  "resumen": "Las variedades más conocidas de tintos, blancos y rosados, qué significa seco o dulce, a qué temperatura servir cada vino y cómo elegirlo.",
+  "seccion": "productos",
+  "categoria": "Bebidas",
+  "subcategoria": "Vinos",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "vino",
+   "malbec",
+   "maridaje"
+  ],
+  "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
+ },
+ {
+  "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
+  "titulo": "Chocolate: diferencias entre chocolate negro, con leche y blanco",
+  "resumen": "De dónde viene el chocolate, qué diferencia al negro, al con leche y al blanco, qué significa el porcentaje de cacao y cómo elegir uno bueno.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Chocolate",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "chocolate",
+   "cacao",
+   "dulces"
+  ],
+  "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
+ },
+ {
+  "slug": "como-organizar-la-maleta-antes-de-viajar",
+  "titulo": "Cómo organizar la maleta antes de salir de viaje: consejos para aprovechar cada espacio",
+  "resumen": "Cómo planificar el equipaje, qué llevar, cómo aprovechar cada espacio de la valija, qué va en el equipaje de mano y qué revisar antes de salir.",
+  "seccion": "productos",
+  "categoria": "Productos para viajes",
+  "subcategoria": "Organizadores de equipaje",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "viajes",
+   "equipaje",
+   "consejos de viaje"
+  ],
+  "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
+ },
+ {
+  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
+  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
+  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
   "seccion": "productos",
   "categoria": "Salud y Bienestar",
   "subcategoria": "Odontología",
   "tema": "",
-  "fecha": "2026-11-27",
+  "fecha": "2026-12-17",
   "tags": [
-   "higiene bucal",
-   "cepillo dental",
-   "salud dental"
+   "sensibilidad dental",
+   "salud bucal",
+   "odontología"
   ],
-  "url": "blog/tips-para-una-mejor-higiene-bucal/"
+  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
+ },
+ {
+  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
+  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
+  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "café",
+   "variedades de café",
+   "preparación"
+  ],
+  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+ },
+ {
+  "slug": "como-mejorar-tu-bienestar-siete-habitos",
+  "titulo": "Cómo mejorar tu bienestar: siete hábitos para una vida más saludable",
+  "resumen": "Alimentación, movimiento, descanso, hidratación, bienestar emocional y controles: siete hábitos simples para sentirte mejor y sostenerlos en el tiempo.",
+  "seccion": "productos",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Cuidado personal",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "bienestar",
+   "hábitos saludables",
+   "descanso"
+  ],
+  "url": "blog/como-mejorar-tu-bienestar-siete-habitos/"
+ },
+ {
+  "slug": "snacks-saludables-alternativas-para-comer-entre-horas",
+  "titulo": "Snacks saludables: alternativas para comer entre horas",
+  "resumen": "Frutos secos, frutas, yogur, hummus y otras ideas para comer entre horas, qué mirar en los snacks envasados y cómo organizarlos en la semana.",
+  "seccion": "productos",
+  "categoria": "Alimentos",
+  "subcategoria": "Snacks",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "snacks saludables",
+   "colaciones",
+   "frutos secos"
+  ],
+  "url": "blog/snacks-saludables-alternativas-para-comer-entre-horas/"
+ },
+ {
+  "slug": "como-preparar-un-desayuno-especial",
+  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
+  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "desayuno",
+   "café",
+   "recetas"
+  ],
+  "url": "blog/como-preparar-un-desayuno-especial/"
  },
  {
   "slug": "tipos-de-mate",
@@ -291,20 +275,20 @@ window.BLOG_INDICE = [
   "url": "blog/tipos-de-mate/"
  },
  {
-  "slug": "que-es-el-mate",
-  "titulo": "Qué es el mate: origen, tradición y cómo se toma",
-  "resumen": "Una infusión de origen guaraní que se volvió símbolo de amistad en el sur de América. De dónde viene, qué tiene, cómo se comparte la ronda y las formas de tomarlo, dulce, amargo o saborizado.",
+  "slug": "tips-para-una-mejor-higiene-bucal",
+  "titulo": "Tips para una mejor higiene bucal: cómo cepillarse correctamente los dientes",
+  "resumen": "Cuánto tiempo cepillarse, con qué técnica, qué cepillo y qué pasta elegir, y cómo sumar el hilo dental. Siete hábitos simples para cuidar tu sonrisa todos los días.",
   "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Mates y bombillas",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Odontología",
   "tema": "",
-  "fecha": "2026-10-18",
+  "fecha": "2026-11-27",
   "tags": [
-   "mate",
-   "yerba mate",
-   "historia"
+   "higiene bucal",
+   "cepillo dental",
+   "salud dental"
   ],
-  "url": "blog/que-es-el-mate/"
+  "url": "blog/tips-para-una-mejor-higiene-bucal/"
  },
  {
   "slug": "como-curar-un-mate",
@@ -321,6 +305,22 @@ window.BLOG_INDICE = [
    "calabaza"
   ],
   "url": "blog/como-curar-un-mate/"
+ },
+ {
+  "slug": "que-es-el-mate",
+  "titulo": "Qué es el mate: origen, tradición y cómo se toma",
+  "resumen": "Una infusión de origen guaraní que se volvió símbolo de amistad en el sur de América. De dónde viene, qué tiene, cómo se comparte la ronda y las formas de tomarlo, dulce, amargo o saborizado.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Mates y bombillas",
+  "tema": "",
+  "fecha": "2026-10-18",
+  "tags": [
+   "mate",
+   "yerba mate",
+   "historia"
+  ],
+  "url": "blog/que-es-el-mate/"
  },
  {
   "slug": "como-curar-un-mate-de-palo-santo",
