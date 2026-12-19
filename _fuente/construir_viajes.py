@@ -215,6 +215,20 @@ SERVICIOS = [
 ]
 
 
+# Buscadores de Travelpayouts (afiliados). Cada script dibuja el buscador donde está ubicado.
+WIDGETS = {
+    "vuelos": ("Buscá tu vuelo", "Compará precios de vuelos de todas las aerolíneas y reservá en el sitio que más te convenga.",
+               '<script async src="https://tpscr.com/content?currency=usd&trs=620650&shmarker=825668&show_hotels=true&powered_by=true&locale=es&searchUrl=www.aviasales.com%2Fsearch&primary_override=%2332a8dd&color_button=%2332a8dd&color_icons=%2332a8dd&dark=%23262626&light=%23FFFFFF&secondary=%23FFFFFF&special=%23C4C4C4&color_focused=%2332a8dd&border_radius=0&plain=false&promo_id=7879&campaign_id=100" charset="utf-8"></script>'),
+    "traslados": ("Traslados", "Reservá tu traslado del aeropuerto al hotel antes de llegar, con precio cerrado.",
+                  '<script async src="https://tpscr.com/content?currency=usd&trs=620650&shmarker=825668&locale=es&from=&to=&country=&powered_by=true&height=&wtype=true&transfers_limit=10&bg_color=%23f5f5f5&button_color=%23239a54&button_font_color=%23ffffff&button_hover_color=%230274da&border_color=%23f9ac1a&input_font_color=%23c8ced4&input_bg_color=%23ffffff&input_label_color=%23c8ced4&icon_bg_color=%23ffffff&icon_arrow_color=%236c7c8c&icon_bg_color_mobile=%23f9ac1a&icon_arrow_color_mobile=%23ffffff&autocomplete_font_color=%23373f47&autocomplete_bg_color=%23ffffff&autocomplete_font_color_active=%23ffffff&autocomplete_bg_color_active=%23239a54&loader_color=%23f9ac1a&empty_color=%23373f47&info_bg_color=%23fff0cc&info_icon_color=%234a4a4a&info_caption_color=%234a4a4a&class_background=%23ffffff&class_font_color=%23373f47&class_header_color=%236c7c8c&class_button_background=%2326a65b&class_button_font_color=%23ffffff&class_button_background_hover=%230274da&class_comment_background=%23bfc0c4&class_comment_font=%23bfc0c4&more_background=&more_background_hover=&more_font_color=%230267c1&notification_background=%23f6f1ec&notification_border_color=%23e37f17&notification_color=%23373f47&transfer_background=%23f6f7f8&transfer_background_hover=%23f6f7f8&transfer_font_color=%23373f47&campaign_id=1&promo_id=2949" charset="utf-8"></script>'),
+}
+
+
+def widget(k, h="h3"):
+    t, sub, code = WIDGETS[k]
+    return f'<div class="tp-widget tp-{k}"><{h}>{t}</{h}><p>{sub}</p><div class="tp-box">{code}</div></div>'
+
+
 def aviso(depth, n):
     """Espacio publicitario de Viajes: viajes-1, viajes-2 o viajes-3 (ver _fuente/publicidad.py)."""
     import avisos
@@ -235,6 +249,7 @@ def organiza(d):
     return f'''      <section class="v-section" id="organiza" aria-labelledby="h-org">
         <div class="v-head"><div><h2 id="h-org">Organizá tu viaje</h2><p>Reservá con nuestros aliados y resolvé tus dudas antes de salir.</p></div></div>
         <div class="services">{servicios}</div>
+        <div class="tp-widgets">{widget("vuelos")}{widget("traslados")}</div>
         <a class="hz-link" href="{rel(d, 'recursos/diferencia-horaria/')}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Diferencia horaria:</b> ¿qué hora es en tu destino?</span><em>Calcular →</em></a>
         <div class="org-cols">
           <div class="org-card org-reserva">
@@ -976,7 +991,7 @@ def pagina_servicio(nombre, icono):
                     f'<a class="v-more" href="{rel(d, "cupones/viajes/")}">Ver todos los cupones →</a></div><div class="of-cups">'
                     + "".join(f'<a class="of-cup" href="{rel(d, "cupones/" + slug(c["categoria"]) + "/")}#{esc(c["codigo"].lower())}"><b>{esc(c.get("descuento", ""))}</b><span>{esc(c["titulo"])}</span><small>{esc(c.get("comercio", ""))}</small></a>' for c in cups[:4])
                     + "</div></section>")
-    vacio = "" if xs or cont else '<div class="of-vacio"><b>Próximamente</b><p>Estamos sumando {"restaurantes" if k == "gastronomia" else "aliados y opciones"}{" en cada destino" if k in POR_DESTINO else " para este servicio"}.</p></div>'
+    vacio = "" if xs or cont or k in WIDGETS else '<div class="of-vacio"><b>Próximamente</b><p>Estamos sumando {"restaurantes" if k == "gastronomia" else "aliados y opciones"}{" en cada destino" if k in POR_DESTINO else " para este servicio"}.</p></div>'
     publica = ""
     if k in PUBLICA_SERV:
         publica = (f'<a class="of-publica" href="{rel(d, "mi-empresa/")}?publicar=viajes"><span><b>{PUBLICA_SERV[k]}</b>'
@@ -989,6 +1004,7 @@ def pagina_servicio(nombre, icono):
         <span class="of-ico"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{icono}</svg></span>
         <div><span class="eyebrow">{eyebrow}</span><h1>{esc(nombre)}</h1><p>{esc(conf.get("bajada") or intro)}</p></div>
       </section>
+      {('<section class="of-sec">' + widget(k, "h2") + "</section>") if k in WIDGETS else ""}
       {filtro}
       {por_dest}
       {vacio}

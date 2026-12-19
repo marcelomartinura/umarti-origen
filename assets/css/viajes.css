@@ -524,3 +524,11 @@ a.tv-item { text-decoration: none; transition: border-color .2s, color .2s; } a.
 .tvp-btn { margin: 6px 4px 0; font-size: 0.8rem; font-weight: 700; color: var(--green); }
 @media (max-width: 900px) { .tv-grid { grid-template-columns: repeat(2, 1fr); } }
 .tienda-viajeros.con-productos { background: #fbf3e3; border: 1px solid #efdfbf; }
+
+/* Buscadores de Travelpayouts */
+.tp-widgets { display: grid; gap: 20px; margin: 22px 0; }
+.tp-widget { background: #fff; border: 1px solid var(--line, #e6ddd0); border-radius: 22px; padding: 22px 24px; min-width: 0; }
+.tp-widget h2, .tp-widget h3 { margin: 0 0 4px; font-size: 1.35rem; }
+.tp-widget p { margin: 0 0 14px; color: var(--muted); }
+.tp-box { min-height: 120px; overflow-x: auto; }
+@media (max-width: 640px) { .tp-widget { padding: 18px 14px; border-radius: 18px; } }
