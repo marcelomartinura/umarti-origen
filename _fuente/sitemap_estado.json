@@ -1,7 +1,7 @@
 {
  "": {
-  "fecha": "2026-12-18",
-  "huella": "a51dc706b293f17807c9c494388119e2"
+  "fecha": "2026-12-19",
+  "huella": "c904c065e8ea4abaf562d2352bb6d149"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-17",
@@ -12,8 +12,8 @@
   "huella": "3a32e2d9a615fbc3967c706984e22b69"
  },
  "argentina/tienda/alimentos/": {
-  "fecha": "2026-12-18",
-  "huella": "bf77cbbd4def1c3b84aaab19dcc29305"
+  "fecha": "2026-12-19",
+  "huella": "01b8a5acde5dbeb7712a665cc00c6364"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-18",
@@ -28,24 +28,24 @@
   "huella": "7b8d37563a7744e765a238769d654dba"
  },
  "argentina/tienda/cafe-te-y-mate/": {
-  "fecha": "2026-12-18",
-  "huella": "b2e3850e705cee9cb3d35a80086dcaac"
+  "fecha": "2026-12-19",
+  "huella": "0d15dba07781cca8475172fb3f6ed32a"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
-  "fecha": "2026-12-18",
-  "huella": "b52a6907f9e8fae285a14b790d4b330e"
+  "fecha": "2026-12-19",
+  "huella": "8062bf78dc0f4e497f3e389df55e9b82"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-18",
   "huella": "4bb3bd5e29820374173888319733c146"
  },
  "argentina/tienda/hogar-y-cocina/": {
-  "fecha": "2026-12-18",
-  "huella": "88e4027ca9754068abe92330083b5a64"
+  "fecha": "2026-12-19",
+  "huella": "6aeb552171491b8a5789c7f888fd35f3"
  },
  "argentina/tienda/limpieza-e-higiene/": {
-  "fecha": "2026-12-18",
-  "huella": "25da150d1b4979d0432bbee06711884c"
+  "fecha": "2026-12-19",
+  "huella": "c8803e38b97f62734e24ba12ebfcb362"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-18",
@@ -80,8 +80,8 @@
   "huella": "a88cf88d1905e83616635ce64d6ec610"
  },
  "argentina/tienda/productos/": {
-  "fecha": "2026-12-18",
-  "huella": "44e9549728c8331292064c5b2bc9a004"
+  "fecha": "2026-12-19",
+  "huella": "30cb7d3afa768e225b35ab08c002c1a8"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -100,8 +100,8 @@
   "huella": "83a79b1a60d7b96e8d4435852af8ee4e"
  },
  "blog/": {
-  "fecha": "2026-12-18",
-  "huella": "58a505b76550251b0c96de078cd1e80b"
+  "fecha": "2026-12-19",
+  "huella": "83d6b4cacea76e66b851c72d05fe4c49"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-18",
@@ -568,8 +568,8 @@
   "huella": "560dbef8555c3ca59113d1bdba7c4a0d"
  },
  "cupones/": {
-  "fecha": "2026-12-18",
-  "huella": "9e386ec92ff0294a6298706890c42b5c"
+  "fecha": "2026-12-19",
+  "huella": "8f0fbed801cd72456ada9c08fa01d099"
  },
  "hub/": {
   "fecha": "2026-12-17",
@@ -584,8 +584,8 @@
   "huella": "c81021c2fc3fc9bfc2d224b605992e90"
  },
  "legal/privacidad/": {
-  "fecha": "2026-12-17",
-  "huella": "2123f7ac36a38f7239420c04d09c873d"
+  "fecha": "2026-12-19",
+  "huella": "c1e952505e0e685fec7f3bf26bf95cae"
  },
  "legal/terminos/": {
   "fecha": "2026-12-17",
@@ -600,8 +600,8 @@
   "huella": "e1984f445f55c27b0f3bb80e091c0545"
  },
  "publicidad/": {
-  "fecha": "2026-12-17",
-  "huella": "abc9f32a976d45be43b8e82190016f2a"
+  "fecha": "2026-12-19",
+  "huella": "c2a5c2ac201aaa67c6b51078c6f62481"
  },
  "quienes-somos/": {
   "fecha": "2026-12-17",
@@ -624,8 +624,8 @@
   "huella": "37b56dd9bc87b6b913bbcff371a0eff7"
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
-  "fecha": "2026-12-18",
-  "huella": "a25ec5f4b2627589ac0197f3870879e9"
+  "fecha": "2026-12-19",
+  "huella": "12083f63e1e79c70bee4f91310d09357"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
