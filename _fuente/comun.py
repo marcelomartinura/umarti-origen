@@ -154,7 +154,25 @@ def footer(prefijo, tienda=False):
   </footer>'''
 
 
+# Travelpayouts Drive (afiliados de viajes): convierte los links a marcas de viaje en links de afiliado.
+# Solo va en Viajes y en el Blog; no en la Tienda, el Panel ni Mi cuenta.
+TRAVELPAYOUTS_DRIVE = """<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrld.ltd/NjIwNjUw.js?t=620650';
+      document.head.appendChild(script);
+  })();
+</script>
+"""
+SECCIONES_DRIVE = ("viajes/", "blog/")
+
+
 def escribir(ruta_relativa, contenido):
+    r = ruta_relativa.replace(os.sep, "/")
+    if r.startswith(SECCIONES_DRIVE) and r.endswith(".html") and "emrld.ltd" not in contenido:
+        contenido = contenido.replace("</head>", TRAVELPAYOUTS_DRIVE + "</head>", 1)
     ruta = os.path.join(RAIZ, ruta_relativa)
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
     with open(ruta, "w", encoding="utf-8") as f:
