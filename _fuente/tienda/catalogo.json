@@ -381,7 +381,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_890141-MLA113708481777_062026-P.webp"
    ],
-   "precio_ars": 109562,
+   "precio_ars": 135240,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -435,7 +435,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_946169-MLA99485295630_112025-P.webp"
    ],
-   "precio_ars": 83384,
+   "precio_ars": 95267,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -652,24 +652,6 @@
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
    "precio_ars": 119999,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
-   "codigo": "UM-0036",
-   "nombre": "Set 3 Piezas Bandolera y Billetera para Mujer de Cuero PU con Tarjetero Levys Bazar",
-   "categoria": "Moda",
-   "subcategoria": "Carteras",
-   "url_afiliado": "https://meli.la/18bHfyU",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_720614-MLA117195100852_102026-P.webp"
-   ],
-   "precio_ars": 29606,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1101,7 +1083,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_805859-MLA98002586133_112025-P.webp"
    ],
-   "precio_ars": 16160,
+   "precio_ars": 9303,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1137,7 +1119,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_663024-MLA99935671481_112025-P.webp"
    ],
-   "precio_ars": 7863,
+   "precio_ars": 7856,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1389,7 +1371,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_642545-MLA115644541558_092026-P.webp"
    ],
-   "precio_ars": 8872,
+   "precio_ars": 6899,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1443,7 +1425,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_758065-MLA99884706925_112025-P.webp"
    ],
-   "precio_ars": 4050,
+   "precio_ars": 4080,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
