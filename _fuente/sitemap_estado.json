@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-20",
-  "huella": "25722eee30b6e31f17b523611b2c93e9"
+  "huella": "5ae864b7d16f0006b83c38103ec44e2e"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-20",
@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-20",
-  "huella": "3f0036bd6cb3345bccb5f02892ccbefe"
+  "huella": "1373a792e88122010f54ba0e804a1d2a"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-20",
-  "huella": "99b6837708f1c6ff4fa2c703ef9ea0a2"
+  "huella": "dab360168537728c64bf31d9c96f1b96"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-20",
@@ -37,7 +37,7 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-20",
-  "huella": "7dffa85ff884380d0776018f573f73a6"
+  "huella": "78f1c41a633fcb694d8c5f2421369d80"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-20",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-20",
-  "huella": "b4f2fc652027fe12eb6a3d717e709fed"
+  "huella": "4f8498838e5bdc504e073eae940e6e39"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-20",
-  "huella": "bd5df7e0ce891034428467c25edd05a3"
+  "huella": "c4683959eb4855e691ccbce4d34562b7"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -617,7 +617,7 @@
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-20",
-  "huella": "a143982fa9c4c04a6dd49405a19e0cc8"
+  "huella": "05b225108ba8e46f0d8c2adaad7355e7"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -625,7 +625,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-20",
-  "huella": "12083f63e1e79c70bee4f91310d09357"
+  "huella": "a25ec5f4b2627589ac0197f3870879e9"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
