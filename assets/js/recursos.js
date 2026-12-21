@@ -674,6 +674,237 @@
     calc();
   })();
 
+  /* =====================================================================
+     Calculadoras, tanda 2 (diciembre de 2026)
+     ===================================================================== */
+  function p2(v) { return isFinite(v) ? nf(2).format(v * 100) + '%' : '—'; }
+  function entre(v, a, b) { return Math.min(b, Math.max(a, v)); }
+  /* selector Argentina / México: muestra los bloques [data-solo] del país elegido */
+  function paisSeg(tool, attr, fn) {
+    segmento('#' + attr + '-seg', attr, function (v) {
+      $$('[data-tool="' + tool + '"] [data-solo]').forEach(function (x) { x.hidden = x.dataset.solo !== v; });
+      fn(v);
+    });
+  }
+  function mesesTxt(m) {
+    var a = Math.floor(m / 12), r = m % 12;
+    return (a ? a + (a === 1 ? ' año' : ' años') : '') + (a && r ? ' y ' : '') + (r || !a ? r + (r === 1 ? ' mes' : ' meses') : '');
+  }
+
+  /* ---------- 20. Cetes ---------- */
+  if ($('[data-tool="cetes"]')) (function () {
+    function calc() {
+      var monto = num('ct-monto'), d = +$('#ct-plazo').value, r = num('ct-tasa') / 100, ret = num('ct-isr') / 100;
+      var per = entre(Math.round(num('ct-per')), 1, 100), precio = 10 / (1 + r * d / 360);
+      var cap = monto, bruto = 0, isr = 0, p1 = null;
+      for (var k = 0; k < per; k++) {
+        var tit = Math.floor(cap / precio + 1e-9), inv = tit * precio, sobra = cap - inv, g = tit * 10 - inv, rt = inv * ret * d / 365;
+        if (!p1) p1 = { tit: tit, inv: inv, sobra: sobra };
+        bruto += g; isr += rt; cap = inv + g - rt + sobra;
+      }
+      if (!p1.tit) { $('#ct-out').innerHTML = '<p class="res-alert">El monto no alcanza para comprar un título de $10. Ingresa un monto mayor.</p>'; return; }
+      var neta = cap - monto, dias = d * per;
+      $('#ct-out').innerHTML = '<div class="res-hero"><small>' + (per > 1 ? 'Tienes después de ' + per + ' plazos (' + dias + ' días)' : 'Recibes al vencimiento') + '</small><b>$ ' + plata(cap, 2) + '</b><span>ganancia neta de $ ' + plata(neta, 2) + '</span></div>' +
+        kv([['Precio por título', '$ ' + plata(precio, 6)], ['Títulos que compras' + (per > 1 ? ' (primer plazo)' : ''), plata(p1.tit, 0)], ['Monto invertido', '$ ' + plata(p1.inv, 2)],
+            ['Queda sin invertir', '$ ' + plata(p1.sobra, 2)], ['Ganancia bruta', '$ ' + plata(bruto, 2)], ['Retención de ISR', '− $ ' + plata(isr, 2), 'neg'],
+            ['Ganancia neta', '$ ' + plata(neta, 2), 'big'], ['Rendimiento neto anual equivalente', p2(monto > 0 ? Math.pow(cap / monto, 365 / dias) - 1 : 0)]]);
+    }
+    on(['ct-monto', 'ct-plazo', 'ct-tasa', 'ct-isr', 'ct-per'], calc); calc();
+  })();
+
+  /* ---------- 21. Préstamos con CAT y CFT ---------- */
+  if ($('[data-tool="prestamo"]')) (function () {
+    var pais = 'mx', ivaTocado = false;
+    $('#pr-iva').addEventListener('input', function () { ivaTocado = true; });
+    segmento('#prp-seg', 'prp', function (v) {
+      pais = v;
+      if (!ivaTocado) $('#pr-iva').value = v === 'mx' ? 16 : 21;
+      $('#pr-iva-ej').textContent = 'Ejemplo: verificá el valor vigente en ' + (v === 'mx' ? 'el SAT.' : 'ARCA.');
+      calc();
+    });
+    function vp(fl, r) { var s = 0; for (var k = 0; k < fl.length; k++) s += fl[k] / Math.pow(1 + r, k + 1); return s; }
+    /* tasa mensual que iguala lo recibido con los pagos (búsqueda binaria) */
+    function tir(neto, fl) {
+      if (!(neto > 0) || vp(fl, 0) < neto) return null;
+      var lo = 0, hi = 1;
+      while (vp(fl, hi) > neto && hi < 1e6) hi *= 2;
+      for (var it = 0; it < 200; it++) { var m = (lo + hi) / 2; if (vp(fl, m) > neto) lo = m; else hi = m; }
+      return (lo + hi) / 2;
+    }
+    function anual(r) { return r === null ? '—' : p2(Math.pow(1 + r, 12) - 1); }
+    function calc() {
+      var P = num('pr-monto'), n = entre(Math.round(num('pr-n')), 1, 360), i = num('pr-tasa') / 1200, iva = num('pr-iva') / 100, seg = num('pr-seg'), com = P * num('pr-com') / 100;
+      if (!(P > 0)) { $('#pr-out').innerHTML = '<p class="res-alert">Cargá el monto del préstamo.</p>'; $('#pr-tabla tbody').innerHTML = ''; return; }
+      var cuota = i > 0 ? P * i / (1 - Math.pow(1 + i, -n)) : P / n, saldo = P, f0 = [], f1 = [], filas = [], intTot = 0, ivaTot = 0;
+      for (var k = 1; k <= n; k++) {
+        var it = saldo * i, capi = cuota - it, iv = it * iva;
+        saldo -= capi; if (Math.abs(saldo) < 1e-6) saldo = 0;
+        intTot += it; ivaTot += iv; f0.push(cuota + seg); f1.push(cuota + iv + seg); filas.push([k, cuota + iv + seg, it, iv, capi, saldo]);
+      }
+      var mano = P - com * (1 + iva), r0 = tir(P - com, f0), r1 = tir(mano, f1);
+      var total = f1.reduce(function (s, x) { return s + x; }, 0) + com * (1 + iva);
+      var mx = pais === 'mx';
+      $('#pr-out').innerHTML = '<div class="res-hero"><small>' + (mx ? 'CAT sin IVA (informativo)' : 'CFT efectivo anual con IVA') + '</small><b>' + anual(mx ? r0 : r1) + '</b><span>cuota de $ ' + plata(cuota, 2) + ' + IVA' + (seg ? ' y seguro' : '') + ', ' + n + (n === 1 ? ' mes' : ' meses') + '</span></div>' +
+        kv([['Cuota (capital + interés)', '$ ' + plata(cuota, 2)], ['Primer pago con IVA' + (seg ? ' y seguro' : ''), '$ ' + plata(f1[0], 2)], ['Recibís en mano', '$ ' + plata(mano, 2)],
+            ['Intereses', '$ ' + plata(intTot, 2)], ['IVA', '$ ' + plata(ivaTot + com * iva, 2)], ['Comisión de apertura', '$ ' + plata(com, 2)], ['Seguro y otros cargos', '$ ' + plata(seg * n, 2)],
+            ['Total que pagás', '$ ' + plata(total, 2), 'big'], [mx ? 'CAT sin IVA' : 'CFT efectivo anual sin IVA', anual(r0)], [mx ? 'Costo anual con IVA' : 'CFT efectivo anual con IVA', anual(r1)]]);
+      $('#pr-tabla tbody').innerHTML = filas.map(function (f) {
+        return '<tr><td><b>' + f[0] + '</b></td><td>$ ' + plata(f[1], 2) + '</td><td>$ ' + plata(f[2], 2) + '</td><td>$ ' + plata(f[3], 2) + '</td><td>$ ' + plata(f[4], 2) + '</td><td>$ ' + plata(f[5], 2) + '</td></tr>';
+      }).join('');
+    }
+    on(['pr-monto', 'pr-n', 'pr-tasa', 'pr-com', 'pr-seg', 'pr-iva'], calc); calc();
+  })();
+
+  /* ---------- 22. Meta de ahorro ---------- */
+  if ($('[data-tool="meta"]')) (function () {
+    var modo = 'aporte';
+    segmento('#ma-seg', 'mm', function (v) { modo = v; $$('[data-mm-campo]').forEach(function (x) { x.hidden = x.dataset.mmCampo !== v; }); calc(); });
+    function calc() {
+      var M = num('ma-meta'), A0 = num('ma-ini'), i = num('ma-tasa') / 1200, $f = function (v) { return '$ ' + plata(v, 0); };
+      if (modo === 'aporte') {
+        var n = entre(Math.round(num('ma-n')), 1, 600), g = Math.pow(1 + i, n), falta = M - A0 * g;
+        var ap = falta <= 0 ? 0 : i > 0 ? falta * i / (g - 1) : falta / n, fin = falta <= 0 ? A0 * g : M, aport = A0 + ap * n;
+        $('#ma-out').innerHTML = (falta <= 0 ? '<div class="res-hero"><small>Ya llegás a tu meta</small><b>$ 0 por mes</b><span>con lo que tenés ahorrado alcanzás ' + $f(fin) + ' en ' + mesesTxt(n) + '</span></div>'
+          : '<div class="res-hero"><small>Ahorrá por mes</small><b>$ ' + plata(ap, 2) + '</b><span>durante ' + mesesTxt(n) + '</span></div>') +
+          kv([['Meta', $f(M)], ['Ahorro inicial', $f(A0)], ['Ahorro mensual en total', $f(ap * n)], ['Intereses ganados', $f(fin - aport)], ['Total al final', $f(fin), 'big']]);
+      } else {
+        var apm = num('ma-ap'), s = A0, m = 0;
+        while (s < M - 1e-9 && m < 1200) { s = s * (1 + i) + apm; m++; }
+        if (s < M - 1e-9) { $('#ma-out').innerHTML = '<p class="res-alert">Con ese ahorro mensual no llegás a la meta en 100 años. Probá con un ahorro mayor.</p>'; return; }
+        $('#ma-out').innerHTML = '<div class="res-hero"><small>Llegás a tu meta en</small><b>' + (m ? mesesTxt(m) : 'ya llegaste') + '</b><span>ahorrando ' + $f(apm) + ' por mes</span></div>' +
+          kv([['Meses', String(m)], ['Ahorro inicial', $f(A0)], ['Ahorro mensual en total', $f(apm * m)], ['Intereses ganados', $f(s - A0 - apm * m)], ['Saldo al llegar', $f(s), 'big']]);
+      }
+    }
+    on(['ma-meta', 'ma-ini', 'ma-n', 'ma-ap', 'ma-tasa'], calc); calc();
+  })();
+
+  /* ---------- 23. Plazo fijo ---------- */
+  if ($('[data-tool="plazo-fijo"]')) (function () {
+    function calc() {
+      var M = num('pf-monto'), d = Math.max(1, Math.round(num('pf-dias'))), tna = num('pf-tna') / 100, ren = entre(Math.round(num('pf-ren')), 1, 36);
+      var f1 = 1 + tna * d / 365, int1 = M * tna * d / 365, tot = M * Math.pow(f1, ren), dias = d * ren;
+      var filas = [['Intereses del primer plazo', pesos(int1, 2)], ['Intereses totales', pesos(tot - M, 2)], ['TEA (tasa efectiva anual)', p2(Math.pow(f1, 365 / d) - 1), 'big'], ['Tasa mensual equivalente', p2(Math.pow(f1, 30 / d) - 1)]];
+      var nota = '';
+      if (!vacio('pf-inf')) {
+        var infTot = Math.pow(1 + num('pf-inf') / 100, dias / 30) - 1, real = M > 0 ? tot / (M * (1 + infTot)) - 1 : 0;
+        filas.push(['Inflación estimada del período', p2(infTot)], ['Rendimiento real', p2(real), real >= 0 ? 'pos' : 'neg']);
+        nota = '<p class="res-note">' + (real >= 0 ? 'Con la inflación que estimaste, <b>le ganás a la inflación</b>.' : 'Con la inflación que estimaste, <b>perdés contra la inflación</b>.') + '</p>';
+      }
+      $('#pf-out').innerHTML = '<div class="res-hero"><small>' + (ren > 1 ? 'Después de ' + ren + ' plazos (' + dias + ' días)' : 'Al vencimiento recibís') + '</small><b>' + pesos(tot, 2) + '</b><span>ganás ' + pesos(tot - M, 2) + '</span></div>' + kv(filas) + nota;
+    }
+    on(['pf-monto', 'pf-dias', 'pf-tna', 'pf-ren', 'pf-inf'], calc); calc();
+  })();
+
+  /* ---------- 24. Actualización de alquiler ---------- */
+  if ($('[data-tool="alquiler"]')) (function () {
+    var modo = 'mensual';
+    segmento('#al-seg', 'am', function (v) { modo = v; $$('[data-am-campo]').forEach(function (x) { x.hidden = x.dataset.amCampo !== v; }); calc(); });
+    function calc() {
+      var per = +$('#al-per').value, monto = num('al-monto'), factor = 1, suma = 0;
+      $$('.al-mes-fld').forEach(function (l, k) { l.hidden = k >= per; });
+      if (modo === 'mensual') {
+        $$('.al-mes').slice(0, per).forEach(function (e) { var v = parseFloat(e.value); v = isFinite(v) ? v : 0; suma += v; factor *= 1 + v / 100; });
+      } else {
+        var a = num('al-ini'), b = num('al-fin');
+        if (!(a > 0)) { $('#al-out').innerHTML = '<p class="res-alert">Cargá el valor del índice al inicio del período.</p>'; return; }
+        factor = b / a;
+      }
+      var nuevo = monto * factor, ind = $('#al-indice').value;
+      $('#al-out').innerHTML = '<div class="res-hero"><small>Alquiler actualizado</small><b>' + pesos(nuevo, 2) + '</b><span>' + (nuevo >= monto ? 'aumenta ' : 'baja ') + pesos(Math.abs(nuevo - monto), 2) + ' por mes</span></div>' +
+        kv([['Alquiler actual', pesos(monto, 2)], ['Variación del período', p2(factor - 1), 'big'], ['Promedio por mes', p2(Math.pow(factor, 1 / per) - 1)],
+            ['Índice', ind === 'otro' ? 'Otro índice' : esc(ind)], ['Período', per + ' meses']]) +
+        (modo === 'mensual' ? '<p class="res-note">Si sumaras los porcentajes darían ' + nf(2).format(suma) + '%; acumulados, como corresponde, son <b>' + p2(factor - 1) + '</b>.</p>' : '');
+    }
+    on(['al-monto', 'al-per', 'al-indice', 'al-ini', 'al-fin'], calc);
+    $$('.al-mes').forEach(function (e) { e.addEventListener('input', calc); });
+    calc();
+  })();
+
+  /* ---------- 25. Impuestos por paquetería (México) ---------- */
+  if ($('[data-tool="paqueteria"]')) (function () {
+    function calc() {
+      var valor = num('pq-valor') + num('pq-envio'), fr = num('pq-franq'), tasa = num('pq-tasa') / 100, iva = num('pq-iva') / 100, tc = num('pq-tc'), cargos = num('pq-cargos');
+      var supera = valor > fr, base = !supera ? 0 : $('#pq-base').value === 'tot' ? valor : valor - fr;
+      var imp = base * tasa, ivaM = (base + imp) * iva, totUsd = valor + imp + ivaM;
+      var fila = function (v) { return 'US$ ' + plata(v, 2) + (tc > 0 ? ' <small>$ ' + plata(v * tc, 2) + '</small>' : ''); };
+      var html = tc > 0 ? '<div class="res-hero"><small>Total estimado en pesos</small><b>$ ' + plata(totUsd * tc + cargos, 2) + '</b><span>US$ ' + plata(totUsd, 2) + ' al tipo de cambio de $ ' + plata(tc, 2) + (cargos ? ', más cargos de la paquetería' : '') + '</span></div>'
+        : '<div class="res-hero"><small>Total estimado en dólares</small><b>US$ ' + plata(totUsd, 2) + '</b><span>Ingresa el tipo de cambio para verlo en pesos.</span></div>';
+      html += kv([['Valor del paquete (mercancía + envío)', fila(valor)], ['Base sobre la que se cobra', fila(base)], ['Tasa o impuesto', fila(imp)], ['IVA aparte', fila(ivaM)],
+                  ['Cargos de la paquetería', '$ ' + plata(cargos, 2)], ['Impuestos sobre el valor', pct(valor ? (imp + ivaM) / valor : 0), 'big']]);
+      if (!supera) html += '<p class="res-note">Tu paquete no supera la franquicia que ingresaste: no se calcula impuesto. Verifica que la franquicia aplique para el país de origen.</p>';
+      $('#pq-out').innerHTML = html;
+    }
+    on(['pq-valor', 'pq-envio', 'pq-tc', 'pq-cargos', 'pq-franq', 'pq-tasa', 'pq-base', 'pq-iva'], calc); calc();
+    fetch('https://open.er-api.com/v6/latest/USD').then(function (r) { return r.json(); }).then(function (j) {
+      var v = j && j.rates && j.rates.MXN;
+      if (!v) throw new Error('sin datos');
+      var campo = $('#pq-tc');
+      if (campo.value.trim() === '') campo.value = Math.round(v * 100) / 100;
+      campo.placeholder = 'Pesos por dólar';
+      $('#pq-tc-nota').textContent = 'Tipo de cambio de referencia: $ ' + plata(v, 2) + ' por dólar (ExchangeRate-API, fuente no oficial). Puedes cambiarlo.';
+      calc();
+    }).catch(function () {
+      $('#pq-tc').placeholder = 'Ej.: el tipo de cambio de hoy';
+      $('#pq-tc-nota').textContent = 'No se pudo cargar el tipo de cambio: ingresa el de hoy.';
+    });
+  })();
+
+  /* ---------- 26. Aguinaldo ---------- */
+  if ($('[data-tool="aguinaldo"]')) (function () {
+    var pais = 'ar', diasTocado = false;
+    function diasSem() { var a = Math.round(num('ag-anio')), bis = (a % 4 === 0 && a % 100 !== 0) || a % 400 === 0; return $('#ag-sem').value === '1' ? (bis ? 182 : 181) : 184; }
+    $('#ag-dias').addEventListener('input', function () { diasTocado = true; });
+    ['ag-sem', 'ag-anio'].forEach(function (id) { $('#' + id).addEventListener('change', function () { if (!diasTocado) $('#ag-dias').value = diasSem(); calc(); }); });
+    paisSeg('aguinaldo', 'agp', function (v) { pais = v; calc(); });
+    function calc() {
+      var html;
+      if (pais === 'ar') {
+        var tot = diasSem(), dias = entre(num('ag-dias'), 0, tot), bruto = num('ag-sueldo') / 2 * dias / tot, ap = bruto * num('ag-ap') / 100;
+        $('#ag-dias').max = tot;
+        $('#ag-dias-nota').textContent = 'El semestre tiene ' + tot + ' días. Si lo trabajaste completo, dejá ' + tot + '.';
+        html = '<div class="res-hero"><small>Aguinaldo neto estimado</small><b>' + pesos(bruto - ap, 2) + '</b><span>bruto: ' + pesos(bruto, 2) + '</span></div>' +
+          kv([['Días del semestre', String(tot)], ['Días trabajados', plata(dias, 0)], ['Aguinaldo bruto', pesos(bruto, 2)], ['Aportes', '− ' + pesos(ap, 2), 'neg'], ['Aguinaldo neto', pesos(bruto - ap, 2), 'big']]);
+      } else {
+        var diario = num('ag-mx-sueldo') / 30, dAg = num('ag-mx-dias'), trab = entre(num('ag-mx-trab'), 0, 365), ag = diario * dAg * trab / 365;
+        var ex = 30 * num('ag-mx-uma'), exento = Math.min(ag, ex), grav = Math.max(0, ag - ex);
+        html = '<div class="res-hero"><small>Tu aguinaldo bruto</small><b>$ ' + plata(ag, 2) + '</b><span>exento de ISR: $ ' + plata(exento, 2) + '</span></div>' +
+          kv([['Salario diario', '$ ' + plata(diario, 2)], ['Días de aguinaldo que te tocan', nf(2).format(dAg * trab / 365)], ['Aguinaldo bruto', '$ ' + plata(ag, 2)],
+              ['Parte exenta (hasta 30 UMA)', '$ ' + plata(exento, 2)], ['Parte gravada', '$ ' + plata(grav, 2), 'big']]) +
+          '<p class="res-note">' + (grav > 0 ? 'La parte gravada paga ISR según la tabla vigente; la retención la calcula tu empleador en la nómina.' : 'Todo tu aguinaldo queda dentro de la parte exenta de ISR.') + '</p>';
+      }
+      $('#ag-out').innerHTML = html;
+    }
+    on(['ag-sueldo', 'ag-dias', 'ag-ap', 'ag-mx-sueldo', 'ag-mx-dias', 'ag-mx-trab', 'ag-mx-uma'], calc); calc();
+  })();
+
+  /* ---------- 27. Sueldo neto ---------- */
+  if ($('[data-tool="sueldo"]')) (function () {
+    var pais = 'ar';
+    paisSeg('sueldo', 'snp', function (v) { pais = v; calc(); });
+    function calc() {
+      var html;
+      if (pais === 'ar') {
+        var bruto = num('sn-bruto'), tope = num('sn-tope'), base = tope > 0 ? Math.min(bruto, tope) : bruto;
+        var jub = base * num('sn-jub') / 100, os = base * num('sn-os') / 100, pami = base * num('sn-pami') / 100, sind = bruto * num('sn-sind') / 100, gan = num('sn-gan');
+        var desc = jub + os + pami + sind + gan, neto = bruto - desc;
+        html = '<div class="res-hero"><small>Sueldo neto (en mano)</small><b>' + pesos(neto, 2) + '</b><span>' + pct(bruto ? neto / bruto : 0) + ' del sueldo bruto</span></div>' +
+          barras([['Neto', Math.max(neto, 0), 'c5', pesos(neto, 2)], ['Aportes', jub + os + pami, 'c2', pesos(jub + os + pami, 2)], ['Sindicato y retenciones', sind + gan, 'c3', pesos(sind + gan, 2)]]) +
+          kv([['Jubilación', '− ' + pesos(jub, 2)], ['Obra social', '− ' + pesos(os, 2)], ['PAMI', '− ' + pesos(pami, 2)], ['Cuota sindical', '− ' + pesos(sind, 2)], ['Ganancias u otras retenciones', '− ' + pesos(gan, 2)],
+              ['Total de descuentos', '− ' + pesos(desc, 2), 'neg']]) +
+          (tope > 0 && bruto > tope ? '<p class="res-note">Los aportes se calcularon sobre el tope de ' + pesos(tope, 2) + '.</p>' : '');
+      } else {
+        var b = num('sn-mx-bruto'), li = num('sn-mx-li'), cf = num('sn-mx-cf'), pc = num('sn-mx-pc') / 100, sub = num('sn-mx-sub'), imss = b * num('sn-mx-imss') / 100;
+        if (b < li) { $('#sn-out').innerHTML = '<p class="res-alert">Tu sueldo es menor que el límite inferior de la fila que ingresaste. Busca en la tabla del SAT la fila donde cae tu sueldo.</p>'; return; }
+        var isr = cf + (b - li) * pc, netoMx = b - isr - imss + sub;
+        html = '<div class="res-hero"><small>Sueldo neto mensual</small><b>$ ' + plata(netoMx, 2) + '</b><span>' + pct(b ? netoMx / b : 0) + ' del sueldo bruto</span></div>' +
+          kv([['Sueldo bruto', '$ ' + plata(b, 2)], ['ISR', '− $ ' + plata(isr, 2), 'neg'], ['Cuotas IMSS', '− $ ' + plata(imss, 2), 'neg'], ['Subsidio para el empleo', '$ ' + plata(sub, 2)],
+              ['Sueldo neto', '$ ' + plata(netoMx, 2), 'big'], ['Tasa efectiva de ISR', pct(b ? isr / b : 0)]]);
+      }
+      $('#sn-out').innerHTML = html;
+    }
+    on(['sn-bruto', 'sn-jub', 'sn-os', 'sn-pami', 'sn-tope', 'sn-sind', 'sn-gan', 'sn-mx-bruto', 'sn-mx-imss', 'sn-mx-li', 'sn-mx-cf', 'sn-mx-pc', 'sn-mx-sub'], calc); calc();
+  })();
+
   /* ---------- filtro de la portada ---------- */
   var fb = $$('.rc-filtros [data-grupo]');
   fb.forEach(function (b) {
