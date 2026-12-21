@@ -390,24 +390,6 @@
    "estado": "Publicado"
   },
   {
-   "codigo": "UM-0019",
-   "nombre": "Bicicleta Mtb Overtech R29 Q3 Con Suspensión Tamaño Del Cuadro L Negro/rojo/blanco",
-   "categoria": "Deportes y aire libre",
-   "subcategoria": "Bicicletas",
-   "url_afiliado": "https://meli.la/1oXmPL6",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_852618-MLA117527798083_092026-P.webp"
-   ],
-   "precio_ars": 242249,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
    "codigo": "UM-0021",
    "nombre": "Freidora de Aire Cuk By Gadnic Doble Canasto Antiadherente 9 Litros 2000W Panel Digital",
    "categoria": "Hogar y Cocina",
@@ -885,7 +867,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_773921-MLA99451177092_112025-P.webp"
    ],
-   "precio_ars": 150000,
+   "precio_ars": 152500,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -975,7 +957,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_760342-MLA99901254037_112025-P.webp"
    ],
-   "precio_ars": 17300,
+   "precio_ars": 11899,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1083,7 +1065,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_805859-MLA98002586133_112025-P.webp"
    ],
-   "precio_ars": 16160,
+   "precio_ars": 9303,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1209,7 +1191,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_996805-MLA115914246006_092026-P.webp"
    ],
-   "precio_ars": 8990,
+   "precio_ars": 8600,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1371,7 +1353,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_642545-MLA115644541558_092026-P.webp"
    ],
-   "precio_ars": 6899,
+   "precio_ars": 8841,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,

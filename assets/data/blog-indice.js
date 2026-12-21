@@ -1,36 +1,21 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
-  "slug": "como-planificabamos-un-viaje-antes-de-internet",
-  "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
-  "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
-  "seccion": "interes",
+  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
+  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
+  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
+  "seccion": "negocios",
   "categoria": "",
   "subcategoria": "",
-  "tema": "Nostalgia",
+  "tema": "Ecommerce y ventas",
   "fecha": "2026-12-21",
   "tags": [
-   "nostalgia",
-   "viajes",
-   "años 90"
+   "compras online",
+   "aduana",
+   "argentina",
+   "courier"
   ],
-  "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
- },
- {
-  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
-  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
-  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
-  "seccion": "viajes",
-  "categoria": "",
-  "subcategoria": "",
-  "tema": "Tips de viaje",
-  "fecha": "2026-12-21",
-  "tags": [
-   "buenos aires",
-   "viajes",
-   "argentina"
-  ],
-  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
+  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
  },
  {
   "slug": "comercios-de-los-90-que-hicieron-historia-en-argentina",
@@ -49,6 +34,22 @@ window.BLOG_INDICE = [
   "url": "blog/comercios-de-los-90-que-hicieron-historia-en-argentina/"
  },
  {
+  "slug": "como-planificabamos-un-viaje-antes-de-internet",
+  "titulo": "Cómo planificábamos un viaje antes de internet (y qué vale la pena rescatar)",
+  "resumen": "Mapas de papel, agencias de viaje, cheques de viajero, postales y rollos de fotos que se revelaban al volver. Así se armaba un viaje en los 80 y 90, comparado paso a paso con cómo lo hacemos hoy.",
+  "seccion": "interes",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Nostalgia",
+  "fecha": "2026-12-21",
+  "tags": [
+   "nostalgia",
+   "viajes",
+   "años 90"
+  ],
+  "url": "blog/como-planificabamos-un-viaje-antes-de-internet/"
+ },
+ {
   "slug": "oaxaca-costumbres-que-comer-y-errores-del-turista",
   "titulo": "Oaxaca: costumbres, qué comer y errores típicos del turista",
   "resumen": "Mole, tlayudas, mezcal a sorbos y mercados con pasillo de humo. Consejos para viajar a Oaxaca: qué comer, cuándo ir, cómo comprar artesanías y los errores que conviene evitar.",
@@ -65,21 +66,20 @@ window.BLOG_INDICE = [
   "url": "blog/oaxaca-costumbres-que-comer-y-errores-del-turista/"
  },
  {
-  "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
-  "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
-  "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
-  "seccion": "negocios",
+  "slug": "buenos-aires-costumbres-que-comer-y-errores-del-turista",
+  "titulo": "Buenos Aires: costumbres, qué comer y errores típicos del turista",
+  "resumen": "Se cena tarde, el mate se comparte con reglas propias y el bife se pide con punto. Consejos prácticos para viajar a Buenos Aires: qué comer, cuándo ir, cómo moverse y los errores que conviene evitar.",
+  "seccion": "viajes",
   "categoria": "",
   "subcategoria": "",
-  "tema": "Ecommerce y ventas",
+  "tema": "Tips de viaje",
   "fecha": "2026-12-21",
   "tags": [
-   "compras online",
-   "aduana",
-   "argentina",
-   "courier"
+   "buenos aires",
+   "viajes",
+   "argentina"
   ],
-  "url": "blog/como-comprar-en-temu-shein-o-amazon-desde-argentina/"
+  "url": "blog/buenos-aires-costumbres-que-comer-y-errores-del-turista/"
  },
  {
   "slug": "tipos-de-te-y-sus-beneficios",
@@ -98,22 +98,6 @@ window.BLOG_INDICE = [
   "url": "blog/tipos-de-te-y-sus-beneficios/"
  },
  {
-  "slug": "snacks-saludables-alternativas-para-comer-entre-horas",
-  "titulo": "Snacks saludables: alternativas para comer entre horas",
-  "resumen": "Frutos secos, frutas, yogur, hummus y otras ideas para comer entre horas, qué mirar en los snacks envasados y cómo organizarlos en la semana.",
-  "seccion": "productos",
-  "categoria": "Alimentos",
-  "subcategoria": "Snacks",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "snacks saludables",
-   "colaciones",
-   "frutos secos"
-  ],
-  "url": "blog/snacks-saludables-alternativas-para-comer-entre-horas/"
- },
- {
   "slug": "alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales",
   "titulo": "Alimentos diet y saludables: cómo interpretar las etiquetas nutricionales",
   "resumen": "Qué significa diet y light, cómo leer la tabla nutricional, la diferencia entre azúcar total y agregada, y qué indican los sellos de advertencia.",
@@ -130,52 +114,20 @@ window.BLOG_INDICE = [
   "url": "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/"
  },
  {
-  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
-  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
-  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
+  "slug": "la-importancia-de-la-hidratacion",
+  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
+  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
   "seccion": "productos",
   "categoria": "Salud y Bienestar",
-  "subcategoria": "Odontología",
+  "subcategoria": "Cuidado personal",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "sensibilidad dental",
-   "salud bucal",
-   "odontología"
+   "hidratación",
+   "agua",
+   "hábitos saludables"
   ],
-  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
- },
- {
-  "slug": "como-preparar-un-desayuno-especial",
-  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
-  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "desayuno",
-   "café",
-   "recetas"
-  ],
-  "url": "blog/como-preparar-un-desayuno-especial/"
- },
- {
-  "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
-  "titulo": "Chocolate: diferencias entre chocolate negro, con leche y blanco",
-  "resumen": "De dónde viene el chocolate, qué diferencia al negro, al con leche y al blanco, qué significa el porcentaje de cacao y cómo elegir uno bueno.",
-  "seccion": "productos",
-  "categoria": "Café, Té y Mate",
-  "subcategoria": "Chocolate",
-  "tema": "",
-  "fecha": "2026-12-17",
-  "tags": [
-   "chocolate",
-   "cacao",
-   "dulces"
-  ],
-  "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
+  "url": "blog/la-importancia-de-la-hidratacion/"
  },
  {
   "slug": "guia-de-vinos-tintos-blancos-y-rosados",
@@ -194,20 +146,20 @@ window.BLOG_INDICE = [
   "url": "blog/guia-de-vinos-tintos-blancos-y-rosados/"
  },
  {
-  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
-  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
-  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "slug": "chocolate-negro-con-leche-y-blanco-diferencias",
+  "titulo": "Chocolate: diferencias entre chocolate negro, con leche y blanco",
+  "resumen": "De dónde viene el chocolate, qué diferencia al negro, al con leche y al blanco, qué significa el porcentaje de cacao y cómo elegir uno bueno.",
   "seccion": "productos",
   "categoria": "Café, Té y Mate",
-  "subcategoria": "Café",
+  "subcategoria": "Chocolate",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "café",
-   "variedades de café",
-   "preparación"
+   "chocolate",
+   "cacao",
+   "dulces"
   ],
-  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+  "url": "blog/chocolate-negro-con-leche-y-blanco-diferencias/"
  },
  {
   "slug": "como-organizar-la-maleta-antes-de-viajar",
@@ -226,6 +178,38 @@ window.BLOG_INDICE = [
   "url": "blog/como-organizar-la-maleta-antes-de-viajar/"
  },
  {
+  "slug": "sensibilidad-dental-causas-prevencion-y-cuidados",
+  "titulo": "Sensibilidad dental: causas, prevención y cuidados diarios",
+  "resumen": "Por qué aparece la sensibilidad dental, qué alimentos la disparan, cómo prevenirla, qué pasta elegir y cuándo consultar con el odontólogo.",
+  "seccion": "productos",
+  "categoria": "Salud y Bienestar",
+  "subcategoria": "Odontología",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "sensibilidad dental",
+   "salud bucal",
+   "odontología"
+  ],
+  "url": "blog/sensibilidad-dental-causas-prevencion-y-cuidados/"
+ },
+ {
+  "slug": "el-mundo-del-cafe-tipos-variedades-y-como-elegir",
+  "titulo": "El mundo del café: tipos, variedades y cómo elegir el ideal",
+  "resumen": "Arábica o Robusta, tostado claro u oscuro, en grano o molido: las diferencias que cambian el sabor de cada taza y cómo elegir el café ideal para vos.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "café",
+   "variedades de café",
+   "preparación"
+  ],
+  "url": "blog/el-mundo-del-cafe-tipos-variedades-y-como-elegir/"
+ },
+ {
   "slug": "como-mejorar-tu-bienestar-siete-habitos",
   "titulo": "Cómo mejorar tu bienestar: siete hábitos para una vida más saludable",
   "resumen": "Alimentación, movimiento, descanso, hidratación, bienestar emocional y controles: siete hábitos simples para sentirte mejor y sostenerlos en el tiempo.",
@@ -242,20 +226,36 @@ window.BLOG_INDICE = [
   "url": "blog/como-mejorar-tu-bienestar-siete-habitos/"
  },
  {
-  "slug": "la-importancia-de-la-hidratacion",
-  "titulo": "La importancia de la hidratación: cuánta agua necesitamos y cómo crear el hábito",
-  "resumen": "Por qué necesitamos agua, de qué depende cuánta tomar, las señales de deshidratación, los alimentos que hidratan y siete consejos para crear el hábito.",
+  "slug": "snacks-saludables-alternativas-para-comer-entre-horas",
+  "titulo": "Snacks saludables: alternativas para comer entre horas",
+  "resumen": "Frutos secos, frutas, yogur, hummus y otras ideas para comer entre horas, qué mirar en los snacks envasados y cómo organizarlos en la semana.",
   "seccion": "productos",
-  "categoria": "Salud y Bienestar",
-  "subcategoria": "Cuidado personal",
+  "categoria": "Alimentos",
+  "subcategoria": "Snacks",
   "tema": "",
   "fecha": "2026-12-17",
   "tags": [
-   "hidratación",
-   "agua",
-   "hábitos saludables"
+   "snacks saludables",
+   "colaciones",
+   "frutos secos"
   ],
-  "url": "blog/la-importancia-de-la-hidratacion/"
+  "url": "blog/snacks-saludables-alternativas-para-comer-entre-horas/"
+ },
+ {
+  "slug": "como-preparar-un-desayuno-especial",
+  "titulo": "Cómo preparar un desayuno especial: ideas para disfrutar cada mañana",
+  "resumen": "Ideas para desayunar con café, té o chocolate caliente, opciones saludables y rápidas, y cómo armar una mesa especial para compartir.",
+  "seccion": "productos",
+  "categoria": "Café, Té y Mate",
+  "subcategoria": "Café",
+  "tema": "",
+  "fecha": "2026-12-17",
+  "tags": [
+   "desayuno",
+   "café",
+   "recetas"
+  ],
+  "url": "blog/como-preparar-un-desayuno-especial/"
  },
  {
   "slug": "tipos-de-mate",
