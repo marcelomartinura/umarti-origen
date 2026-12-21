@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- GA4 inicio -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K9J68Y33HF"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-K9J68Y33HF');</script>
+  <!-- GA4 fin -->
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../assets/img/marca/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/img/marca/apple-touch-icon.png">
+  <title>Calculadora de actualización de alquiler gratis | Recursos Umarti Origen</title>
+  <meta name="description" content="Cuánto pasa a valer tu alquiler en Argentina según el índice del contrato: ICL, IPC u otro.">
+  <link rel="canonical" href="https://umartiorigen.com/recursos/calculadora-de-actualizacion-de-alquiler/">
+  <meta property="og:title" content="Calculadora de actualización de alquiler gratis | Recursos Umarti Origen">
+  <meta property="og:description" content="Cuánto pasa a valer tu alquiler en Argentina según el índice del contrato: ICL, IPC u otro.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/umarti.css?v=0622dfed">
+  <link rel="stylesheet" href="../../assets/css/blog.css?v=c45bccb3">
+  <link rel="stylesheet" href="../../assets/css/recursos.css?v=4940ffe3">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculadora de actualización de alquiler",
+  "description": "Cuánto pasa a valer tu alquiler en Argentina según el índice del contrato: ICL, IPC u otro.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Cualquiera (navegador)",
+  "inLanguage": "es",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula el aumento del alquiler por IPC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se toman las variaciones mensuales del IPC del período que dice el contrato y se acumulan: cada mes se multiplica por (1 + variación). El alquiler nuevo es el actual por ese factor acumulado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el ICL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El Índice para Contratos de Locación lo publica el BCRA a diario. Para actualizar con ICL se divide el valor del índice en la fecha de actualización por el valor en la fecha de inicio del período, y se multiplica por el alquiler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cada cuánto se actualiza el alquiler?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lo que diga el contrato. Los períodos más comunes son 3, 4, 6 o 12 meses. Revisá también qué índice se usa y qué meses se toman."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué no se suman los porcentajes de cada mes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Porque cada aumento se aplica sobre el valor ya aumentado. Sumarlos da un resultado un poco menor que el real; la calculadora los acumula como corresponde."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-prefix="../../" data-en>
+
+  <header class="site-header" id="site-header">
+    <!-- Fila superior -->
+    <div class="wrap-wide topbar">
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a href="../../" class="logo" aria-label="Umarti Origen, ir al inicio"><img class="logo-ico" src="../../assets/img/marca/icono.png" alt="" width="259" height="236"><span class="logo-txt"><b>Umarti</b><b>Origen</b></span></a>
+      <form class="search" role="search" onsubmit="return false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Buscar productos, oportunidades o destinos" aria-label="Buscar">
+      </form>
+      <div class="user-actions">
+        <a href="../../mi-cuenta/" class="icon-link" id="mi-cuenta-link" aria-label="Mi cuenta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+          <span data-cuenta-txt>Mi cuenta</span>
+        </a>
+        <a href="../../favoritos/" class="icon-link" aria-label="Favoritos">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+          <span>Favoritos</span>
+          <b class="badge" id="fav-count" hidden>0</b>
+        </a>
+        <!-- carrito oculto (VENTA_PROPIA_ACTIVA): <a href="../../carrito/" class="icon-link" aria-label="Carrito">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+          <span>Carrito</span>
+          <b class="badge" id="cart-count" hidden>0</b>
+        </a> -->
+      </div>
+    </div>
+
+    <!-- Módulos de navegación -->
+    <nav class="wrap-wide modules" id="main-nav" aria-label="Principal">
+
+      <!-- Módulo 1: Tienda -->
+      <div class="module m-shop">
+        <div class="module-label">
+          <span class="ml-pais"><a class="ml-link" href="../../argentina/tienda/">Tienda</a>
+            <details class="pais-sel">
+              <summary aria-label="País de la tienda: Argentina. Cambiar"><i class="flag flag-ar" aria-hidden="true"></i>AR</summary>
+              <div class="ps-menu">
+                <span class="ps-tit">Elegí la tienda</span>
+                <a href="../../argentina/tienda/" aria-current="true"><i class="flag flag-ar" aria-hidden="true"></i>Tienda Argentina</a>
+                <span class="ps-prox"><i class="flag flag-mx" aria-hidden="true"></i>Tienda México <small>Próximamente</small></span>
+                <a href="../../international-shop/"><i class="flag flag-intl" aria-hidden="true"></i>International Shop <small>Envíos al mundo</small></a>
+              </div>
+            </details>
+          </span>
+          <a class="mi-link" href="../../mi-tienda/">Mi tienda</a>
+        </div>
+        <ul class="module-items">
+          <li class="has-menu mega">
+            <button class="nav-btn" aria-expanded="false">Productos
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="dropdown mega-panel">
+              <div class="mega-grid">
+                <div><a class="cat" href="../../argentina/tienda/cafe-te-y-mate/">Café, Té y Mate</a>
+                  <ul><li><a href="../../argentina/tienda/cafe-te-y-mate/?sub=Mates%20y%20bombillas">Mates y bombillas</a></li><li><a href="../../argentina/tienda/cafe-te-y-mate/?sub=Yerba">Yerba</a></li><li><a href="../../argentina/tienda/cafe-te-y-mate/?sub=Termos%20y%20pavas%20el%C3%A9ctricas">Termos y pavas eléctricas</a></li><li><a href="../../argentina/tienda/cafe-te-y-mate/?sub=Caf%C3%A9">Café</a></li><li><a href="../../argentina/tienda/cafe-te-y-mate/?sub=T%C3%A9">Té</a></li><li><a href="../../argentina/tienda/cafe-te-y-mate/?sub=Chocolate">Chocolate</a></li></ul></div>
+                <div><a class="cat" href="../../argentina/tienda/regalos-y-kits/">Regalos y Kits</a>
+                  <ul><li><a href="../../argentina/tienda/regalos-y-kits/?sub=Kits%20de%20mate%20y%20caf%C3%A9">Kits de mate y café</a></li><li><a href="../../argentina/tienda/regalos-y-kits/?sub=Regalos%20corporativos">Regalos corporativos</a></li><li><a href="../../argentina/tienda/regalos-y-kits/?sub=Personalizados">Personalizados</a></li></ul></div>
+                <div><a class="cat" href="../../argentina/tienda/articulos-regionales/">Artículos Regionales</a>
+                  <ul><li><a href="../../argentina/tienda/articulos-regionales/?sub=Bolsos%20materos">Bolsos materos</a></li><li><a href="../../argentina/tienda/articulos-regionales/?sub=Marroquiner%C3%ADa%20y%20ri%C3%B1oneras">Marroquinería y riñoneras</a></li><li><a href="../../argentina/tienda/articulos-regionales/?sub=Juegos%20de%20asado">Juegos de asado</a></li><li><a href="../../argentina/tienda/articulos-regionales/?sub=Portatermos%20y%20llaveros">Portatermos y llaveros</a></li></ul></div>
+                <div><a class="cat" href="../../argentina/tienda/bebidas/">Bebidas</a>
+                  <ul><li><a href="../../argentina/tienda/bebidas/?sub=Vinos">Vinos</a></li><li><a href="../../argentina/tienda/bebidas/?sub=Cervezas%20y%20destilados">Cervezas y destilados</a></li><li><a href="../../argentina/tienda/bebidas/?sub=Sin%20alcohol">Sin alcohol</a></li></ul></div>
+                <div><a class="cat" href="../../argentina/tienda/alimentos/">Alimentos</a>
+                  <ul><li><a href="../../argentina/tienda/alimentos/?sub=Alfajores">Alfajores</a></li><li><a href="../../argentina/tienda/alimentos/?sub=Productos%20dulces">Productos dulces</a></li><li><a href="../../argentina/tienda/alimentos/?sub=Golosinas">Golosinas</a></li><li><a href="../../argentina/tienda/alimentos/?sub=Snacks">Snacks</a></li><li><a href="../../argentina/tienda/alimentos/?sub=Alimentos%20diet">Alimentos diet</a></li><li><a href="../../argentina/tienda/alimentos/?sub=Alimentos%20congelados">Alimentos congelados</a></li></ul></div>
+              </div>
+              <div class="mega-more"><span>Más categorías</span><a href="../../argentina/tienda/salud-y-bienestar/">Salud y Bienestar</a><a href="../../argentina/tienda/moda/">Moda</a><a href="../../argentina/tienda/tecnologia/">Tecnología</a><a href="../../argentina/tienda/herramientas-y-jardin/">Herramientas y Jardín</a><a href="../../argentina/tienda/hogar-y-cocina/">Hogar y Cocina</a><a href="../../argentina/tienda/limpieza-e-higiene/">Limpieza e Higiene</a><a href="../../argentina/tienda/productos-para-viajes/">Productos para viajes</a><a href="../../argentina/tienda/deportes-y-aire-libre/">Deportes y aire libre</a></div>
+              <div class="mega-foot">
+                <span>Productos con origen, elegidos en Argentina.</span>
+                <span><a href="../../argentina/categorias/">Ver todos los productos →</a></span>
+              </div>
+            </div>
+          </li>
+          <li><a class="nav-btn" href="../../international-shop/">International Shop</a></li>
+        </ul>
+      </div>
+
+      <!-- Módulo 2: Mercados Globales -->
+      <div class="module m-world">
+        <p class="module-label"><span>Mercados Globales</span><a class="mi-link" href="../../mi-empresa/">Mi empresa</a></p>
+        <ul class="module-items">
+          <li>
+            <a class="nav-btn" href="../../hub/">Hub de Oportunidades Globales</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Módulo 3: Viajes -->
+      <div class="module m-travel">
+        <p class="module-label"><a class="ml-link" href="../../viajes/">Viajes</a></p>
+        <ul class="module-items">
+          <li><a class="nav-btn" href="../../viajes/destinos/">Destinos</a></li>
+          <li><a class="nav-btn" href="../../viajes/#organiza">Organizá tu viaje</a></li>
+        </ul>
+      </div>
+
+      <!-- Módulo 4: Herramientas -->
+      <div class="module m-tools">
+        <p class="module-label">Herramientas</p>
+        <ul class="module-items">
+          <li><a class="nav-btn" href="../../blog/">Blog</a></li>
+          <li><a class="nav-btn" href="../../recursos/">Recursos digitales</a></li>
+          <li><a class="nav-btn" href="../../cupones/">Cupones</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Ubicación"><ol><li><a href="../../">Inicio</a></li><li><a href="../../recursos/">Recursos digitales</a></li><li aria-current="page">Calculadora de actualización de alquiler</li></ol></nav>
+      <header class="rc-head">
+        <span class="rc-ico big"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
+        <div>
+          <span class="eyebrow">Compras y finanzas</span>
+          <h1>Calculadora de actualización de alquiler</h1>
+          <p>Cuánto pasa a valer tu alquiler en Argentina según el índice del contrato: ICL, IPC u otro.</p>
+        </div>
+      </header>
+      <section class="tool split" data-tool="alquiler">
+        <div class="inputs">
+          <p class="tool-intro">Usá el índice y la frecuencia de actualización que dice tu contrato. Podés cargar el valor del índice al inicio y al final del período, o las variaciones de cada mes.</p>
+          <div class="grid2">
+            <label class="fld">Alquiler actual ($)<input id="al-monto" type="number" min="0" step="any" value="500000" inputmode="decimal"></label>
+            <label class="fld">Se actualiza cada<select id="al-per"><option value="3">3 meses</option><option value="4">4 meses</option><option value="6">6 meses</option><option value="12">12 meses</option></select></label>
+            <label class="fld">Índice del contrato<select id="al-indice"><option value="ICL">ICL (Índice de Contratos de Locación, BCRA)</option><option value="IPC" selected>IPC (inflación, INDEC)</option><option value="CVS">CVS (Coeficiente de Variación Salarial, INDEC)</option><option value="Casa Propia">Casa Propia</option><option value="otro">Otro índice</option></select></label>
+          </div>
+          <div><span class="lbl">Cómo cargás el índice</span>
+            <div class="seg" role="radiogroup" aria-label="Cómo cargás el índice" id="al-seg">
+              <button type="button" data-am="mensual" aria-pressed="true">Variación de cada mes (%)</button>
+              <button type="button" data-am="indice" aria-pressed="false">Valor del índice</button>
+            </div>
+          </div>
+          <fieldset class="rc-fs" data-am-campo="mensual"><legend>Variaciones mensuales <small class="ej">valores de ejemplo, cambialos</small></legend>
+            <div class="grid3 al-meses"><label class="fld al-mes-fld">Mes 1<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 1 en %"></label><label class="fld al-mes-fld">Mes 2<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 2 en %"></label><label class="fld al-mes-fld">Mes 3<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 3 en %"></label><label class="fld al-mes-fld">Mes 4<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 4 en %"></label><label class="fld al-mes-fld">Mes 5<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 5 en %"></label><label class="fld al-mes-fld">Mes 6<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 6 en %"></label><label class="fld al-mes-fld">Mes 7<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 7 en %"></label><label class="fld al-mes-fld">Mes 8<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 8 en %"></label><label class="fld al-mes-fld">Mes 9<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 9 en %"></label><label class="fld al-mes-fld">Mes 10<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 10 en %"></label><label class="fld al-mes-fld">Mes 11<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 11 en %"></label><label class="fld al-mes-fld">Mes 12<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes 12 en %"></label></div>
+            <small class="ej">Ejemplo: verificá las variaciones publicadas en el INDEC (IPC) o en la fuente del índice de tu contrato.</small>
+          </fieldset>
+          <fieldset class="rc-fs" data-am-campo="indice" hidden><legend>Valor del índice <small class="ej">valores de ejemplo, cambialos</small></legend>
+            <div class="grid2">
+              <label class="fld">Al inicio del período<input id="al-ini" type="number" min="0" step="any" value="100" inputmode="decimal"></label>
+              <label class="fld">Al final del período<input id="al-fin" type="number" min="0" step="any" value="108" inputmode="decimal"></label>
+            </div>
+            <small class="ej">Ejemplo: verificá los valores publicados en el BCRA (ICL) o en el INDEC (IPC y CVS), en las fechas que fija tu contrato.</small>
+          </fieldset>
+        </div>
+        <div class="results" id="al-out" aria-live="polite"></div>
+      </section>
+
+      <section class="tool rc-como" aria-labelledby="como-h">
+        <h2 id="como-h" class="tool-h">Cómo se calcula</h2>
+        <p class="rc-formula">Alquiler nuevo = alquiler actual × índice final ÷ índice inicial = alquiler actual × (1 + v₁) × (1 + v₂) × … × (1 + vₙ)</p><p>Con el <b>valor del índice</b>, el alquiler nuevo es el alquiler actual multiplicado por el cociente entre el índice al final y al inicio del período. Con las <b>variaciones mensuales</b>, cada mes se multiplica por (1 + variación ÷ 100): los aumentos se acumulan, no se suman.</p><p>Por ejemplo, tres meses de 2,5% no dan 7,5% sino 7,69%. Las fechas exactas del índice (qué mes se toma como inicio y cuál como final) las define tu contrato.</p>
+      </section>
+      <p class="rc-fuentes">Última revisión: 21/12/2026. Los valores del índice y las variaciones que aparecen son solo un ejemplo. El ICL lo publica el <a href="https://www.bcra.gob.ar/" target="_blank" rel="noopener">BCRA (bcra.gob.ar)</a>; el IPC y el CVS, el <a href="https://www.indec.gob.ar/" target="_blank" rel="noopener">INDEC (indec.gob.ar)</a>. El índice, la frecuencia y las fechas de cálculo son las que pactaron las partes en el contrato.</p>
+      <p class="rc-aviso">Resultado orientativo, calculado con los valores que cargás. El monto que corresponde lo define tu contrato; ante una diferencia, consultá con un profesional o con tu inmobiliaria. Las herramientas de Umarti Origen son informativas y sus resultados, orientativos: no constituyen asesoramiento contable, impositivo, aduanero, financiero ni legal. Verificá los valores vigentes en las fuentes oficiales o con un profesional antes de tomar decisiones.</p>
+      <div class="ad-fila"><aside class="ad ad-en-nota ad-house" data-espacio="herramienta-1" aria-label="Espacio publicitario">
+            <span class="ad-label">Publicidad</span>
+            <a class="ad-body" href="../../publicidad/"><span class="ad-txt"><strong>Tu marca, acá</strong><span>Llegá a quienes leen sobre herramientas para vender y exportar. Este espacio está disponible.</span><b>Anunciá en Umarti →</b></span></a>
+          </aside></div>
+      <div class="rc-bottom">
+      <aside class="bp bp-compacto" aria-label="Umarti Digital, Ecosistema Digital: te acompañamos en tu presencia en el mundo digital">
+        <a class="bp-in" href="https://www.umartidigital.com/ecosistema-digital/?utm_source=umartiorigen&utm_medium=banner&utm_campaign=recursos-herramienta" target="_blank" rel="noopener">
+          <span class="bp-txt">
+            <span class="bp-logos"><img src="../../assets/img/marca/icono-blanco.png" alt="" width="30" height="27"><b>Umarti<br>Origen</b><i></i><img class="bp-pro" src="../../assets/img/banners/logo-umarti-digital-blanco.svg" alt="Umarti Digital · Ecosistema Digital" width="179" height="36"></span>
+            <strong>Ecosistema <em>Digital</em></strong>
+            <span class="bp-sub">Te acompañamos en tu <mark>presencia en el mundo digital</mark>, para que tu negocio crezca en internet paso a paso.</span>
+            <ul class="bp-feat"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span>Presencia en internet</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.8-3.4 3.2-5 6-5s5.2 1.6 6 5M15 15c2.4 0 4.4 1.2 5.5 4"/></svg><span>Acompañamiento total</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Todo en un solo lugar</span></li></ul>
+            <span class="bp-cta">Conocé Umarti Digital <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </span>
+          <span class="bp-img"><img src="../../assets/img/banners/profesionales-laptop.jpg" alt="" loading="lazy" width="676" height="660"></span>
+        </a>
+        <span class="bp-tag">Ecosistema Umarti</span>
+      </aside>
+        <section class="rc-faq" aria-labelledby="faq-h">
+          <h2 id="faq-h">Preguntas frecuentes</h2>
+          <details><summary>¿Cómo se calcula el aumento del alquiler por IPC?</summary><p>Se toman las variaciones mensuales del IPC del período que dice el contrato y se acumulan: cada mes se multiplica por (1 + variación). El alquiler nuevo es el actual por ese factor acumulado.</p></details><details><summary>¿Qué es el ICL?</summary><p>El Índice para Contratos de Locación lo publica el BCRA a diario. Para actualizar con ICL se divide el valor del índice en la fecha de actualización por el valor en la fecha de inicio del período, y se multiplica por el alquiler.</p></details><details><summary>¿Cada cuánto se actualiza el alquiler?</summary><p>Lo que diga el contrato. Los períodos más comunes son 3, 4, 6 o 12 meses. Revisá también qué índice se usa y qué meses se toman.</p></details><details><summary>¿Por qué no se suman los porcentajes de cada mes?</summary><p>Porque cada aumento se aplica sobre el valor ya aumentado. Sumarlos da un resultado un poco menor que el real; la calculadora los acumula como corresponde.</p></details>
+        </section>
+        <aside class="rc-side">
+          <div class="box"><h2>Para leer</h2><ul class="mini-list"><li><a href="../../recursos/calculadora-cuotas-o-contado/">Calculadora de cuotas o contado</a></li></ul></div>
+          <aside class="ad ad-lateral ad-house" data-espacio="herramienta-2" aria-label="Espacio publicitario">
+            <span class="ad-label">Publicidad</span>
+            <a class="ad-body" href="../../publicidad/"><span class="ad-txt"><strong>Tu marca, acá</strong><span>Llegá a quienes leen sobre herramientas para vender y exportar. Este espacio está disponible.</span><b>Anunciá en Umarti →</b></span></a>
+          </aside>
+          <div class="box"><h2>Otras herramientas</h2><div class="rc-minis"><a class="rc-mini" href="../../recursos/calculadora-de-plazo-fijo/"><span class="rc-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M12 13v4l2 1"/></svg></span><span><b>Calculadora de plazo fijo</b><small>Cuánto rinde tu plazo fijo en Argentina: intereses, TEA, renovaciones y comparación con la inflación.</small></span></a><a class="rc-mini" href="../../recursos/calculadora-de-sueldo-neto/"><span class="rc-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h15a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11v3"/><path d="M16 13.5h.01"/></svg></span><span><b>Calculadora de sueldo neto</b><small>Cuánto cobrás en mano a partir del sueldo bruto, en Argentina o en México, con los descuentos que cargás.</small></span></a><a class="rc-mini" href="../../recursos/calculadora-de-impuestos-por-compras-en-el-exterior/"><span class="rc-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3"/></svg></span><span><b>Calculadora de impuestos por compras en el exterior</b><small>Cuánto pagás de verdad por una compra en Temu, Shein o Amazon desde Argentina: envío, franquicia, impuestos y dólar.</small></span></a><a class="rc-mini" href="../../recursos/calculadora-dolar-tarjeta/"><span class="rc-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span><b>Calculadora dólar tarjeta</b><small>Cuántos pesos pagás por un consumo en dólares con tarjeta, con el tipo de cambio y las percepciones vigentes.</small></span></a></div><a class="all" href="../../recursos/">Todos los recursos</a></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap foot foot-top">
+      <div class="foot-marca">
+        <a href="../../" class="logo logo-foot" aria-label="Umarti Origen, ir al inicio"><img class="logo-ico" src="../../assets/img/marca/icono.png" alt="" width="259" height="236"><span class="logo-txt"><b>Umarti</b><b>Origen</b></span></a>
+        <p>Tienda &amp; Mercados Globales</p>
+        <div class="foot-redes"><span>Seguinos</span>
+          <a href="https://www.facebook.com/umartiorigen" target="_blank" rel="noopener" aria-label="Umarti Origen en Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3.1h-3v-2c0-.9.3-1.5 1.6-1.5h1.6V4.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H7.9v3.1h2.6V21h3z"/></svg>Facebook</a>
+        </div>
+      </div>
+      <div class="eco-band" aria-label="Ecosistema Umarti">
+        <span class="eco-tit">Ecosistema <b>Umarti</b></span>
+        <div class="eco-items"><a class="eco-item" href="https://www.umartidigital.com" target="_blank" rel="noopener"><img class="eco-av" src="../../assets/img/ecosistema/avatar-digital.jpg" alt="" width="56" height="56"><span class="eco-txt"><span class="eco-name"><img class="eco-logo" src="../../assets/img/ecosistema/logo-digital.png" alt="Umarti Digital" width="120" height="38"></span><small>Consultoría y evolución digital</small></span></a><a class="eco-item" href="https://www.umartidigital.com/profesionales/" target="_blank" rel="noopener"><img class="eco-av" src="../../assets/img/ecosistema/avatar-digital.jpg" alt="" width="56" height="56"><span class="eco-txt"><span class="eco-name"><span class="eco-chip eco-chip-pro"><img src="../../assets/img/ecosistema/logo-profesionales.svg" alt="Umarti Digital Profesionales" width="150" height="36"></span></span><small>Red de profesionales</small></span></a><div class="eco-item"><img class="eco-av" src="../../assets/img/ecosistema/avatar-motors.jpg" alt="" width="56" height="56"><span class="eco-txt"><span class="eco-name"><span class="eco-chip"><img src="../../assets/img/ecosistema/logo-motors.png" alt="Umarti Motors" width="96" height="37"></span></span><small>Marketplace de movilidad</small><em>Próximamente</em></span></div><a class="eco-item" href="https://www.umartiorigen.com"><img class="eco-av eco-av-origen" src="../../assets/img/ecosistema/avatar-origen.jpg" alt="" width="56" height="56"><span class="eco-txt"><span class="eco-name"><span class="eco-chip eco-chip-origen"><img src="../../assets/img/marca/icono.png" alt="" width="26" height="24"><span><b>Umarti</b><b>Origen</b></span></span></span><small>Tienda y Mercados Globales</small></span></a></div>
+      </div>
+    </div>
+    <div class="wrap foot-legal">
+      <nav aria-label="Información legal">
+        <a href="../../quienes-somos/">Quiénes somos</a>
+        <a href="../../contacto/">Contacto</a>
+        <a href="../../legal/terminos/">Términos</a>
+        <a href="../../legal/privacidad/">Privacidad</a>
+        <a href="../../legal/cookies/">Cookies</a>
+        <a href="../../envios/">Envíos</a>
+        <span class="foot-copy">© 2026 Umarti · <a href="../../publicidad/">Anunciá en Umarti</a></span>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/header.js?v=d8871187"></script>
+  <script src="../../assets/js/recursos.js?v=b6ba0afc"></script>
+  <script src="../../assets/js/idioma.js?v=1fc06b76"></script>
+</body>
+</html>

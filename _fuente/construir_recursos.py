@@ -45,6 +45,14 @@ HERRAMIENTAS = [
     ("calculadora-de-asado-por-persona", "Calculadora de asado por persona", "Cuánta carne, achuras, chorizos, pan, bebidas y carbón comprar según los invitados.", "Hogar y cocina", "parrilla", True),
     ("calculadora-de-consumo-de-yerba", "Calculadora de consumo de yerba", "Cuántos kilos de yerba usás por mes y por año, y cuánto gastás, según cómo tomás mate.", "Hogar y cocina", "mate", True),
     ("calculadora-de-consumo-electrico", "Calculadora de consumo eléctrico", "Cuántos kWh consume cada electrodoméstico por mes y cuánto suma en tu factura de luz.", "Hogar y cocina", "rayo", True),
+    ("calculadora-de-cetes", "Calculadora de Cetes", "Cuánto ganas invirtiendo en Cetes a 28, 91, 182 o 364 días: títulos, retención de ISR y reinversión.", "Compras y finanzas", "cetes", True),
+    ("calculadora-de-prestamos", "Calculadora de préstamos con CAT y CFT", "La cuota de tu crédito o préstamo, cuánto pagás en total y su costo anual total (CAT en México, CFT en Argentina).", "Compras y finanzas", "prestamo", True),
+    ("calculadora-de-meta-de-ahorro", "Calculadora de meta de ahorro", "Cuánto ahorrar por mes para llegar a tu meta, o en cuánto tiempo llegás con lo que podés ahorrar.", "Compras y finanzas", "meta", True),
+    ("calculadora-de-plazo-fijo", "Calculadora de plazo fijo", "Cuánto rinde tu plazo fijo en Argentina: intereses, TEA, renovaciones y comparación con la inflación.", "Compras y finanzas", "plazo", True),
+    ("calculadora-de-actualizacion-de-alquiler", "Calculadora de actualización de alquiler", "Cuánto pasa a valer tu alquiler en Argentina según el índice del contrato: ICL, IPC u otro.", "Compras y finanzas", "casa", True),
+    ("calculadora-de-impuestos-por-paqueteria", "Calculadora de impuestos por paquetería en México", "Cuánto pagas de impuestos por una compra en Amazon, Shein, Temu o AliExpress que llega por paquetería a México.", "Compras y finanzas", "paquete", True),
+    ("calculadora-de-aguinaldo", "Calculadora de aguinaldo", "Tu aguinaldo en Argentina (SAC) o en México, completo o proporcional, con descuentos y parte exenta.", "Trabajo y sueldo", "regalo", True),
+    ("calculadora-de-sueldo-neto", "Calculadora de sueldo neto", "Cuánto cobrás en mano a partir del sueldo bruto, en Argentina o en México, con los descuentos que cargás.", "Trabajo y sueldo", "billetera", True),
     ("calculadora-de-imc", "Calculadora de IMC", "Índice de masa corporal y rango de referencia.", "Salud", "pulso", False),
     ("presencia-en-internet", "Presencia en internet", "Tu sitio web, Google Maps y redes sociales listos para que te encuentren.", "Servicios para tu negocio", "web", "https://www.umartidigital.com/presencia-digital/"),
     ("marketing-digital", "Servicio de marketing digital", "Redes, anuncios y contenido para atraer clientes a tu negocio.", "Servicios para tu negocio", "mega", UMARTI_DIGITAL),
@@ -53,6 +61,7 @@ HERRAMIENTAS = [
 GRUPOS = [("Comercio exterior", "Para exportar, importar y negociar con otros países."),
           ("Vender en línea", "Para poner precios, cobrar y atender a tus clientes."),
           ("Compras y finanzas", "Para saber cuánto pagás de verdad y cuánto rinde tu plata."),
+          ("Trabajo y sueldo", "Para saber cuánto cobrás de verdad: sueldo neto y aguinaldo."),
           ("Viajes", "Para planificar tu viaje sin sorpresas."),
           ("Hogar y cocina", "Para organizar el asado, el mate y los gastos de la casa."),
           ("Moda", "Para comprar y vender ropa y calzado sin errores de talle."),
@@ -87,6 +96,14 @@ ICONOS = {
     "mate": '<path d="M7 9h10l-1 8a4 4 0 0 1-4 3 4 4 0 0 1-4-3zM6 9h12M14 9l4-7"/>',
     "rayo": '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
     "bot": '<rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/>',
+    "cetes": '<path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-6 10 6z"/>',
+    "prestamo": '<path d="M3 12h4l3-3h4a2 2 0 0 1 0 4h-3M3 19h11l7-5a2 2 0 0 0-2.5-3L14 13"/><circle cx="16" cy="5" r="2.5"/>',
+    "meta": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+    "plazo": '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M12 13v4l2 1"/>',
+    "casa": '<path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/>',
+    "paquete": '<path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M7.5 5.5l9 5M12 13v8"/>',
+    "regalo": '<rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8c-1.5-4-6-4-6-1.5S9 8 12 8zM12 8c1.5-4 6-4 6-1.5S15 8 12 8z"/>',
+    "billetera": '<path d="M4 7h15a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11v3"/><path d="M16 13.5h.01"/>',
 }
 
 
@@ -1180,6 +1197,381 @@ def consumo_electrico():
                               como=como, fuentes=fuentes, productos=productos, hermanas=("enchufes-y-corriente", "calculadora-de-consumo-de-yerba"))
 
 
+# =====================================================================
+# Calculadoras, tanda 2 (diciembre de 2026)
+# =====================================================================
+REVISION2 = "21/12/2026"
+LINK_BANXICO = '<a href="https://www.banxico.org.mx/" target="_blank" rel="noopener">Banxico (banxico.org.mx)</a>'
+LINK_CETES = '<a href="https://www.cetesdirecto.com/" target="_blank" rel="noopener">Cetesdirecto (cetesdirecto.com)</a>'
+LINK_SAT = '<a href="https://www.sat.gob.mx/" target="_blank" rel="noopener">SAT (sat.gob.mx)</a>'
+LINK_ANAM = '<a href="https://www.anam.gob.mx/" target="_blank" rel="noopener">ANAM (anam.gob.mx)</a>'
+LINK_INEGI_UMA = '<a href="https://www.inegi.org.mx/temas/uma/" target="_blank" rel="noopener">INEGI (UMA)</a>'
+LINK_IMSS = '<a href="https://www.imss.gob.mx/" target="_blank" rel="noopener">IMSS (imss.gob.mx)</a>'
+LINK_CONDUSEF = '<a href="https://www.condusef.gob.mx/" target="_blank" rel="noopener">Condusef (condusef.gob.mx)</a>'
+LINK_INDEC = '<a href="https://www.indec.gob.ar/" target="_blank" rel="noopener">INDEC (indec.gob.ar)</a>'
+LINK_ANSES = '<a href="https://www.anses.gob.ar/" target="_blank" rel="noopener">ANSES (anses.gob.ar)</a>'
+LINK_ERAPI = '<a href="https://www.exchangerate-api.com/" target="_blank" rel="noopener">ExchangeRate-API</a>'
+
+
+def ej(fuente, mx=False):
+    """Nota de un valor oficial cargado como ejemplo: el usuario lo reemplaza por el vigente."""
+    return f'<small class="ej">Ejemplo: {"verifica" if mx else "verificá"} el valor vigente en {fuente}.</small>'
+
+
+def seg_pais(attr="pais", defecto="ar"):
+    """Selector Argentina / México de las herramientas que sirven para los dos países."""
+    b = lambda v, t: f'<button type="button" data-{attr}="{v}" aria-pressed="{str(v == defecto).lower()}">{t}</button>'
+    return (f'<div><span class="lbl">País</span><div class="seg" role="radiogroup" aria-label="País" id="{attr}-seg">'
+            f'{b("ar", "Argentina")}{b("mx", "México")}</div></div>')
+
+
+# ---------- 20. Cetes (México) ----------
+def cetes():
+    cuerpo = f'''      <section class="tool split" data-tool="cetes">
+        <div class="inputs">
+          <p class="tool-intro">Los Cetes son títulos de deuda del Gobierno de México con valor nominal de $10. Se compran con descuento y al vencimiento te pagan los $10 por título. Ingresa cuánto quieres invertir y la tasa de la última subasta.</p>
+          <div class="grid2">
+            <label class="fld">Monto a invertir (MXN)<input id="ct-monto" type="number" min="0" step="any" value="10000" inputmode="decimal"></label>
+            <label class="fld">Plazo<select id="ct-plazo"><option value="28">28 días</option><option value="91">91 días</option><option value="182">182 días</option><option value="364">364 días</option></select></label>
+            <label class="fld">Reinversiones<input id="ct-per" type="number" min="1" max="100" step="1" value="1"><small>Cuántos plazos seguidos inviertes, reinvirtiendo todo. 1 = un solo plazo.</small></label>
+          </div>
+          <fieldset class="rc-fs"><legend>Valores vigentes <small class="ej">valores de ejemplo, cámbialos</small></legend>
+            <div class="grid2">
+              <label class="fld">Tasa de rendimiento anual (%)<input id="ct-tasa" type="number" min="0" step="any" value="7" inputmode="decimal">{ej("Cetesdirecto o Banxico (resultados de la subasta para tu plazo)", True)}</label>
+              <label class="fld">Retención anual de ISR (%)<input id="ct-isr" type="number" min="0" step="any" value="0.5" inputmode="decimal">{ej("la Ley de Ingresos de la Federación o en el SAT", True)}</label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="results" id="ct-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "Con la tasa de rendimiento se calcula el <b>precio</b> de cada título: $10 divididos por (1 + tasa × días ÷ 360). Con tu monto se compran títulos enteros y lo que sobra queda sin invertir. Al vencimiento recibes $10 por cada título: la diferencia con lo que pagaste es la ganancia bruta.",
+        "La retención de ISR se calcula sobre el capital invertido: capital × tasa de retención anual × días ÷ 365. Si eliges más de un plazo, todo lo que recibes al vencimiento (menos la retención) se reinvierte con la misma tasa.",
+    ], "Precio del título = 10 ÷ (1 + tasa × días ÷ 360) · Ganancia bruta = títulos × 10 − monto invertido · ISR = monto invertido × retención anual × días ÷ 365")
+    fuentes = (f"Última revisión: {REVISION2}. La tasa de rendimiento cambia en cada subasta semanal y la tasa de retención de ISR la fija cada año la Ley de Ingresos de la Federación: "
+               f"los valores que aparecen son solo un ejemplo. Consulta los vigentes en {LINK_CETES}, {LINK_BANXICO} y el {LINK_SAT}.")
+    faqs = [
+        ("¿Cuánto ganas con $10,000 en Cetes?", "Depende de la tasa de la subasta y del plazo. Ingresa el monto, el plazo y la tasa vigente: la calculadora te muestra cuántos títulos compras, la ganancia bruta, la retención de ISR y lo que recibes al vencimiento."),
+        ("¿Por qué no se invierte todo mi monto?", "Porque los Cetes se compran en títulos enteros de valor nominal $10 y con un precio menor a $10. Lo que no alcanza para un título más queda sin invertir; en Cetesdirecto suele quedar en tu cuenta o en un instrumento de liquidez."),
+        ("¿Qué diferencia hay entre la tasa de rendimiento y la tasa de descuento?", "La tasa de rendimiento mide lo que ganas sobre lo que pagaste; la tasa de descuento mide el descuento sobre el valor nominal. La calculadora usa la tasa de rendimiento, que es la que se publica como referencia para comparar."),
+        ("¿Los Cetes pagan impuestos?", "Sí. Se hace una retención provisional de ISR sobre el capital invertido, con una tasa anual que fija la Ley de Ingresos de cada año. En tu declaración anual se calcula el interés real y esa retención se acredita."),
+    ]
+    return pagina_herramienta("calculadora-de-cetes", cuerpo, faqs,
+                              [("Calculadora de interés compuesto", "recursos/calculadora-de-interes-compuesto/")],
+                              "Resultado orientativo, calculado con la tasa que ingresas. El precio real de cada subasta y la retención los define el emisor y tu intermediario; no es una recomendación de inversión.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-de-interes-compuesto", "calculadora-de-meta-de-ahorro"))
+
+
+# ---------- 21. Préstamos con CAT y CFT ----------
+def prestamos():
+    cuerpo = f'''      <section class="tool split" data-tool="prestamo">
+        <div class="inputs">
+          <p class="tool-intro">Para préstamos personales y créditos con cuota fija (sistema francés). Cargá los datos que te informa el banco, la financiera o la tienda.</p>
+          {seg_pais("prp", "mx")}
+          <div class="grid2">
+            <label class="fld">Monto del préstamo<input id="pr-monto" type="number" min="0" step="any" value="100000" inputmode="decimal"></label>
+            <label class="fld">Plazo (meses)<input id="pr-n" type="number" min="1" max="360" step="1" value="12"></label>
+            <label class="fld">Tasa de interés nominal anual, sin IVA (%)<input id="pr-tasa" type="number" min="0" step="any" value="40" inputmode="decimal"><small class="ej">Ejemplo: cargá la tasa que figura en tu contrato o simulación.</small></label>
+            <label class="fld">Comisión por apertura u otorgamiento (%)<input id="pr-com" type="number" min="0" step="any" value="2" inputmode="decimal"><small>Sobre el monto, cobrada al inicio. 0 si no hay.</small></label>
+            <label class="fld">Seguro u otros cargos por mes<input id="pr-seg" type="number" min="0" step="any" value="0" inputmode="decimal"><small>Monto fijo mensual, si te lo cobran.</small></label>
+            <label class="fld">IVA sobre intereses y comisiones (%)<input id="pr-iva" type="number" min="0" step="any" value="16" inputmode="decimal"><small class="ej" id="pr-iva-ej">Ejemplo: verificá el valor vigente en el SAT.</small></label>
+          </div>
+        </div>
+        <div class="results" id="pr-out" aria-live="polite"></div>
+      </section>
+      <section class="tool" aria-labelledby="h-pr">
+        <h2 id="h-pr" class="tool-h">Mes por mes</h2>
+        <div class="tbl-wrap"><table class="tbl res" id="pr-tabla"><thead><tr><th>Mes</th><th>Pago total</th><th>Interés</th><th>IVA</th><th>Capital</th><th>Saldo</th></tr></thead><tbody></tbody></table></div>
+      </section>
+'''
+    como = como_html([
+        "La cuota se calcula con el <b>sistema francés</b>: una cuota fija de capital más interés, con la tasa mensual igual a la tasa nominal anual dividida por 12. Cada mes, el interés es el saldo adeudado por la tasa mensual; el resto de la cuota baja el capital. Sobre el interés se suma el IVA y, si hay, el seguro mensual.",
+        "El <b>costo anual total</b> es la tasa que iguala lo que recibís en mano (el monto menos la comisión de apertura) con todos los pagos que hacés. Se busca la tasa mensual que cumple esa igualdad y se pasa a tasa efectiva anual. En México el CAT se informa <b>sin IVA</b>; en Argentina el CFT se informa como tasa efectiva anual, con y sin impuestos. La calculadora muestra las dos versiones.",
+    ], "Cuota = monto × i ÷ [1 − (1 + i)⁻ⁿ], con i = tasa anual ÷ 12 · Costo anual = (1 + r)¹² − 1, con r la tasa mensual que iguala lo recibido con los pagos")
+    fuentes = (f"Última revisión: {REVISION2}. La tasa, la comisión y el IVA de ejemplo no son de ningún producto real: cargá los de tu contrato. "
+               f"En México, el CAT lo regula el {LINK_BANXICO} y podés comparar créditos en {LINK_CONDUSEF}; en Argentina, el CFT lo exige el {LINK_BCRA}. El IVA vigente lo informan el {LINK_SAT} y {LINK_ARCA}.")
+    faqs = [
+        ("¿Qué es el CAT?", "El Costo Anual Total es el indicador que usan los créditos en México para mostrar todo lo que cuesta un préstamo en un año: intereses, comisiones y seguros obligatorios. Se expresa como tasa anual y, por norma de Banxico, sin IVA. Sirve para comparar créditos entre sí."),
+        ("¿Qué es el CFT?", "El Costo Financiero Total es el equivalente argentino: suma intereses, comisiones, seguros y cargos del préstamo y lo expresa como tasa efectiva anual. Las entidades deben informarlo con y sin IVA, y el CFT con impuestos es el que conviene comparar."),
+        ("¿Por qué el CAT es mucho más alto que la tasa?", "Porque la tasa nominal no incluye la comisión de apertura, los seguros ni el efecto de capitalizar mes a mes. Además, si la comisión se cobra al inicio, recibís menos plata pero pagás intereses sobre el monto completo."),
+        ("¿La cuota que calcula es la que voy a pagar?", "Es una referencia con cuota fija. Algunas entidades redondean, cobran cargos extra o usan otro sistema de amortización. Compará siempre con la simulación oficial de la entidad."),
+    ]
+    return pagina_herramienta("calculadora-de-prestamos", cuerpo, faqs,
+                              [("Calculadora de cuotas o contado", "recursos/calculadora-cuotas-o-contado/")],
+                              "Resultado orientativo, calculado con los valores que cargás. La cuota, el CAT y el CFT oficiales los informa la entidad que otorga el crédito.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-cuotas-o-contado", "calculadora-de-interes-compuesto"))
+
+
+# ---------- 22. Meta de ahorro ----------
+def meta_ahorro():
+    cuerpo = '''      <section class="tool split" data-tool="meta">
+        <div class="inputs">
+          <p class="tool-intro">Para un viaje, un auto, el enganche de una casa o un fondo de emergencia, en cualquier moneda.</p>
+          <div><span class="lbl">Quiero saber</span>
+            <div class="seg" role="radiogroup" aria-label="Qué calcular" id="ma-seg">
+              <button type="button" data-mm="aporte" aria-pressed="true">Cuánto ahorrar por mes</button>
+              <button type="button" data-mm="tiempo" aria-pressed="false">En cuánto tiempo llego</button>
+            </div>
+          </div>
+          <div class="grid2">
+            <label class="fld">Meta de ahorro<input id="ma-meta" type="number" min="0" step="any" value="500000" inputmode="decimal"></label>
+            <label class="fld">Ahorro que ya tenés<input id="ma-ini" type="number" min="0" step="any" value="50000" inputmode="decimal"></label>
+            <label class="fld" data-mm-campo="aporte">Plazo (meses)<input id="ma-n" type="number" min="1" max="600" step="1" value="24"></label>
+            <label class="fld" data-mm-campo="tiempo" hidden>Ahorro por mes<input id="ma-ap" type="number" min="0" step="any" value="15000" inputmode="decimal"></label>
+            <label class="fld">Rendimiento anual de tus ahorros (%)<input id="ma-tasa" type="number" min="0" step="any" value="0" inputmode="decimal"><small class="ej">Ejemplo: 0 si guardás la plata sin invertir; cargá la tasa de tu inversión.</small></label>
+          </div>
+        </div>
+        <div class="results" id="ma-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "La tasa anual se divide por 12 para tener la tasa mensual. Lo que ya tenés ahorrado crece con esa tasa durante todo el plazo, y el resto de la meta se cubre con un ahorro fijo que se deposita al final de cada mes y también gana intereses.",
+        "Para saber en cuánto tiempo llegás, la calculadora suma mes a mes tu ahorro y los intereses hasta alcanzar la meta. Con rendimiento 0, la cuenta es simple: lo que falta dividido por los meses.",
+    ], "Ahorro por mes = [meta − ahorro inicial × (1 + i)ⁿ] × i ÷ [(1 + i)ⁿ − 1], con i = tasa anual ÷ 12 y n = meses")
+    faqs = [
+        ("¿Cuánto tengo que ahorrar por mes para llegar a mi meta?", "Restá lo que ya tenés a la meta y dividí por los meses del plazo. Si tus ahorros rinden intereses, necesitás un poco menos: la calculadora lo descuenta con la tasa que cargás."),
+        ("¿Qué rendimiento pongo?", "El de donde vas a guardar la plata: un plazo fijo, Cetes, una cuenta remunerada o un fondo. Si la guardás sin invertir, dejá 0. Si hay inflación alta, tené en cuenta que la meta también puede subir."),
+        ("¿Sirve para ahorrar en dólares?", "Sí. Cargá la meta, el ahorro y el aporte en la misma moneda, y la tasa de lo que te rinden esos dólares."),
+        ("¿Qué pasa si me atraso un mes?", "Volvé a calcular con lo que tenés ahorrado hoy y los meses que faltan: vas a ver el nuevo aporte mensual para llegar a tiempo."),
+    ]
+    return pagina_herramienta("calculadora-de-meta-de-ahorro", cuerpo, faqs,
+                              [("Calculadora de presupuesto de viaje", "recursos/calculadora-de-presupuesto-de-viaje/")],
+                              "Resultado orientativo. El rendimiento real puede cambiar y no descuenta la inflación ni los impuestos; no es una recomendación de inversión.",
+                              como=como, hermanas=("calculadora-de-interes-compuesto", "calculadora-de-plazo-fijo"))
+
+
+# ---------- 23. Plazo fijo (Argentina) ----------
+def plazo_fijo():
+    cuerpo = f'''      <section class="tool split" data-tool="plazo-fijo">
+        <div class="inputs">
+          <p class="tool-intro">Para plazos fijos tradicionales en pesos. Cargá la TNA que te ofrece tu banco o billetera para el plazo que elegís.</p>
+          <div class="grid2">
+            <label class="fld">Monto a invertir ($)<input id="pf-monto" type="number" min="0" step="any" value="1000000" inputmode="decimal"></label>
+            <label class="fld">Plazo (días)<input id="pf-dias" type="number" min="30" max="365" step="1" value="30"><small>El mínimo habitual es de 30 días.</small></label>
+            <label class="fld">Tasa nominal anual, TNA (%)<input id="pf-tna" type="number" min="0" step="any" value="30" inputmode="decimal">{ej("tu banco o en el BCRA")}</label>
+            <label class="fld">Veces que lo renovás<input id="pf-ren" type="number" min="1" max="36" step="1" value="1"><small>Reinvirtiendo capital e intereses. 1 = un solo plazo.</small></label>
+            <label class="fld">Inflación mensual estimada (%)<input id="pf-inf" type="number" min="0" step="any" placeholder="Opcional" inputmode="decimal"><small class="ej">Tu estimación, para ver si le ganás a la inflación.</small></label>
+          </div>
+        </div>
+        <div class="results" id="pf-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "Los intereses de un plazo fijo tradicional se calculan con la TNA, proporcional a los días: monto × TNA × días ÷ 365. Al vencimiento recibís el monto más los intereses.",
+        "Si lo renovás, el total se vuelve a invertir y los intereses también generan intereses. La <b>TEA</b> (tasa efectiva anual) muestra cuánto rendiría en un año renovando siempre al mismo plazo y tasa. Si cargás la inflación mensual estimada, la calculadora compara el rendimiento con la inflación del mismo período.",
+    ], "Intereses = monto × TNA × días ÷ 365 · TEA = (1 + TNA × días ÷ 365)^(365 ÷ días) − 1")
+    fuentes = (f"Última revisión: {REVISION2}. La TNA de ejemplo no es la de ningún banco: las tasas cambian seguido y cada entidad ofrece la suya. "
+               f"Consultá la de tu banco y las tasas de referencia en el {LINK_BCRA}; la inflación la publica el {LINK_INDEC}.")
+    faqs = [
+        ("¿Cuánto rinde un plazo fijo a 30 días?", "Multiplicá el monto por la TNA y por 30, y dividí por 365. Con la calculadora cargás la TNA que te ofrece tu banco y ves los intereses, el total y la TEA."),
+        ("¿Qué diferencia hay entre TNA y TEA?", "La TNA es la tasa nominal anual con la que se calculan los intereses del plazo. La TEA es la tasa efectiva anual: lo que rendiría en un año si renovás siempre capital e intereses. La TEA siempre es mayor que la TNA."),
+        ("¿El plazo fijo le gana a la inflación?", "Depende de la tasa y de la inflación de esos meses. Cargá tu estimación de inflación mensual y la calculadora te muestra el rendimiento real, es decir, descontada la inflación."),
+        ("¿Sirve para plazos fijos UVA?", "No. Los plazos fijos UVA ajustan el capital por la inflación y suman una tasa fija aparte; esta calculadora es para plazos fijos tradicionales a tasa fija."),
+    ]
+    return pagina_herramienta("calculadora-de-plazo-fijo", cuerpo, faqs,
+                              [("Calculadora de interés compuesto", "recursos/calculadora-de-interes-compuesto/")],
+                              "Resultado orientativo, calculado con la TNA que cargás. Los intereses exactos los liquida tu banco; no es una recomendación de inversión.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-de-interes-compuesto", "calculadora-cuotas-o-contado"))
+
+
+# ---------- 24. Actualización de alquiler (Argentina) ----------
+def alquiler():
+    meses = "".join(f'<label class="fld al-mes-fld">Mes {k}<input class="al-mes" type="number" step="any" value="2.5" inputmode="decimal" aria-label="Variación del mes {k} en %"></label>' for k in range(1, 13))
+    cuerpo = f'''      <section class="tool split" data-tool="alquiler">
+        <div class="inputs">
+          <p class="tool-intro">Usá el índice y la frecuencia de actualización que dice tu contrato. Podés cargar el valor del índice al inicio y al final del período, o las variaciones de cada mes.</p>
+          <div class="grid2">
+            <label class="fld">Alquiler actual ($)<input id="al-monto" type="number" min="0" step="any" value="500000" inputmode="decimal"></label>
+            <label class="fld">Se actualiza cada<select id="al-per"><option value="3">3 meses</option><option value="4">4 meses</option><option value="6">6 meses</option><option value="12">12 meses</option></select></label>
+            <label class="fld">Índice del contrato<select id="al-indice"><option value="ICL">ICL (Índice de Contratos de Locación, BCRA)</option><option value="IPC" selected>IPC (inflación, INDEC)</option><option value="CVS">CVS (Coeficiente de Variación Salarial, INDEC)</option><option value="Casa Propia">Casa Propia</option><option value="otro">Otro índice</option></select></label>
+          </div>
+          <div><span class="lbl">Cómo cargás el índice</span>
+            <div class="seg" role="radiogroup" aria-label="Cómo cargás el índice" id="al-seg">
+              <button type="button" data-am="mensual" aria-pressed="true">Variación de cada mes (%)</button>
+              <button type="button" data-am="indice" aria-pressed="false">Valor del índice</button>
+            </div>
+          </div>
+          <fieldset class="rc-fs" data-am-campo="mensual"><legend>Variaciones mensuales <small class="ej">valores de ejemplo, cambialos</small></legend>
+            <div class="grid3 al-meses">{meses}</div>
+            <small class="ej">Ejemplo: verificá las variaciones publicadas en el INDEC (IPC) o en la fuente del índice de tu contrato.</small>
+          </fieldset>
+          <fieldset class="rc-fs" data-am-campo="indice" hidden><legend>Valor del índice <small class="ej">valores de ejemplo, cambialos</small></legend>
+            <div class="grid2">
+              <label class="fld">Al inicio del período<input id="al-ini" type="number" min="0" step="any" value="100" inputmode="decimal"></label>
+              <label class="fld">Al final del período<input id="al-fin" type="number" min="0" step="any" value="108" inputmode="decimal"></label>
+            </div>
+            <small class="ej">Ejemplo: verificá los valores publicados en el BCRA (ICL) o en el INDEC (IPC y CVS), en las fechas que fija tu contrato.</small>
+          </fieldset>
+        </div>
+        <div class="results" id="al-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "Con el <b>valor del índice</b>, el alquiler nuevo es el alquiler actual multiplicado por el cociente entre el índice al final y al inicio del período. Con las <b>variaciones mensuales</b>, cada mes se multiplica por (1 + variación ÷ 100): los aumentos se acumulan, no se suman.",
+        "Por ejemplo, tres meses de 2,5% no dan 7,5% sino 7,69%. Las fechas exactas del índice (qué mes se toma como inicio y cuál como final) las define tu contrato.",
+    ], "Alquiler nuevo = alquiler actual × índice final ÷ índice inicial = alquiler actual × (1 + v₁) × (1 + v₂) × … × (1 + vₙ)")
+    fuentes = (f"Última revisión: {REVISION2}. Los valores del índice y las variaciones que aparecen son solo un ejemplo. "
+               f"El ICL lo publica el {LINK_BCRA}; el IPC y el CVS, el {LINK_INDEC}. El índice, la frecuencia y las fechas de cálculo son las que pactaron las partes en el contrato.")
+    faqs = [
+        ("¿Cómo se calcula el aumento del alquiler por IPC?", "Se toman las variaciones mensuales del IPC del período que dice el contrato y se acumulan: cada mes se multiplica por (1 + variación). El alquiler nuevo es el actual por ese factor acumulado."),
+        ("¿Qué es el ICL?", "El Índice para Contratos de Locación lo publica el BCRA a diario. Para actualizar con ICL se divide el valor del índice en la fecha de actualización por el valor en la fecha de inicio del período, y se multiplica por el alquiler."),
+        ("¿Cada cuánto se actualiza el alquiler?", "Lo que diga el contrato. Los períodos más comunes son 3, 4, 6 o 12 meses. Revisá también qué índice se usa y qué meses se toman."),
+        ("¿Por qué no se suman los porcentajes de cada mes?", "Porque cada aumento se aplica sobre el valor ya aumentado. Sumarlos da un resultado un poco menor que el real; la calculadora los acumula como corresponde."),
+    ]
+    return pagina_herramienta("calculadora-de-actualizacion-de-alquiler", cuerpo, faqs,
+                              [("Calculadora de cuotas o contado", "recursos/calculadora-cuotas-o-contado/")],
+                              "Resultado orientativo, calculado con los valores que cargás. El monto que corresponde lo define tu contrato; ante una diferencia, consultá con un profesional o con tu inmobiliaria.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-de-plazo-fijo", "calculadora-de-sueldo-neto"))
+
+
+# ---------- 25. Impuestos por paquetería (México) ----------
+def paqueteria():
+    cuerpo = f'''      <section class="tool split" data-tool="paqueteria">
+        <div class="inputs">
+          <p class="tool-intro">Para compras en Amazon (Estados Unidos), Shein, Temu, AliExpress u otras tiendas del extranjero que llegan a México por paquetería o mensajería. Las reglas cambian según el país de origen y el valor del envío: ingresa los valores vigentes para tu caso.</p>
+          <div class="grid2">
+            <label class="fld">Valor de la mercancía (USD)<input id="pq-valor" type="number" min="0" step="any" value="80" inputmode="decimal"></label>
+            <label class="fld">Envío (USD)<input id="pq-envio" type="number" min="0" step="any" value="15" inputmode="decimal"></label>
+            <label class="fld">Tipo de cambio (pesos por dólar)<input id="pq-tc" type="number" min="0" step="any" placeholder="Cargando…" inputmode="decimal"><small id="pq-tc-nota">Se completa con un tipo de cambio de referencia; puedes cambiarlo.</small></label>
+            <label class="fld">Cargos de la paquetería (MXN)<input id="pq-cargos" type="number" min="0" step="any" value="0" inputmode="decimal"><small>Gestión aduanal, manejo u otros cargos que te cobren aparte.</small></label>
+          </div>
+          <fieldset class="rc-fs"><legend>Valores vigentes <small class="ej">valores de ejemplo, cámbialos</small></legend>
+            <div class="grid2">
+              <label class="fld">Franquicia (USD)<input id="pq-franq" type="number" min="0" step="any" value="50" inputmode="decimal">{ej("el SAT o la ANAM, según el país de origen", True)}</label>
+              <label class="fld">Tasa o impuesto sobre el envío (%)<input id="pq-tasa" type="number" min="0" step="any" value="19" inputmode="decimal">{ej("el SAT o la ANAM (tasa global o aranceles que apliquen)", True)}</label>
+              <label class="fld">Si supera la franquicia, se cobra sobre<select id="pq-base"><option value="tot">Todo el valor del envío</option><option value="exc">Solo lo que supera la franquicia</option></select></label>
+              <label class="fld">IVA aparte (%)<input id="pq-iva" type="number" min="0" step="any" value="0" inputmode="decimal"><small>Déjalo en 0 si la tasa ya incluye el IVA.</small></label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="results" id="pq-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "Se suma el valor de la mercancía y el envío: ese es el valor del paquete en dólares. Si no supera la franquicia, no se calcula impuesto. Si la supera, la tasa se aplica sobre todo el valor o solo sobre lo que excede la franquicia, según lo que elijas.",
+        "Si además corresponde IVA aparte, se calcula sobre la base gravada más la tasa. Todo se pasa a pesos mexicanos con el tipo de cambio y al final se suman los cargos de la paquetería.",
+    ], "Total = (mercancía + envío + tasa + IVA) × tipo de cambio + cargos de la paquetería")
+    fuentes = (f"Última revisión: {REVISION2}. La franquicia y la tasa de ejemplo no son necesariamente las vigentes: cambian por decreto y según el país de origen (no es lo mismo un envío desde Estados Unidos o Canadá que desde China). "
+               f"Consulta los valores vigentes en el {LINK_SAT} y en la {LINK_ANAM}. Tipo de cambio de referencia: {LINK_ERAPI} (fuente no oficial); el tipo de cambio FIX lo publica {LINK_BANXICO}.")
+    faqs = [
+        ("¿Cuánto pago de impuestos por una compra en Shein o Temu en México?", "Depende del valor del paquete, del país de origen y de la tasa vigente. Ingresa el valor y el envío en dólares, la franquicia y la tasa que aplican hoy: la calculadora te muestra el impuesto y el total en pesos. Revisa también si la tienda ya cobra los impuestos en el carrito."),
+        ("¿Por qué la calculadora trae valores de ejemplo?", "Para que veas cómo funciona. La franquicia y las tasas para envíos por paquetería cambiaron varias veces y dependen del país de origen; reemplázalos por los vigentes del SAT o la ANAM antes de usar el resultado."),
+        ("¿La franquicia incluye el envío?", "Normalmente se considera el valor total del paquete. Si en tu caso la franquicia se aplica solo a la mercancía, ingresa el envío en cero y súmalo en los cargos."),
+        ("¿Conviene comprar el mismo producto en México?", "Muchas veces sí, sobre todo si el producto ya está en Amazon México o Mercado Libre con envío local y garantía. Compara el total de la calculadora con el precio local."),
+    ]
+    return pagina_herramienta("calculadora-de-impuestos-por-paqueteria", cuerpo, faqs,
+                              [("Conversor de monedas", "recursos/conversor-de-monedas/")],
+                              "Resultado orientativo, calculado con los valores que ingresas. No reemplaza el cálculo de la paquetería ni de la aduana.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-de-impuestos-por-compras-en-el-exterior", "conversor-de-monedas"))
+
+
+# ---------- 26. Aguinaldo (Argentina y México) ----------
+def aguinaldo():
+    cuerpo = f'''      <section class="tool split" data-tool="aguinaldo">
+        <div class="inputs">
+          {seg_pais("agp", "ar")}
+          <div data-solo="ar">
+            <p class="tool-intro">El aguinaldo o Sueldo Anual Complementario (SAC) se cobra en dos cuotas: una por el primer semestre y otra por el segundo.</p>
+            <div class="grid2">
+              <label class="fld">Mejor sueldo bruto del semestre ($)<input id="ag-sueldo" type="number" min="0" step="any" value="900000" inputmode="decimal"><small>La remuneración mensual más alta del semestre.</small></label>
+              <label class="fld">Semestre<select id="ag-sem"><option value="1">Primero (enero a junio)</option><option value="2" selected>Segundo (julio a diciembre)</option></select></label>
+              <label class="fld">Año<input id="ag-anio" type="number" min="2000" max="2100" step="1" value="2026"></label>
+              <label class="fld">Días trabajados en el semestre<input id="ag-dias" type="number" min="0" max="184" step="1" value="184"><small id="ag-dias-nota">Si trabajaste el semestre completo, dejalo como está.</small></label>
+              <label class="fld">Aportes del trabajador (%)<input id="ag-ap" type="number" min="0" max="100" step="any" value="17" inputmode="decimal">{ej("ANSES o en tu recibo de sueldo (jubilación, obra social y PAMI)")}</label>
+            </div>
+          </div>
+          <div data-solo="mx" hidden>
+            <p class="tool-intro">En México, el aguinaldo se paga antes del 20 de diciembre. Si no trabajaste el año completo, te corresponde la parte proporcional.</p>
+            <div class="grid2">
+              <label class="fld">Salario mensual (MXN)<input id="ag-mx-sueldo" type="number" min="0" step="any" value="15000" inputmode="decimal"><small>Se toma el salario diario como el mensual ÷ 30.</small></label>
+              <label class="fld">Días de aguinaldo por año<input id="ag-mx-dias" type="number" min="0" max="365" step="1" value="15"><small class="ej">Ejemplo: la Ley Federal del Trabajo fija un mínimo; revisa tu contrato, muchas empresas dan más.</small></label>
+              <label class="fld">Días trabajados en el año<input id="ag-mx-trab" type="number" min="0" max="365" step="1" value="365"></label>
+              <label class="fld">Valor diario de la UMA (MXN)<input id="ag-mx-uma" type="number" min="0" step="any" value="113.14" inputmode="decimal">{ej("el INEGI", True)}</label>
+            </div>
+          </div>
+        </div>
+        <div class="results" id="ag-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "<b>Argentina:</b> el aguinaldo de cada semestre es la mitad de la mejor remuneración mensual del semestre. Si no trabajaste el semestre completo, se paga proporcional a los días trabajados sobre los días del semestre (181 o 182 en el primero, según el año, y 184 en el segundo). Del aguinaldo bruto se descuentan los aportes del trabajador.",
+        "<b>México:</b> el aguinaldo es el salario diario por los días de aguinaldo (la ley fija un mínimo de 15), proporcional a los días trabajados en el año. Una parte está exenta de ISR: hasta 30 veces el valor diario de la UMA. Lo que supera ese monto es la parte gravada; el ISR exacto depende de tu nómina y no se calcula acá.",
+    ], "Argentina: aguinaldo = mejor sueldo ÷ 2 × días trabajados ÷ días del semestre · México: aguinaldo = salario diario × días de aguinaldo × días trabajados ÷ 365; exento = 30 × UMA")
+    fuentes = (f"Última revisión: {REVISION2}. Los porcentajes de aportes y el valor de la UMA que aparecen son solo un ejemplo: consultá los vigentes en {LINK_ANSES} y {LINK_ARCA} (Argentina), "
+               f"y en el {LINK_INEGI_UMA} y el {LINK_SAT} (México).")
+    faqs = [
+        ("¿Cómo se calcula el aguinaldo en Argentina?", "Es el 50% de la mejor remuneración mensual del semestre. Si trabajaste menos tiempo, se calcula en proporción a los días trabajados. Al bruto se le descuentan los aportes (jubilación, obra social y PAMI)."),
+        ("¿Cómo se calcula el aguinaldo en México?", "Se multiplica el salario diario por los días de aguinaldo que te corresponden (mínimo 15 por ley) y, si no trabajaste todo el año, se toma la parte proporcional a los días trabajados."),
+        ("¿El aguinaldo paga impuestos?", "En Argentina, el aguinaldo tiene los mismos aportes que el sueldo y puede tener retención de Ganancias. En México, está exento de ISR hasta 30 veces la UMA diaria; lo que excede paga ISR según la tabla vigente."),
+        ("¿Cuándo se paga?", "En Argentina, la primera cuota vence el 30 de junio y la segunda el 18 de diciembre, con días hábiles de gracia. En México, se paga antes del 20 de diciembre. Verificá las fechas vigentes con tu empleador."),
+    ]
+    return pagina_herramienta("calculadora-de-aguinaldo", cuerpo, faqs,
+                              [("Calculadora de sueldo neto", "recursos/calculadora-de-sueldo-neto/")],
+                              "Resultado orientativo, calculado con los valores que cargás. No reemplaza la liquidación de tu empleador ni el asesoramiento de un contador.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-de-sueldo-neto", "calculadora-de-meta-de-ahorro"))
+
+
+# ---------- 27. Sueldo neto (Argentina y México) ----------
+def sueldo_neto():
+    cuerpo = f'''      <section class="tool split" data-tool="sueldo">
+        <div class="inputs">
+          {seg_pais("snp", "ar")}
+          <div data-solo="ar">
+            <p class="tool-intro">Para empleados en relación de dependencia. Cargá el sueldo bruto mensual y los porcentajes que figuran en tu recibo.</p>
+            <div class="grid2">
+              <label class="fld">Sueldo bruto mensual ($)<input id="sn-bruto" type="number" min="0" step="any" value="1200000" inputmode="decimal"></label>
+              <label class="fld">Jubilación (%)<input id="sn-jub" type="number" min="0" step="any" value="11" inputmode="decimal">{ej("ANSES o en tu recibo")}</label>
+              <label class="fld">Obra social (%)<input id="sn-os" type="number" min="0" step="any" value="3" inputmode="decimal">{ej("tu recibo")}</label>
+              <label class="fld">PAMI, Ley 19.032 (%)<input id="sn-pami" type="number" min="0" step="any" value="3" inputmode="decimal">{ej("ANSES o en tu recibo")}</label>
+              <label class="fld">Tope de la base de aportes ($)<input id="sn-tope" type="number" min="0" step="any" placeholder="Opcional" inputmode="decimal"><small>Solo si tu sueldo supera la base imponible máxima: cargá el valor vigente de ANSES o ARCA.</small></label>
+              <label class="fld">Cuota sindical (%)<input id="sn-sind" type="number" min="0" step="any" value="0" inputmode="decimal"><small>Si estás afiliado a un sindicato.</small></label>
+              <label class="fld">Ganancias u otras retenciones ($)<input id="sn-gan" type="number" min="0" step="any" value="0" inputmode="decimal"><small>Monto mensual, si te retienen.</small></label>
+            </div>
+          </div>
+          <div data-solo="mx" hidden>
+            <p class="tool-intro">Para trabajadores asalariados. El ISR se calcula con la fila de la tabla mensual del SAT que corresponde a tu sueldo.</p>
+            <div class="grid2">
+              <label class="fld">Sueldo bruto mensual (MXN)<input id="sn-mx-bruto" type="number" min="0" step="any" value="15000" inputmode="decimal"></label>
+              <label class="fld">Cuotas IMSS del trabajador (%)<input id="sn-mx-imss" type="number" min="0" step="any" value="2.4" inputmode="decimal"><small class="ej">Ejemplo aproximado: verifica tu recibo de nómina o el IMSS.</small></label>
+            </div>
+            <fieldset class="rc-fs"><legend>Tu fila de la tabla de ISR mensual <small class="ej">valores de ejemplo, cámbialos</small></legend>
+              <div class="grid3">
+                <label class="fld">Límite inferior (MXN)<input id="sn-mx-li" type="number" min="0" step="any" value="12935.83" inputmode="decimal"></label>
+                <label class="fld">Cuota fija (MXN)<input id="sn-mx-cf" type="number" min="0" step="any" value="1182.88" inputmode="decimal"></label>
+                <label class="fld">% sobre el excedente<input id="sn-mx-pc" type="number" min="0" step="any" value="17.92" inputmode="decimal"></label>
+              </div>
+              {ej("la tabla del artículo 96 de la Ley del ISR que publica el SAT (busca la fila donde cae tu sueldo)", True)}
+              <label class="fld">Subsidio para el empleo (MXN)<input id="sn-mx-sub" type="number" min="0" step="any" value="0" inputmode="decimal"><small>Si te corresponde según tu sueldo; figura en tu recibo de nómina.</small></label>
+            </fieldset>
+          </div>
+        </div>
+        <div class="results" id="sn-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "<b>Argentina:</b> al sueldo bruto se le restan los aportes del trabajador (jubilación, obra social y PAMI), que se calculan sobre el bruto o, si lo supera, sobre el tope de la base de aportes. Después se restan la cuota sindical y las retenciones que cargues, como Ganancias.",
+        "<b>México:</b> el ISR mensual es la cuota fija de tu fila de la tabla más el porcentaje sobre lo que tu sueldo supera el límite inferior. Al bruto se le restan el ISR y las cuotas del IMSS, y se suma el subsidio para el empleo si te corresponde.",
+    ], "Argentina: neto = bruto − aportes − cuota sindical − retenciones · México: ISR = cuota fija + (bruto − límite inferior) × %; neto = bruto − ISR − IMSS + subsidio")
+    fuentes = (f"Última revisión: {REVISION2}. Los porcentajes y la fila de la tabla de ISR son solo ejemplos: consultá los vigentes en {LINK_ANSES} y {LINK_ARCA} (Argentina), "
+               f"y en el {LINK_SAT} y el {LINK_IMSS} (México). Tu recibo de sueldo o de nómina es la mejor referencia.")
+    faqs = [
+        ("¿Cuánto me descuentan del sueldo bruto en Argentina?", "Los aportes habituales del trabajador son jubilación, obra social y PAMI, que suelen sumar alrededor del 17% del bruto. A eso se pueden sumar la cuota sindical y la retención de Ganancias, según tu caso."),
+        ("¿Cómo se calcula el ISR de mi sueldo en México?", "Busca en la tabla mensual del artículo 96 de la Ley del ISR la fila donde cae tu sueldo. El ISR es la cuota fija de esa fila más el porcentaje indicado sobre lo que tu sueldo supera el límite inferior."),
+        ("¿Por qué mi recibo no coincide exactamente?", "Porque el recibo puede incluir horas extra, bonos, ausencias, vales, otros descuentos o ajustes del mes. La calculadora es una referencia con los valores básicos que cargás."),
+        ("¿Sirve para monotributistas o trabajadores independientes?", "No. Está pensada para empleados en relación de dependencia (Argentina) o asalariados (México). Los independientes tienen otros regímenes de impuestos y aportes."),
+    ]
+    return pagina_herramienta("calculadora-de-sueldo-neto", cuerpo, faqs,
+                              [("Calculadora de aguinaldo", "recursos/calculadora-de-aguinaldo/")],
+                              "Resultado orientativo, calculado con los valores que cargás. No reemplaza tu recibo de sueldo ni el asesoramiento de un contador.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-de-aguinaldo", "calculadora-de-meta-de-ahorro"))
+
+
+TANDA2 = [("calculadora-de-cetes", cetes), ("calculadora-de-prestamos", prestamos), ("calculadora-de-meta-de-ahorro", meta_ahorro),
+          ("calculadora-de-plazo-fijo", plazo_fijo), ("calculadora-de-actualizacion-de-alquiler", alquiler),
+          ("calculadora-de-impuestos-por-paqueteria", paqueteria), ("calculadora-de-aguinaldo", aguinaldo), ("calculadora-de-sueldo-neto", sueldo_neto)]
+
+
 def main():
     escribir("recursos/index.html", portada())
     escribir("recursos/conversor-de-monedas/index.html", conversor())
@@ -1196,6 +1588,8 @@ def main():
                       ("calculadora-de-presupuesto-de-viaje", presupuesto_viaje), ("calculadora-de-nafta-para-viajes", nafta_viaje),
                       ("calculadora-de-propinas", propinas), ("calculadora-de-asado-por-persona", asado),
                       ("calculadora-de-consumo-de-yerba", yerba), ("calculadora-de-consumo-electrico", consumo_electrico)]:
+        escribir(f"recursos/{clave}/index.html", fn())
+    for clave, fn in TANDA2:
         escribir(f"recursos/{clave}/index.html", fn())
 
 

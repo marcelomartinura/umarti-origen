@@ -608,12 +608,20 @@
   "huella": "d19abbd3abd7e9b9f5a67309f175efcb"
  },
  "recursos/": {
-  "fecha": "2026-12-17",
-  "huella": "dd969486509fe15245918ee09713b82b"
+  "fecha": "2026-12-21",
+  "huella": "99e774268e299b1fc9f16dc5ccf90422"
  },
  "recursos/calculadora-cuotas-o-contado/": {
-  "fecha": "2026-12-17",
-  "huella": "96441ccaa3257c637fd9edd9664767b6"
+  "fecha": "2026-12-21",
+  "huella": "5e304a8c8acc510f2756be8f4b44ca58"
+ },
+ "recursos/calculadora-de-actualizacion-de-alquiler/": {
+  "fecha": "2026-12-21",
+  "huella": "46c7afc1197490786967b757f214cd17"
+ },
+ "recursos/calculadora-de-aguinaldo/": {
+  "fecha": "2026-12-21",
+  "huella": "658b49635c725fb8e080f3a040be8908"
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-21",
@@ -622,6 +630,10 @@
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
   "huella": "37b56dd9bc87b6b913bbcff371a0eff7"
+ },
+ "recursos/calculadora-de-cetes/": {
+  "fecha": "2026-12-21",
+  "huella": "770ea0754200a915659084561167a55a"
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-21",
@@ -639,17 +651,33 @@
   "fecha": "2026-12-17",
   "huella": "7a3eb5ebcdccba99531a7a2a52cfe77e"
  },
+ "recursos/calculadora-de-impuestos-por-paqueteria/": {
+  "fecha": "2026-12-21",
+  "huella": "c52461326c8cd1755805192073602aec"
+ },
  "recursos/calculadora-de-interes-compuesto/": {
-  "fecha": "2026-12-17",
-  "huella": "fd4c0de0490a60f165bfbc445f40a4a6"
+  "fecha": "2026-12-21",
+  "huella": "ab237fca1bf51cd5240bfd738c3c74c9"
+ },
+ "recursos/calculadora-de-meta-de-ahorro/": {
+  "fecha": "2026-12-21",
+  "huella": "b6fee9ac0bf9e45e95457a3a209cc091"
  },
  "recursos/calculadora-de-nafta-para-viajes/": {
   "fecha": "2026-12-20",
   "huella": "94c6d816e6c03e69e397b1be99b3d241"
  },
+ "recursos/calculadora-de-plazo-fijo/": {
+  "fecha": "2026-12-21",
+  "huella": "b68cb3bc250e51191f389877718cdb27"
+ },
  "recursos/calculadora-de-precio-y-margen/": {
   "fecha": "2026-12-17",
   "huella": "f8b4a7e299fccfb26e477cc5fc1ed5d1"
+ },
+ "recursos/calculadora-de-prestamos/": {
+  "fecha": "2026-12-21",
+  "huella": "426ea3da358f10852649e662cc7023f6"
  },
  "recursos/calculadora-de-presupuesto-de-viaje/": {
   "fecha": "2026-12-19",
@@ -658,6 +686,10 @@
  "recursos/calculadora-de-propinas/": {
   "fecha": "2026-12-17",
   "huella": "4a11242c1ec1f12a01399585e0456ff2"
+ },
+ "recursos/calculadora-de-sueldo-neto/": {
+  "fecha": "2026-12-21",
+  "huella": "5dc59bd457297254f0fe0056b5492a16"
  },
  "recursos/calculadora-dolar-tarjeta/": {
   "fecha": "2026-12-17",
