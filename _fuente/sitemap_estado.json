@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-21",
-  "huella": "0a2d19f448c4a1d7e8ba3b3e2aeefc2d"
+  "huella": "c70f385ba26dcb8f000f2f43aaeb013c"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-21",
@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-21",
-  "huella": "3f0036bd6cb3345bccb5f02892ccbefe"
+  "huella": "23876f4cdb6aaab996fa132ea68316e7"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,23 +29,23 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-21",
-  "huella": "1ba7d27d77de1eacf56ecf0b09c19d89"
+  "huella": "25aeb33eeca9f62de72963b54637cbe8"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-21",
   "huella": "a5c5eb0050bebc12d1484592603fb5e3"
  },
  "argentina/tienda/herramientas-y-jardin/": {
-  "fecha": "2026-12-20",
-  "huella": "78f1c41a633fcb694d8c5f2421369d80"
+  "fecha": "2026-12-21",
+  "huella": "b19707ba34cbfc99d016f1dcb4232d8a"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-21",
-  "huella": "36593bd6ed695be75f17f2535e156315"
+  "huella": "b5cfabc240cccc6e9e376e5e7327d7da"
  },
  "argentina/tienda/limpieza-e-higiene/": {
-  "fecha": "2026-12-20",
-  "huella": "d886fa3b60bb300fc117956a401f313f"
+  "fecha": "2026-12-21",
+  "huella": "a59f2e521aceb8666d1ac19505b35015"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-21",
-  "huella": "a62a23e2fa58537e18174fbdaf7f885b"
+  "huella": "b7770a9fb4dbf46da384ef9d56df16bf"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-21",
-  "huella": "db75f73375de402a1eef5552dc941a2b"
+  "huella": "2a0f07acf226fa49bca4fed404c4c564"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -101,7 +101,7 @@
  },
  "blog/": {
   "fecha": "2026-12-21",
-  "huella": "6f247a2694341f5f96fc60076f658738"
+  "huella": "715b2089c8c05f9e400b175c7d75aa75"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-21",
@@ -616,8 +616,8 @@
   "huella": "96441ccaa3257c637fd9edd9664767b6"
  },
  "recursos/calculadora-de-asado-por-persona/": {
-  "fecha": "2026-12-20",
-  "huella": "a143982fa9c4c04a6dd49405a19e0cc8"
+  "fecha": "2026-12-21",
+  "huella": "7e123ecfbe0471329e9a5fc0f7a68c60"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
