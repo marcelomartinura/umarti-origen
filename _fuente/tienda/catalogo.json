@@ -390,6 +390,24 @@
    "estado": "Publicado"
   },
   {
+   "codigo": "UM-0019",
+   "nombre": "Bicicleta Mtb Overtech R29 Q3 Con Suspensión Tamaño Del Cuadro L Negro/rojo/blanco",
+   "categoria": "Deportes y aire libre",
+   "subcategoria": "Bicicletas",
+   "url_afiliado": "https://meli.la/1oXmPL6",
+   "plataforma_afiliado": "ml-ar",
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_852618-MLA117527798083_092026-P.webp"
+   ],
+   "precio_ars": 242249,
+   "precio_mxn": null,
+   "precio_usd": null,
+   "tienda_ar": true,
+   "tienda_mx": false,
+   "international": false,
+   "estado": "Publicado"
+  },
+  {
    "codigo": "UM-0021",
    "nombre": "Freidora de Aire Cuk By Gadnic Doble Canasto Antiadherente 9 Litros 2000W Panel Digital",
    "categoria": "Hogar y Cocina",
@@ -417,7 +435,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_946169-MLA99485295630_112025-P.webp"
    ],
-   "precio_ars": 90073,
+   "precio_ars": 199999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -471,7 +489,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_716624-MLA99529730226_122025-P.webp"
    ],
-   "precio_ars": 40045,
+   "precio_ars": 29490,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -651,7 +669,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_768523-MLA118797538118_102026-P.webp"
    ],
-   "precio_ars": 32999,
+   "precio_ars": 26999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -777,7 +795,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_996568-MLA99450790078_112025-P.webp"
    ],
-   "precio_ars": 56900,
+   "precio_ars": 75490,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -903,7 +921,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_892599-MLA99932689701_112025-P.webp"
    ],
-   "precio_ars": 4399,
+   "precio_ars": 6667,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -957,7 +975,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_760342-MLA99901254037_112025-P.webp"
    ],
-   "precio_ars": 11899,
+   "precio_ars": 13199,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1065,7 +1083,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_805859-MLA98002586133_112025-P.webp"
    ],
-   "precio_ars": 9303,
+   "precio_ars": 7974,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1083,7 +1101,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_693135-MLA99915378143_112025-P.webp"
    ],
-   "precio_ars": 7539,
+   "precio_ars": 8411,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1281,7 +1299,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_650474-MLA96140230597_102025-P.webp"
    ],
-   "precio_ars": 24327,
+   "precio_ars": 24699,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1389,7 +1407,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_731059-MLA99818418641_112025-P.webp"
    ],
-   "precio_ars": 17400,
+   "precio_ars": 12155,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
