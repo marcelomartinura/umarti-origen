@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-21",
-  "huella": "2d9f5052346764c9f9c744bee9c2c6e0"
+  "huella": "b64bb24e4a69aeb8147bd46819cd3637"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-21",
@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-21",
-  "huella": "9d85c26d49d7d8fe42823114709d4baa"
+  "huella": "99f0e5b94b43c54c4bbf3076ed5e383e"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,11 +29,11 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-21",
-  "huella": "fdd01e659b8deb5a21305f03574454dc"
+  "huella": "bad0290f249dda6d610ed910b4db164b"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-21",
-  "huella": "1ba1b54e3ec782e50965c38e0aa88c42"
+  "huella": "8062bf78dc0f4e497f3e389df55e9b82"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-21",
@@ -45,7 +45,7 @@
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-21",
-  "huella": "8f7089eb949aa5a1ddc2ec17b322e1d2"
+  "huella": "f0a3fa3f77189c8982f6a717134a96cb"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-21",
-  "huella": "9609fd4ff4c29550f703213ecc66edfb"
+  "huella": "375b2b77db07c17d66d07a3ba90faff9"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-21",
-  "huella": "2a0f07acf226fa49bca4fed404c4c564"
+  "huella": "526d6e908dec9f6a7d1dc7bcc53663f3"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -97,7 +97,7 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-21",
-  "huella": "44e74a8fe134b90f98968f10d7db9bd6"
+  "huella": "15d361cbc5ce8d87200e9da0e77828bc"
  },
  "blog/": {
   "fecha": "2026-12-21",
@@ -625,7 +625,7 @@
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-21",
-  "huella": "7e123ecfbe0471329e9a5fc0f7a68c60"
+  "huella": "a143982fa9c4c04a6dd49405a19e0cc8"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -637,7 +637,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-21",
-  "huella": "12083f63e1e79c70bee4f91310d09357"
+  "huella": "944807f98b6547022d2e0445c4c52172"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
