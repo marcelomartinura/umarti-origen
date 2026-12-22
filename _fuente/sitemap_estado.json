@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-22",
-  "huella": "1e4c12cb177d88cc9fa09b394a2f9197"
+  "huella": "d3300109522c5dab21d523a61ba42180"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-22",
-  "huella": "ecce482508b11c43c944446cd3925406"
+  "huella": "0ccc00fdc922696aff876c2e794e5742"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-22",
@@ -37,7 +37,7 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-22",
-  "huella": "9bd032aeef9c6ba7fd9eb175929bb4d5"
+  "huella": "349c2c7e9448f9f7e52c589571441a8c"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-22",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-22",
-  "huella": "9eb00a39d0ea6eca2b5f5eb84462b40b"
+  "huella": "8a505794faa53209011f2f3311f1f233"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -97,7 +97,7 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-22",
-  "huella": "32f85c1582a95a316a17e077e775ca18"
+  "huella": "19d1007052cdde0d833d8c828f1f29d4"
  },
  "blog/": {
   "fecha": "2026-12-22",
@@ -637,7 +637,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-22",
-  "huella": "ad97509ae76b78fb62a3dfca544aa387"
+  "huella": "13f16a054edc09d5c16588ad3730a404"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
