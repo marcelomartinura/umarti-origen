@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-22",
-  "huella": "d3300109522c5dab21d523a61ba42180"
+  "huella": "21272a5b86e385970480ac9b197fdb87"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-22",
-  "huella": "0ccc00fdc922696aff876c2e794e5742"
+  "huella": "4a2e787b26d967bf0a11f3ce1e1e6d25"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-22",
@@ -37,15 +37,15 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-22",
-  "huella": "349c2c7e9448f9f7e52c589571441a8c"
+  "huella": "b99452c95c4417ea023c41d9d6cc2909"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-22",
-  "huella": "6aeb552171491b8a5789c7f888fd35f3"
+  "huella": "a92c0f77161f9f43f87bfe161896147e"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-22",
-  "huella": "7e13d4aabf003b321dbca598eb6869c8"
+  "huella": "8f7089eb949aa5a1ddc2ec17b322e1d2"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -72,8 +72,8 @@
   "huella": "3f1902071c34099be7fd65da6c8a918e"
  },
  "argentina/tienda/moda/": {
-  "fecha": "2026-12-20",
-  "huella": "fa0dc6f906097b9381318b295ed85a22"
+  "fecha": "2026-12-22",
+  "huella": "d7d72bfb9847d019fc0d4b3e66ecb2c9"
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2026-12-19",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-22",
-  "huella": "8a505794faa53209011f2f3311f1f233"
+  "huella": "fa30227ea3101975cb863a62361ed3a0"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-22",
-  "huella": "526d6e908dec9f6a7d1dc7bcc53663f3"
+  "huella": "2e16a0729bac387d98b4ed36dd28ccce"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -97,11 +97,11 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-22",
-  "huella": "19d1007052cdde0d833d8c828f1f29d4"
+  "huella": "32f85c1582a95a316a17e077e775ca18"
  },
  "blog/": {
   "fecha": "2026-12-22",
-  "huella": "715b2089c8c05f9e400b175c7d75aa75"
+  "huella": "6f247a2694341f5f96fc60076f658738"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-22",
@@ -625,7 +625,7 @@
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-22",
-  "huella": "f0c3118928b61f1acd51c1fbae1d3863"
+  "huella": "119356f4000b9382af394993a7c6338f"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
