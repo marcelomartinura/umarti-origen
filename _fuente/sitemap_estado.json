@@ -1,7 +1,7 @@
 {
  "": {
-  "fecha": "2026-12-21",
-  "huella": "bfb41c07de9337fb310981b2a04a0f0d"
+  "fecha": "2026-12-22",
+  "huella": "9f361d6edb2ddfee4c1fc2f178ad21ee"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-17",
@@ -20,24 +20,24 @@
   "huella": "06de7de9e964f59716d5e91e5f8a06cb"
  },
  "argentina/tienda/bebidas/": {
-  "fecha": "2026-12-21",
-  "huella": "99f0e5b94b43c54c4bbf3076ed5e383e"
+  "fecha": "2026-12-22",
+  "huella": "8ff2f13740ceb09c292242967106763f"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
   "huella": "7b8d37563a7744e765a238769d654dba"
  },
  "argentina/tienda/cafe-te-y-mate/": {
-  "fecha": "2026-12-21",
-  "huella": "21acb6a1415483e794e8de923b01b095"
+  "fecha": "2026-12-22",
+  "huella": "edcd29bac783e3216a1b7524ab4001a9"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
-  "fecha": "2026-12-21",
-  "huella": "8062bf78dc0f4e497f3e389df55e9b82"
+  "fecha": "2026-12-22",
+  "huella": "1ba1b54e3ec782e50965c38e0aa88c42"
  },
  "argentina/tienda/herramientas-y-jardin/": {
-  "fecha": "2026-12-21",
-  "huella": "eb4678431a3228ea8816898a881c34f9"
+  "fecha": "2026-12-22",
+  "huella": "9bd032aeef9c6ba7fd9eb175929bb4d5"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-21",
@@ -80,28 +80,28 @@
   "huella": "a88cf88d1905e83616635ce64d6ec610"
  },
  "argentina/tienda/productos/": {
-  "fecha": "2026-12-21",
-  "huella": "375b2b77db07c17d66d07a3ba90faff9"
+  "fecha": "2026-12-22",
+  "huella": "f8bf31b499b2e0ac3e4c08b1ebffd881"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
   "huella": "0e8bcf077341f82a5b89889fbeca5072"
  },
  "argentina/tienda/salud-y-bienestar/": {
-  "fecha": "2026-12-21",
-  "huella": "890fe1ad0b6e2ea6363721a65f0afb8f"
+  "fecha": "2026-12-22",
+  "huella": "cfcb00babe1a8f0219d95d760ed898c6"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
   "huella": "96dabd9cbdbfb375321627da9100e82e"
  },
  "argentina/tienda/tecnologia/": {
-  "fecha": "2026-12-21",
-  "huella": "15d361cbc5ce8d87200e9da0e77828bc"
+  "fecha": "2026-12-22",
+  "huella": "19d1007052cdde0d833d8c828f1f29d4"
  },
  "blog/": {
-  "fecha": "2026-12-21",
-  "huella": "4ef6ddc3976a984223757c6b343fea51"
+  "fecha": "2026-12-22",
+  "huella": "5e28e0a2a4b690d8a3361215c4c927c2"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-21",
@@ -568,8 +568,8 @@
   "huella": "560dbef8555c3ca59113d1bdba7c4a0d"
  },
  "cupones/": {
-  "fecha": "2026-12-21",
-  "huella": "c8a5e51993416748cefe9cbb63bcbd54"
+  "fecha": "2026-12-22",
+  "huella": "ff57bc77afaff16acbe8452804a47062"
  },
  "hub/": {
   "fecha": "2026-12-17",
@@ -624,8 +624,8 @@
   "huella": "658b49635c725fb8e080f3a040be8908"
  },
  "recursos/calculadora-de-asado-por-persona/": {
-  "fecha": "2026-12-21",
-  "huella": "a143982fa9c4c04a6dd49405a19e0cc8"
+  "fecha": "2026-12-22",
+  "huella": "50a45248f32c7fabb2c330b69ffb0792"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -636,8 +636,8 @@
   "huella": "770ea0754200a915659084561167a55a"
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
-  "fecha": "2026-12-21",
-  "huella": "944807f98b6547022d2e0445c4c52172"
+  "fecha": "2026-12-22",
+  "huella": "63ea3781bb1b54ca06cf655ed5f50d82"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
