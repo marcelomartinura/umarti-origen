@@ -1,7 +1,7 @@
 {
  "": {
   "fecha": "2026-12-22",
-  "huella": "5d9745d01572512bce433cffe4d045b5"
+  "huella": "630315673ab8961420fc3e6dbc5d6c59"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-17",
@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-22",
-  "huella": "97f0a1a8fb0943978118dfd74d8346cf"
+  "huella": "9e9208579f5dca206941e66bda5a09be"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-22",
@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-22",
-  "huella": "21272a5b86e385970480ac9b197fdb87"
+  "huella": "f9b6990b274ba1c89f14af79b05ae440"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,23 +29,23 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-22",
-  "huella": "4a2e787b26d967bf0a11f3ce1e1e6d25"
+  "huella": "031f732f2bf82c0f13888e3ea95237a5"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-22",
-  "huella": "1ba1b54e3ec782e50965c38e0aa88c42"
+  "huella": "b0d8c64607ff96ba323806cf1ff51d11"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-22",
-  "huella": "b99452c95c4417ea023c41d9d6cc2909"
+  "huella": "11a7e2dc88f14cc57ffe2ae6deac103d"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-22",
-  "huella": "a92c0f77161f9f43f87bfe161896147e"
+  "huella": "6aeb552171491b8a5789c7f888fd35f3"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-22",
-  "huella": "8f7089eb949aa5a1ddc2ec17b322e1d2"
+  "huella": "cf0d9deb86a824535d0bc879ca77ddad"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -73,15 +73,15 @@
  },
  "argentina/tienda/moda/": {
   "fecha": "2026-12-22",
-  "huella": "d7d72bfb9847d019fc0d4b3e66ecb2c9"
+  "huella": "7daa5d59c6a80989319568004201e32a"
  },
  "argentina/tienda/productos-para-viajes/": {
-  "fecha": "2026-12-19",
-  "huella": "a88cf88d1905e83616635ce64d6ec610"
+  "fecha": "2026-12-22",
+  "huella": "a385452deff68b0161f2b3b88ef4c514"
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-22",
-  "huella": "fa30227ea3101975cb863a62361ed3a0"
+  "huella": "e9c87a7e83e0386de2639debdfa473d7"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-22",
-  "huella": "2e16a0729bac387d98b4ed36dd28ccce"
+  "huella": "00611698dd93a9bb11d90df2eebdd48a"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -97,7 +97,7 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-22",
-  "huella": "32f85c1582a95a316a17e077e775ca18"
+  "huella": "e363366c5c9975f707486b4eb9218d84"
  },
  "blog/": {
   "fecha": "2026-12-22",
@@ -625,7 +625,7 @@
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-22",
-  "huella": "119356f4000b9382af394993a7c6338f"
+  "huella": "d54fad79e46b448564d2247ece6ded9f"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -637,7 +637,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-22",
-  "huella": "13f16a054edc09d5c16588ad3730a404"
+  "huella": "fbe70edc42180b12362f90644473a597"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
@@ -664,8 +664,8 @@
   "huella": "b6fee9ac0bf9e45e95457a3a209cc091"
  },
  "recursos/calculadora-de-nafta-para-viajes/": {
-  "fecha": "2026-12-20",
-  "huella": "94c6d816e6c03e69e397b1be99b3d241"
+  "fecha": "2026-12-22",
+  "huella": "1309e5d8fd1128472d483b919f1c3e6f"
  },
  "recursos/calculadora-de-plazo-fijo/": {
   "fecha": "2026-12-21",
@@ -680,8 +680,8 @@
   "huella": "426ea3da358f10852649e662cc7023f6"
  },
  "recursos/calculadora-de-presupuesto-de-viaje/": {
-  "fecha": "2026-12-19",
-  "huella": "b08c1f056d7add110e809715260f13d5"
+  "fecha": "2026-12-22",
+  "huella": "43ff9f4a2f6e4be123c44319f24e7e75"
  },
  "recursos/calculadora-de-propinas/": {
   "fecha": "2026-12-17",
@@ -721,7 +721,7 @@
  },
  "viajes/": {
   "fecha": "2026-12-22",
-  "huella": "65c8905140396750ae1cd6436ea656a0"
+  "huella": "c4adf6da05d0a268f0da6c08cf1c177d"
  },
  "viajes/argentina/": {
   "fecha": "2026-12-19",
