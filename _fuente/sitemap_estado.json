@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-23",
-  "huella": "9dd6e61e2243ab2fd743988b41732ade"
+  "huella": "f66adf630637ede10afdb56ce875e6bd"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-23",
@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-23",
-  "huella": "cbdbcc18b5f8f12fecd95e2ec847e630"
+  "huella": "abf9800a806e885bc65247d93e76f1ee"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,11 +29,11 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-23",
-  "huella": "9ffb30ba1a7fc92911e2e1cb4e1574e6"
+  "huella": "ccff4915fbf8f57fb6c940345ad3277a"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-23",
-  "huella": "888d82cf1bf9a165d5f8b5b8a3622dd8"
+  "huella": "fc52fa3f6f315f3bb56da8e909d357e7"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-23",
@@ -44,8 +44,8 @@
   "huella": "6aeb552171491b8a5789c7f888fd35f3"
  },
  "argentina/tienda/limpieza-e-higiene/": {
-  "fecha": "2026-12-22",
-  "huella": "3495655da0b98202343d295f133356d3"
+  "fecha": "2026-12-23",
+  "huella": "a70ea1188a1c6e9b3d62f527d6d9f754"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-23",
-  "huella": "cd95dc4a4f8694b5a286decad32f97fa"
+  "huella": "6ef9990f30eb5b2ec83ca380b719612f"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -625,7 +625,7 @@
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-23",
-  "huella": "deee9c9cd763d0d77c7e9601d9c7ac9d"
+  "huella": "5dc470fa641f5cda5de95d830ab7136c"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
