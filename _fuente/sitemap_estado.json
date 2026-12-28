@@ -13,15 +13,15 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-28",
-  "huella": "f02f14857921fafe977bcae8640c4165"
+  "huella": "2972ea8c1b1e92744cf7ddd60a1ab7fc"
  },
  "argentina/tienda/articulos-regionales/": {
-  "fecha": "2026-12-26",
-  "huella": "ab7d2718094197d45ad4f8ceae713e06"
+  "fecha": "2026-12-28",
+  "huella": "afb0a5ef31b88ed08a7cca37716e3c86"
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-28",
-  "huella": "c3a2828297f24285d6bb1c9c2780bdd5"
+  "huella": "5eec86f62419945cbd9c4667c145325e"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-28",
-  "huella": "e73282a62fd4fa5936d383f9b6f0c943"
+  "huella": "b72e6f6a93c2d8466d81f8f3bdca7392"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-27",
@@ -37,11 +37,11 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-28",
-  "huella": "cf70593e8d521d22ebb398acdd8066b2"
+  "huella": "5e362eb00b2c10ad16d503bd75092fb0"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-28",
-  "huella": "d008130654d8e044235925ba0ae4b80a"
+  "huella": "96102713bbbe93710ac89c3368d62bb3"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-28",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-28",
-  "huella": "e153005703e836844544726c463e60c6"
+  "huella": "63ccced0c88f4dd3b5a0029341cf5f1a"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-28",
-  "huella": "00611698dd93a9bb11d90df2eebdd48a"
+  "huella": "526d6e908dec9f6a7d1dc7bcc53663f3"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
