@@ -1,6 +1,25 @@
 /* Generado por _fuente/construir_blog.py. Lo usa la Tienda para mostrar las notas de cada categoría. */
 window.BLOG_INDICE = [
  {
+  "slug": "feria-de-san-telmo-artesanias-tango-y-mate",
+  "titulo": "La Feria de San Telmo: artesanías, tango y mate en un domingo porteño",
+  "resumen": "Fui a la Feria de San Telmo en diciembre y me encontré con cientos de puestos de artesanías, tango en la calle, mate en cada esquina y gente de todo el mundo. Qué comprar, dónde comer y por qué vale la pena recorrerla sin apuro.",
+  "seccion": "opinion",
+  "categoria": "",
+  "subcategoria": "",
+  "tema": "Experiencias",
+  "fecha": "2026-12-28",
+  "tags": [
+   "buenos aires",
+   "san telmo",
+   "ferias",
+   "artesanías",
+   "argentina",
+   "viajes"
+  ],
+  "url": "blog/feria-de-san-telmo-artesanias-tango-y-mate/"
+ },
+ {
   "slug": "como-comprar-en-temu-shein-o-amazon-desde-argentina",
   "titulo": "Cómo comprar en Temu, Shein o Amazon desde Argentina sin sorpresas",
   "resumen": "Envíos, aduana, impuestos y devoluciones: qué revisar antes de comprar en Temu, Shein o Amazon desde Argentina para que el precio final no te sorprenda.",
