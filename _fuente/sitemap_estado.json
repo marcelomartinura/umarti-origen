@@ -29,11 +29,11 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-29",
-  "huella": "edd12920ab2c12aafd01eb62bae6a110"
+  "huella": "37456aa90da4375e9b3c5ebc1bf1fd34"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-29",
-  "huella": "e45baa10a489cad2fbada3be39b82d2b"
+  "huella": "72e5a2e95f40a8b4221dd31bd50ce4a0"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-28",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-29",
-  "huella": "29257ac946e3021ff14fc97072ed8506"
+  "huella": "e8ee5a46958a897be8a8787661a2cdf3"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -96,8 +96,8 @@
   "huella": "96dabd9cbdbfb375321627da9100e82e"
  },
  "argentina/tienda/tecnologia/": {
-  "fecha": "2026-12-28",
-  "huella": "ac2a0c0be4708fa35a2f7f0cf1b2d1fa"
+  "fecha": "2026-12-29",
+  "huella": "8b626a1efaa7c44cbe84107af19d3fe7"
  },
  "blog/": {
   "fecha": "2026-12-29",
@@ -637,7 +637,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-29",
-  "huella": "7ea8adbc7bb824317da2b0cfae10a40d"
+  "huella": "e741d869ff6559e9cb7cafb4327852a6"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
@@ -664,8 +664,8 @@
   "huella": "b6fee9ac0bf9e45e95457a3a209cc091"
  },
  "recursos/calculadora-de-nafta-para-viajes/": {
-  "fecha": "2026-12-28",
-  "huella": "e5bb4c74bc0e40d3c1ce710af8afadcf"
+  "fecha": "2026-12-29",
+  "huella": "5cae9b3441dbf14a330898a25830c0b3"
  },
  "recursos/calculadora-de-plazo-fijo/": {
   "fecha": "2026-12-21",
