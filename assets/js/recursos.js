@@ -905,6 +905,41 @@
     on(['sn-bruto', 'sn-jub', 'sn-os', 'sn-pami', 'sn-tope', 'sn-sind', 'sn-gan', 'sn-mx-bruto', 'sn-mx-imss', 'sn-mx-li', 'sn-mx-cf', 'sn-mx-pc', 'sn-mx-sub'], calc); calc();
   })();
 
+  /* ---------- 28. Vacaciones ---------- */
+  if ($('[data-tool="vacaciones"]')) (function () {
+    var pais = 'ar';
+    paisSeg('vacaciones', 'vcp', function (v) { pais = v; calc(); });
+    function diasAr(a) { return a < 5 ? 14 : a < 10 ? 21 : a < 20 ? 28 : 35; }
+    function diasMx(a) { if (a < 1) return 12; if (a <= 5) return 12 + (a - 1) * 2; return 22 + Math.floor((a - 6) / 5) * 2; }
+    function calc() {
+      var html;
+      if (pais === 'ar') {
+        var mitad = $('#vc-mitad').value === 'si';
+        $('#vc-trab-fld').hidden = mitad;
+        var a = Math.max(0, Math.floor(num('vc-anios'))), s = num('vc-sueldo');
+        var dias = mitad ? diasAr(a) : Math.floor(entre(num('vc-trab'), 0, 366) / 20);
+        var pago = s / 25 * dias, plus = (s / 25 - s / 30) * dias, ap = pago * num('vc-ap') / 100;
+        html = '<div class="res-hero"><small>Días de vacaciones</small><b>' + dias + ' días corridos</b><span>pago bruto: ' + pesos(pago, 2) + '</span></div>' +
+          kv([['Antigüedad', a + (a === 1 ? ' año' : ' años')], ['Valor de cada día (sueldo ÷ 25)', pesos(s / 25, 2)], ['Pago de vacaciones bruto', pesos(pago, 2)],
+              ['Plus vacacional (frente a sueldo ÷ 30)', pesos(plus, 2)], ['Aportes', '− ' + pesos(ap, 2), 'neg'], ['Pago de vacaciones neto', pesos(pago - ap, 2), 'big']]) +
+          '<p class="res-note">' + (mitad ? 'Se cobran al comenzar las vacaciones. El período para tomarlas va del 1 de octubre al 30 de abril, salvo acuerdo.' : 'Como trabajaste menos de la mitad de los días hábiles del año, te corresponde 1 día cada 20 días trabajados.') + '</p>';
+      } else {
+        var an = Math.max(0, Math.floor(num('vc-mx-anios')));
+        $('#vc-mx-meses-fld').hidden = an >= 1;
+        var d = an >= 1 ? diasMx(an) : 12 * entre(num('vc-mx-meses'), 0, 11) / 12;
+        var diario = num('vc-mx-sueldo') / 30, pago = diario * d, prima = pago * num('vc-mx-prima') / 100;
+        var ex = 15 * num('vc-mx-uma'), exenta = Math.min(prima, ex), grav = Math.max(0, prima - ex);
+        html = '<div class="res-hero"><small>Días de vacaciones</small><b>' + nf(an >= 1 ? 0 : 1).format(d) + ' días</b><span>vacaciones + prima: $ ' + plata(pago + prima, 2) + '</span></div>' +
+          kv([['Años de servicio', an >= 1 ? String(an) : 'menos de 1 (proporcional)'], ['Salario diario', '$ ' + plata(diario, 2)], ['Pago por los días de vacaciones', '$ ' + plata(pago, 2)],
+              ['Prima vacacional', '$ ' + plata(prima, 2)], ['Prima exenta de ISR (hasta 15 UMA)', '$ ' + plata(exenta, 2)], ['Prima gravada', '$ ' + plata(grav, 2)], ['Total bruto', '$ ' + plata(pago + prima, 2), 'big']]) +
+          '<p class="res-note">' + (an >= 1 ? 'Al menos 12 días se disfrutan de forma continua; el resto puedes repartirlo como prefieras.' : 'Antes del primer año, si termina la relación laboral, se pagan las vacaciones en proporción al tiempo trabajado.') + '</p>';
+      }
+      $('#vc-out').innerHTML = html;
+    }
+    on(['vc-anios', 'vc-sueldo', 'vc-mitad', 'vc-trab', 'vc-ap', 'vc-mx-anios', 'vc-mx-meses', 'vc-mx-sueldo', 'vc-mx-prima', 'vc-mx-uma'], calc); calc();
+  })();
+
+
   /* ---------- filtro de la portada ---------- */
   var fb = $$('.rc-filtros [data-grupo]');
   fb.forEach(function (b) {

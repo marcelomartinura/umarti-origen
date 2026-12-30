@@ -52,6 +52,7 @@ HERRAMIENTAS = [
     ("calculadora-de-actualizacion-de-alquiler", "Calculadora de actualización de alquiler", "Cuánto pasa a valer tu alquiler en Argentina según el índice del contrato: ICL, IPC u otro.", "Compras y finanzas", "casa", True),
     ("calculadora-de-impuestos-por-paqueteria", "Calculadora de impuestos por paquetería en México", "Cuánto pagas de impuestos por una compra en Amazon, Shein, Temu o AliExpress que llega por paquetería a México.", "Compras y finanzas", "paquete", True),
     ("calculadora-de-aguinaldo", "Calculadora de aguinaldo", "Tu aguinaldo en Argentina (SAC) o en México, completo o proporcional, con descuentos y parte exenta.", "Trabajo y sueldo", "regalo", True),
+    ("calculadora-de-vacaciones", "Calculadora de vacaciones", "Cuántos días de vacaciones te corresponden y cuánto cobrás, en Argentina o en México, según tu antigüedad.", "Trabajo y sueldo", "sol", True),
     ("calculadora-de-sueldo-neto", "Calculadora de sueldo neto", "Cuánto cobrás en mano a partir del sueldo bruto, en Argentina o en México, con los descuentos que cargás.", "Trabajo y sueldo", "billetera", True),
     ("calculadora-de-imc", "Calculadora de IMC", "Índice de masa corporal y rango de referencia.", "Salud", "pulso", False),
     ("presencia-en-internet", "Presencia en internet", "Tu sitio web, Google Maps y redes sociales listos para que te encuentren.", "Servicios para tu negocio", "web", "https://www.umartidigital.com/presencia-digital/"),
@@ -61,7 +62,7 @@ HERRAMIENTAS = [
 GRUPOS = [("Comercio exterior", "Para exportar, importar y negociar con otros países."),
           ("Vender en línea", "Para poner precios, cobrar y atender a tus clientes."),
           ("Compras y finanzas", "Para saber cuánto pagás de verdad y cuánto rinde tu plata."),
-          ("Trabajo y sueldo", "Para saber cuánto cobrás de verdad: sueldo neto y aguinaldo."),
+          ("Trabajo y sueldo", "Para saber cuánto cobrás de verdad: sueldo neto, aguinaldo y vacaciones."),
           ("Viajes", "Para planificar tu viaje sin sorpresas."),
           ("Hogar y cocina", "Para organizar el asado, el mate y los gastos de la casa."),
           ("Moda", "Para comprar y vender ropa y calzado sin errores de talle."),
@@ -103,6 +104,7 @@ ICONOS = {
     "casa": '<path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/>',
     "paquete": '<path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M7.5 5.5l9 5M12 13v8"/>',
     "regalo": '<rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8c-1.5-4-6-4-6-1.5S9 8 12 8zM12 8c1.5-4 6-4 6-1.5S15 8 12 8z"/>',
+    "sol": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     "billetera": '<path d="M4 7h15a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11v3"/><path d="M16 13.5h.01"/>',
 }
 
@@ -1567,9 +1569,56 @@ def sueldo_neto():
                               como=como, fuentes=fuentes, hermanas=("calculadora-de-aguinaldo", "calculadora-de-meta-de-ahorro"))
 
 
+# ---------- 28. Vacaciones (Argentina y México) ----------
+def vacaciones():
+    cuerpo = f'''      <section class="tool split" data-tool="vacaciones">
+        <div class="inputs">
+          {seg_pais("vcp", "ar")}
+          <div data-solo="ar">
+            <p class="tool-intro">Para empleados en relación de dependencia con la Ley de Contrato de Trabajo. La antigüedad se cuenta al 31 de diciembre del año de las vacaciones.</p>
+            <div class="grid2">
+              <label class="fld">Antigüedad al 31/12 (años)<input id="vc-anios" type="number" min="0" max="60" step="1" value="3"><small>Años completos en la empresa.</small></label>
+              <label class="fld">Sueldo bruto mensual ($)<input id="vc-sueldo" type="number" min="0" step="any" value="1200000" inputmode="decimal"></label>
+              <label class="fld">¿Trabajaste al menos la mitad de los días hábiles del año?<select id="vc-mitad"><option value="si" selected>Sí</option><option value="no">No (por ejemplo, entraste en el segundo semestre)</option></select></label>
+              <label class="fld" id="vc-trab-fld" hidden>Días trabajados en el año<input id="vc-trab" type="number" min="0" max="366" step="1" value="90"><small>Te corresponde 1 día de vacaciones cada 20 días trabajados.</small></label>
+              <label class="fld">Aportes del trabajador (%)<input id="vc-ap" type="number" min="0" max="100" step="any" value="17" inputmode="decimal">{ej("ANSES o en tu recibo de sueldo (jubilación, obra social y PAMI)")}</label>
+            </div>
+          </div>
+          <div data-solo="mx" hidden>
+            <p class="tool-intro">Con la reforma de 2023 a la Ley Federal del Trabajo, desde el primer año te corresponden 12 días, y se suma la prima vacacional.</p>
+            <div class="grid2">
+              <label class="fld">Años cumplidos de servicio<input id="vc-mx-anios" type="number" min="0" max="60" step="1" value="1"><small>Si todavía no cumpliste un año, pon 0 y carga los meses.</small></label>
+              <label class="fld" id="vc-mx-meses-fld" hidden>Meses trabajados<input id="vc-mx-meses" type="number" min="0" max="11" step="1" value="6"><small>Se paga la parte proporcional (por ejemplo, si terminas la relación laboral).</small></label>
+              <label class="fld">Salario mensual (MXN)<input id="vc-mx-sueldo" type="number" min="0" step="any" value="15000" inputmode="decimal"><small>Se toma el salario diario como el mensual ÷ 30.</small></label>
+              <label class="fld">Prima vacacional (%)<input id="vc-mx-prima" type="number" min="25" max="100" step="any" value="25" inputmode="decimal"><small>La ley fija un mínimo de 25%; tu contrato puede dar más.</small></label>
+              <label class="fld">Valor diario de la UMA (MXN)<input id="vc-mx-uma" type="number" min="0" step="any" value="113.14" inputmode="decimal">{ej("el INEGI", True)}</label>
+            </div>
+          </div>
+        </div>
+        <div class="results" id="vc-out" aria-live="polite"></div>
+      </section>
+'''
+    como = como_html([
+        "<b>Argentina:</b> según el artículo 150 de la Ley de Contrato de Trabajo, te corresponden 14 días corridos si tenés menos de 5 años de antigüedad, 21 días de 5 a 10 años, 28 días de 10 a 20 años y 35 días con más de 20 años. Si no trabajaste al menos la mitad de los días hábiles del año, te corresponde 1 día cada 20 días trabajados. Cada día de vacaciones se paga como el sueldo mensual dividido 25 (no 30): por eso cobrás un plus.",
+        "<b>México:</b> según el artículo 76 de la Ley Federal del Trabajo, te corresponden 12 días el primer año, 2 días más por cada año hasta los 20 días del quinto año y, desde el sexto, 2 días más por cada 5 años de servicio. Sobre lo que cobras por esos días se suma la prima vacacional, de al menos 25%. La prima está exenta de ISR hasta 15 veces la UMA diaria.",
+    ], "Argentina: pago = sueldo ÷ 25 × días; plus = (sueldo ÷ 25 − sueldo ÷ 30) × días · México: pago = salario diario × días; prima = pago × 25%; exento = 15 × UMA")
+    fuentes = (f"Última revisión: 29/12/2026. Días según la Ley de Contrato de Trabajo (Argentina, art. 150, 151 y 155) y la Ley Federal del Trabajo (México, art. 76, 79 y 80). "
+               f"Los aportes y la UMA son ejemplos: consultá los vigentes en {LINK_ANSES} (Argentina) y en el {LINK_INEGI_UMA} y el {LINK_SAT} (México). Tu convenio colectivo o contrato puede dar más días.")
+    faqs = [
+        ("¿Cuántos días de vacaciones me corresponden en Argentina?", "Depende de tu antigüedad al 31 de diciembre: 14 días corridos con menos de 5 años, 21 días de 5 a 10 años, 28 días de 10 a 20 años y 35 días con más de 20 años. Tu convenio puede dar más."),
+        ("¿Cómo se pagan las vacaciones en Argentina?", "Cada día de vacaciones se calcula como el sueldo mensual dividido 25, y se cobra antes de salir. Como el mes tiene 30 días, ese cálculo deja un plus vacacional a tu favor."),
+        ("¿Cuántos días de vacaciones me tocan en México en 2027?", "Desde la reforma de 2023: 12 días el primer año, 14 el segundo, 16 el tercero, 18 el cuarto y 20 el quinto. Del sexto al décimo año, 22 días, y a partir de ahí 2 días más por cada 5 años de servicio."),
+        ("¿Qué es la prima vacacional?", "Es un pago extra en México de al menos el 25% de lo que cobras por tus días de vacaciones. Está exenta de ISR hasta 15 veces la UMA diaria; lo que excede paga ISR en la nómina."),
+    ]
+    return pagina_herramienta("calculadora-de-vacaciones", cuerpo, faqs,
+                              [("Calculadora de aguinaldo", "recursos/calculadora-de-aguinaldo/"), ("Calculadora de sueldo neto", "recursos/calculadora-de-sueldo-neto/")],
+                              "Resultado orientativo, calculado con los valores que cargás. No reemplaza la liquidación de tu empleador, tu convenio colectivo ni el asesoramiento de un contador o abogado laboral.",
+                              como=como, fuentes=fuentes, hermanas=("calculadora-de-aguinaldo", "calculadora-de-sueldo-neto"))
+
+
 TANDA2 = [("calculadora-de-cetes", cetes), ("calculadora-de-prestamos", prestamos), ("calculadora-de-meta-de-ahorro", meta_ahorro),
           ("calculadora-de-plazo-fijo", plazo_fijo), ("calculadora-de-actualizacion-de-alquiler", alquiler),
-          ("calculadora-de-impuestos-por-paqueteria", paqueteria), ("calculadora-de-aguinaldo", aguinaldo), ("calculadora-de-sueldo-neto", sueldo_neto)]
+          ("calculadora-de-impuestos-por-paqueteria", paqueteria), ("calculadora-de-aguinaldo", aguinaldo), ("calculadora-de-sueldo-neto", sueldo_neto), ("calculadora-de-vacaciones", vacaciones)]
 
 
 def main():
