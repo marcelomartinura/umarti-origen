@@ -20,8 +20,8 @@
   "huella": "06de7de9e964f59716d5e91e5f8a06cb"
  },
  "argentina/tienda/bebidas/": {
-  "fecha": "2026-12-29",
-  "huella": "b42e03311860b4cc7f7d2e6ee726a4bd"
+  "fecha": "2026-12-30",
+  "huella": "306ae6c7db2224a89a70f5b050c7dc3e"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,19 +29,19 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-30",
-  "huella": "001893b81f7b6c378524889597fe901a"
+  "huella": "8fe59062492ecd20aa48876a0b56cf06"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
-  "fecha": "2026-12-29",
-  "huella": "72e5a2e95f40a8b4221dd31bd50ce4a0"
+  "fecha": "2026-12-30",
+  "huella": "888d82cf1bf9a165d5f8b5b8a3622dd8"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-30",
-  "huella": "f31778ddc4c3dc95083197786f9e8118"
+  "huella": "c392f9744e02d8daa45d4e4880b7df7c"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-30",
-  "huella": "d8cc2d0b2fb28faeb49083c819567eb7"
+  "huella": "916767526367bf92ad2e8dfe58cc4f03"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-30",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-30",
-  "huella": "59caec6f69d11f49f5cc9585a19884c3"
+  "huella": "134170f0aa2017a95b782a6fe8d3b2d2"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -101,7 +101,7 @@
  },
  "blog/": {
   "fecha": "2026-12-30",
-  "huella": "c996781d2a638b3d0346f314c2f17f89"
+  "huella": "947dd6de59a29865f252b0af54e87e1b"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-29",
@@ -640,8 +640,8 @@
   "huella": "658b49635c725fb8e080f3a040be8908"
  },
  "recursos/calculadora-de-asado-por-persona/": {
-  "fecha": "2026-12-29",
-  "huella": "590710ee66210a4e8c92c89b0d5da443"
+  "fecha": "2026-12-30",
+  "huella": "b1c15133092ee47756d996d0cd27cc43"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -653,7 +653,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-30",
-  "huella": "0963c6e35d3f7ee25ce35e5bdeea4da4"
+  "huella": "0c45fc303032a02fac2a6f97f5afc4a3"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-17",
