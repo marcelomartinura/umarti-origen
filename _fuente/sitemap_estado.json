@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-30",
-  "huella": "bc669fb350faec5672b7e54868283b50"
+  "huella": "b63a3a4860852357f10494dddab9935b"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-30",
@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-30",
-  "huella": "33a8fcd955ab7a21d66fa44a3e11de62"
+  "huella": "26c1a078d9df472e2301c0516f0bd18a"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,11 +29,11 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-30",
-  "huella": "6962e510a473a92a67af85744dc2c1b3"
+  "huella": "6b0b8b73e8c5b619cd1d51d4bb5cc1e0"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-30",
-  "huella": "888d82cf1bf9a165d5f8b5b8a3622dd8"
+  "huella": "8bd23f1999736702a39b0cc329a707b8"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-30",
@@ -45,7 +45,7 @@
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2026-12-30",
-  "huella": "76cb5d751063fe01a65041e9a26adab7"
+  "huella": "aea526dae3e438e3d2a95f67d2d40c7e"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -73,7 +73,7 @@
  },
  "argentina/tienda/moda/": {
   "fecha": "2026-12-30",
-  "huella": "9aaebbc32da96a291133fb5b593b8d6e"
+  "huella": "1008dfaf6b7794ae8923f1ef9ec4ae91"
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2026-12-29",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-30",
-  "huella": "41a5c9173d4a0d4fa9d6218cc8420e7b"
+  "huella": "2d381e52285594addba8775803e62cad"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -97,11 +97,11 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-30",
-  "huella": "542d4996c969baeb4d719ac1d16fb5cf"
+  "huella": "30e49245742bec4ab29eb5a85f01647f"
  },
  "blog/": {
   "fecha": "2026-12-30",
-  "huella": "947dd6de59a29865f252b0af54e87e1b"
+  "huella": "c996781d2a638b3d0346f314c2f17f89"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-29",
@@ -653,11 +653,11 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-30",
-  "huella": "0c45fc303032a02fac2a6f97f5afc4a3"
+  "huella": "e741d869ff6559e9cb7cafb4327852a6"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-30",
-  "huella": "05df3384165c6e54de7efda02b3eca32"
+  "huella": "ffe9f21b1307829efd74f59483f91091"
  },
  "recursos/calculadora-de-exportacion/": {
   "fecha": "2026-12-17",
