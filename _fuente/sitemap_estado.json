@@ -624,8 +624,8 @@
   "huella": "d19abbd3abd7e9b9f5a67309f175efcb"
  },
  "recursos/": {
-  "fecha": "2026-12-21",
-  "huella": "99e774268e299b1fc9f16dc5ccf90422"
+  "fecha": "2026-12-30",
+  "huella": "8026f670858516ca640aa4465404e198"
  },
  "recursos/calculadora-cuotas-o-contado/": {
   "fecha": "2026-12-21",
@@ -636,8 +636,8 @@
   "huella": "46c7afc1197490786967b757f214cd17"
  },
  "recursos/calculadora-de-aguinaldo/": {
-  "fecha": "2026-12-21",
-  "huella": "658b49635c725fb8e080f3a040be8908"
+  "fecha": "2026-12-30",
+  "huella": "ed8127a265a169242624234f478786cc"
  },
  "recursos/calculadora-de-asado-por-persona/": {
   "fecha": "2026-12-30",
@@ -704,8 +704,12 @@
   "huella": "4a11242c1ec1f12a01399585e0456ff2"
  },
  "recursos/calculadora-de-sueldo-neto/": {
-  "fecha": "2026-12-21",
-  "huella": "5dc59bd457297254f0fe0056b5492a16"
+  "fecha": "2026-12-30",
+  "huella": "da52996e353e67d164c1953c0fb7dd6c"
+ },
+ "recursos/calculadora-de-vacaciones/": {
+  "fecha": "2026-12-30",
+  "huella": "36c538bd5ae34cfd24d61b8018251ff9"
  },
  "recursos/calculadora-dolar-tarjeta/": {
   "fecha": "2026-12-17",
