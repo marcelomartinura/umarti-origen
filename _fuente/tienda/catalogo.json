@@ -633,7 +633,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_640980-MLA112498151866_062026-P.webp"
    ],
-   "precio_ars": 43299,
+   "precio_ars": 43393,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -652,24 +652,6 @@
     "https://http2.mlstatic.com/D_NQ_NP_640961-MLA120812285531_112026-P.webp"
    ],
    "precio_ars": 126749,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
-   "codigo": "UM-0039",
-   "nombre": "Termo para Mate OZZ 1 Litro de Acero Inoxidable 304 con 2 Tapones Intercambiables, Pico Cebador y Tapón 360°, Doble Pared, Mantiene el Agua Caliente hasta 12 Ho",
-   "categoria": "Café, Té y Mate",
-   "subcategoria": "Termos y pavas eléctricas",
-   "url_afiliado": "https://meli.la/1qBTyL5",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_768523-MLA118797538118_102026-P.webp"
-   ],
-   "precio_ars": 49999,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -705,7 +687,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_923265-MLA111597639005_052026-P.webp"
    ],
-   "precio_ars": 71999,
+   "precio_ars": 77888,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -957,7 +939,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_903095-MLA99966389721_112025-P.webp"
    ],
-   "precio_ars": 94999,
+   "precio_ars": 93990,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -993,7 +975,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_894178-MLA95660365340_102025-P.webp"
    ],
-   "precio_ars": 119999,
+   "precio_ars": 105000,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,

@@ -1,7 +1,7 @@
 {
  "": {
   "fecha": "2026-12-31",
-  "huella": "c59e9608ed39302b80309c35659c5606"
+  "huella": "1705f7f31fcea264b3d37e0aaaa06ef7"
  },
  "argentina/categorias/": {
   "fecha": "2026-12-17",
@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-31",
-  "huella": "1b19e6dee992a59d6f730039eb1c549c"
+  "huella": "99b14d7c2344397abdd4a8cb662b526d"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-30",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-31",
-  "huella": "997beb6d210b572127c72521d206a65f"
+  "huella": "02d9990608f653a1c37f1187c65a32c3"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-31",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-31",
-  "huella": "42620f08d8bfbe8c233153cb20e0b3f0"
+  "huella": "e720631f7e157f07cbfaf7cd7301359f"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-31",
-  "huella": "e593eaca8e96214117ad44fdc459b665"
+  "huella": "f260051321193aa481ad73ca2be6fe94"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -97,11 +97,11 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-31",
-  "huella": "a2328832cfd587f37b573788853b779c"
+  "huella": "859dcfb610212cbef9506d8394d9d3ff"
  },
  "blog/": {
   "fecha": "2026-12-31",
-  "huella": "1646b30e1b73bd142cfa01f0b0f557e7"
+  "huella": "620a38ee5dfaa1a40c380a4dd244b4d3"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-31",
