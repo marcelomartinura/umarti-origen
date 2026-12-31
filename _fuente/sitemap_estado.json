@@ -13,15 +13,15 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2026-12-31",
-  "huella": "7c884b161b8742e1e37955497bd21579"
+  "huella": "f46b83c596e3a27d0d317656dd8db867"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-30",
   "huella": "eaba035a113c5e2d2a3fbecccc96afbf"
  },
  "argentina/tienda/bebidas/": {
-  "fecha": "2026-12-30",
-  "huella": "26c1a078d9df472e2301c0516f0bd18a"
+  "fecha": "2026-12-31",
+  "huella": "324dff343ce27e0a5b6deaf5a3444d5f"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,15 +29,15 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-31",
-  "huella": "837c7c94745960aa8ba5be82c755e25d"
+  "huella": "4e6cbfbdcb98c128bbe90a73b7945e29"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-31",
-  "huella": "888d82cf1bf9a165d5f8b5b8a3622dd8"
+  "huella": "e45baa10a489cad2fbada3be39b82d2b"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-31",
-  "huella": "89b3ced96794ba32a0f6eb143afd112e"
+  "huella": "c43400afb45eeebd11353e91b06cd303"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2026-12-30",
@@ -72,8 +72,8 @@
   "huella": "3f1902071c34099be7fd65da6c8a918e"
  },
  "argentina/tienda/moda/": {
-  "fecha": "2026-12-30",
-  "huella": "1008dfaf6b7794ae8923f1ef9ec4ae91"
+  "fecha": "2026-12-31",
+  "huella": "9aaebbc32da96a291133fb5b593b8d6e"
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2026-12-29",
@@ -81,15 +81,15 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-31",
-  "huella": "8bdfb0b5d5e6a2c13d2818eaa9f73967"
+  "huella": "0e67e7b738b1030aecea18af41bff779"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
   "huella": "0e8bcf077341f82a5b89889fbeca5072"
  },
  "argentina/tienda/salud-y-bienestar/": {
-  "fecha": "2026-12-30",
-  "huella": "472cebabc1db8fa0fec00d7d2779b1e2"
+  "fecha": "2026-12-31",
+  "huella": "7208be00e117ab14038520c5341d7e63"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -97,7 +97,7 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2026-12-31",
-  "huella": "e453a6cdae073f0f2221ca699afff0b9"
+  "huella": "a2328832cfd587f37b573788853b779c"
  },
  "blog/": {
   "fecha": "2026-12-30",
@@ -653,11 +653,11 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-31",
-  "huella": "47300d6930522b5e78694c28ff13610a"
+  "huella": "fee0d5e33bf5f791951c420af19cc38a"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-31",
-  "huella": "05df3384165c6e54de7efda02b3eca32"
+  "huella": "ffe9f21b1307829efd74f59483f91091"
  },
  "recursos/calculadora-de-exportacion/": {
   "fecha": "2026-12-17",
