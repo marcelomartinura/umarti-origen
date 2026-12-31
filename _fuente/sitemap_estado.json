@@ -21,7 +21,7 @@
  },
  "argentina/tienda/bebidas/": {
   "fecha": "2026-12-31",
-  "huella": "324dff343ce27e0a5b6deaf5a3444d5f"
+  "huella": "1a54c2e09d1a197364c17c98b458fda6"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,7 +29,7 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2026-12-31",
-  "huella": "4e6cbfbdcb98c128bbe90a73b7945e29"
+  "huella": "e462878ee089349c5ac79f451eae7ec8"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2026-12-31",
@@ -37,15 +37,15 @@
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-31",
-  "huella": "c43400afb45eeebd11353e91b06cd303"
+  "huella": "80188ce5aec7d379138193c344e8b6c7"
  },
  "argentina/tienda/hogar-y-cocina/": {
-  "fecha": "2026-12-30",
-  "huella": "ac09bcdfe144882f0f41fd7b211df402"
+  "fecha": "2026-12-31",
+  "huella": "49f6c2182e001d4412ef1d0f7334a059"
  },
  "argentina/tienda/limpieza-e-higiene/": {
-  "fecha": "2026-12-30",
-  "huella": "aea526dae3e438e3d2a95f67d2d40c7e"
+  "fecha": "2026-12-31",
+  "huella": "76cb5d751063fe01a65041e9a26adab7"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2026-12-31",
-  "huella": "0e67e7b738b1030aecea18af41bff779"
+  "huella": "eeccfe444d4e26dbba9ee53ba7c04ceb"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -89,7 +89,7 @@
  },
  "argentina/tienda/salud-y-bienestar/": {
   "fecha": "2026-12-31",
-  "huella": "7208be00e117ab14038520c5341d7e63"
+  "huella": "26ae318955968e89649febea6360ea85"
  },
  "argentina/tienda/set-de-mate-y-bombilla-de-bambu/": {
   "fecha": "2026-12-19",
@@ -100,8 +100,8 @@
   "huella": "a2328832cfd587f37b573788853b779c"
  },
  "blog/": {
-  "fecha": "2026-12-30",
-  "huella": "947dd6de59a29865f252b0af54e87e1b"
+  "fecha": "2026-12-31",
+  "huella": "c996781d2a638b3d0346f314c2f17f89"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-29",
@@ -653,7 +653,7 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2026-12-31",
-  "huella": "fee0d5e33bf5f791951c420af19cc38a"
+  "huella": "c33df7e77c1376bee985c06f46d3b735"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2026-12-31",
