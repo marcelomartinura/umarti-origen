@@ -345,7 +345,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_904734-MLA107903032609_032026-P.webp"
    ],
-   "precio_ars": 9362,
+   "precio_ars": 9574,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -660,24 +660,6 @@
    "estado": "Publicado"
   },
   {
-   "codigo": "UM-0039",
-   "nombre": "Termo para Mate OZZ 1 Litro de Acero Inoxidable 304 con 2 Tapones Intercambiables, Pico Cebador y Tapón 360°, Doble Pared, Mantiene el Agua Caliente hasta 12 Ho",
-   "categoria": "Café, Té y Mate",
-   "subcategoria": "Termos y pavas eléctricas",
-   "url_afiliado": "https://meli.la/1qBTyL5",
-   "plataforma_afiliado": "ml-ar",
-   "fotos": [
-    "https://http2.mlstatic.com/D_NQ_NP_768523-MLA118797538118_102026-P.webp"
-   ],
-   "precio_ars": 29999,
-   "precio_mxn": null,
-   "precio_usd": null,
-   "tienda_ar": true,
-   "tienda_mx": false,
-   "international": false,
-   "estado": "Publicado"
-  },
-  {
    "codigo": "UM-0040",
    "nombre": "Cortina Blackout Textil 2 Paños 1,40 X 2,20 Presilla Oculta",
    "categoria": "Hogar y Cocina",
@@ -741,7 +723,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_698026-MLA99370456012_112025-P.webp"
    ],
-   "precio_ars": 199188,
+   "precio_ars": 198271,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1245,7 +1227,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_985301-MLA120493623981_102026-P.webp"
    ],
-   "precio_ars": 74990,
+   "precio_ars": 72740,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
@@ -1353,7 +1335,7 @@
    "fotos": [
     "https://http2.mlstatic.com/D_NQ_NP_868112-MLA99910344201_112025-P.webp"
    ],
-   "precio_ars": 26125,
+   "precio_ars": 27009,
    "precio_mxn": null,
    "precio_usd": null,
    "tienda_ar": true,
