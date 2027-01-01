@@ -12,8 +12,8 @@
   "huella": "3a32e2d9a615fbc3967c706984e22b69"
  },
  "argentina/tienda/alimentos/": {
-  "fecha": "2026-12-31",
-  "huella": "222392f228168a7f6c7065154f5ff8e7"
+  "fecha": "2027-01-01",
+  "huella": "24157756323c4ce8b974ab39d5daf6f3"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2026-12-30",
@@ -28,12 +28,12 @@
   "huella": "7b8d37563a7744e765a238769d654dba"
  },
  "argentina/tienda/cafe-te-y-mate/": {
-  "fecha": "2026-12-31",
-  "huella": "17d18b305f02338f0dc5ba873e0f5243"
+  "fecha": "2027-01-01",
+  "huella": "8b47732497e12f2011c271224f60e0ce"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
-  "fecha": "2026-12-31",
-  "huella": "e45baa10a489cad2fbada3be39b82d2b"
+  "fecha": "2027-01-01",
+  "huella": "c6d54edeee9230da28dc6a69b8e6bd9b"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2026-12-31",
@@ -80,8 +80,8 @@
   "huella": "bffffad9c161607b77813abee32e108b"
  },
  "argentina/tienda/productos/": {
-  "fecha": "2026-12-31",
-  "huella": "7ddd0a9e65f8fb09d499fd0e611a0300"
+  "fecha": "2027-01-01",
+  "huella": "83a3d0e2a266a81a2fb15732926273a8"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -96,12 +96,12 @@
   "huella": "96dabd9cbdbfb375321627da9100e82e"
  },
  "argentina/tienda/tecnologia/": {
-  "fecha": "2026-12-31",
-  "huella": "7efa5138c6903d885312e1838ed76206"
+  "fecha": "2027-01-01",
+  "huella": "21747d0517fb5e824869b08e6673cb95"
  },
  "blog/": {
-  "fecha": "2026-12-31",
-  "huella": "ab93f194ff92a6ca461d1a674a5fd5c2"
+  "fecha": "2027-01-01",
+  "huella": "ac909b17250ffc737b3eb265d8c863c1"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-31",
@@ -584,8 +584,8 @@
   "huella": "560dbef8555c3ca59113d1bdba7c4a0d"
  },
  "cupones/": {
-  "fecha": "2026-12-31",
-  "huella": "0b381e2a123fefc786031743d6a5dafe"
+  "fecha": "2027-01-01",
+  "huella": "a911637eebe26b82278966709ff5593c"
  },
  "hub/": {
   "fecha": "2026-12-17",
@@ -652,12 +652,12 @@
   "huella": "770ea0754200a915659084561167a55a"
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
-  "fecha": "2026-12-31",
-  "huella": "9994ccae76d1ebe22b6a5fecb96a247c"
+  "fecha": "2027-01-01",
+  "huella": "c33df7e77c1376bee985c06f46d3b735"
  },
  "recursos/calculadora-de-consumo-electrico/": {
-  "fecha": "2026-12-31",
-  "huella": "ffe9f21b1307829efd74f59483f91091"
+  "fecha": "2027-01-01",
+  "huella": "05df3384165c6e54de7efda02b3eca32"
  },
  "recursos/calculadora-de-exportacion/": {
   "fecha": "2026-12-17",
