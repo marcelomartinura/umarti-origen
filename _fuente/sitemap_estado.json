@@ -20,8 +20,8 @@
   "huella": "eaba035a113c5e2d2a3fbecccc96afbf"
  },
  "argentina/tienda/bebidas/": {
-  "fecha": "2026-12-31",
-  "huella": "1a54c2e09d1a197364c17c98b458fda6"
+  "fecha": "2027-01-01",
+  "huella": "9f17a658b5f0ec3296cc25d3fde76561"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
@@ -29,23 +29,23 @@
  },
  "argentina/tienda/cafe-te-y-mate/": {
   "fecha": "2027-01-01",
-  "huella": "8b47732497e12f2011c271224f60e0ce"
+  "huella": "02a058967fad7d31a928db33fc8dbad5"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2027-01-01",
-  "huella": "c6d54edeee9230da28dc6a69b8e6bd9b"
+  "huella": "e45baa10a489cad2fbada3be39b82d2b"
  },
  "argentina/tienda/herramientas-y-jardin/": {
-  "fecha": "2026-12-31",
-  "huella": "c43400afb45eeebd11353e91b06cd303"
+  "fecha": "2027-01-01",
+  "huella": "8f604d0de59e575a84e70ce632e0eba1"
  },
  "argentina/tienda/hogar-y-cocina/": {
-  "fecha": "2026-12-31",
-  "huella": "ac09bcdfe144882f0f41fd7b211df402"
+  "fecha": "2027-01-01",
+  "huella": "81ff98928488372cf95a4f74af896955"
  },
  "argentina/tienda/limpieza-e-higiene/": {
-  "fecha": "2026-12-31",
-  "huella": "76cb5d751063fe01a65041e9a26adab7"
+  "fecha": "2027-01-01",
+  "huella": "aea526dae3e438e3d2a95f67d2d40c7e"
  },
  "argentina/tienda/mate-amarillo-con-medallon-arbol-de-la-vida/": {
   "fecha": "2026-12-19",
@@ -76,12 +76,12 @@
   "huella": "9aaebbc32da96a291133fb5b593b8d6e"
  },
  "argentina/tienda/productos-para-viajes/": {
-  "fecha": "2026-12-29",
-  "huella": "bffffad9c161607b77813abee32e108b"
+  "fecha": "2027-01-01",
+  "huella": "64d4b824b50d0d3e1a98fbffdf6ac766"
  },
  "argentina/tienda/productos/": {
   "fecha": "2027-01-01",
-  "huella": "83a3d0e2a266a81a2fb15732926273a8"
+  "huella": "d81573de51b2057c96b45e14d6000c4d"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -97,11 +97,11 @@
  },
  "argentina/tienda/tecnologia/": {
   "fecha": "2027-01-01",
-  "huella": "21747d0517fb5e824869b08e6673cb95"
+  "huella": "88bba18764b999d663e08029d89139c4"
  },
  "blog/": {
   "fecha": "2027-01-01",
-  "huella": "ac909b17250ffc737b3eb265d8c863c1"
+  "huella": "ab93f194ff92a6ca461d1a674a5fd5c2"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2026-12-31",
@@ -640,8 +640,8 @@
   "huella": "ed8127a265a169242624234f478786cc"
  },
  "recursos/calculadora-de-asado-por-persona/": {
-  "fecha": "2026-12-30",
-  "huella": "586eed4956b019e6e83ed677dc678ce5"
+  "fecha": "2027-01-01",
+  "huella": "b1c15133092ee47756d996d0cd27cc43"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -653,11 +653,11 @@
  },
  "recursos/calculadora-de-consumo-de-yerba/": {
   "fecha": "2027-01-01",
-  "huella": "c33df7e77c1376bee985c06f46d3b735"
+  "huella": "9321d94500d4544659097d0347113fd7"
  },
  "recursos/calculadora-de-consumo-electrico/": {
   "fecha": "2027-01-01",
-  "huella": "05df3384165c6e54de7efda02b3eca32"
+  "huella": "2d3f68d915cae9852814bc859d8544de"
  },
  "recursos/calculadora-de-exportacion/": {
   "fecha": "2026-12-17",
@@ -680,8 +680,8 @@
   "huella": "b6fee9ac0bf9e45e95457a3a209cc091"
  },
  "recursos/calculadora-de-nafta-para-viajes/": {
-  "fecha": "2026-12-29",
-  "huella": "e5bb4c74bc0e40d3c1ce710af8afadcf"
+  "fecha": "2027-01-01",
+  "huella": "0330f96b2fdd27d9a42b3cf4f971ce35"
  },
  "recursos/calculadora-de-plazo-fijo/": {
   "fecha": "2026-12-21",
@@ -696,8 +696,8 @@
   "huella": "426ea3da358f10852649e662cc7023f6"
  },
  "recursos/calculadora-de-presupuesto-de-viaje/": {
-  "fecha": "2026-12-29",
-  "huella": "d63d1e26d45e5c3e5acda1671260c439"
+  "fecha": "2027-01-01",
+  "huella": "1825e15807e66e7234c96ace34319cab"
  },
  "recursos/calculadora-de-propinas/": {
   "fecha": "2026-12-17",
@@ -740,8 +740,8 @@
   "huella": "25515aa43cdb09b4607b3824ad91f352"
  },
  "viajes/": {
-  "fecha": "2026-12-31",
-  "huella": "b3b89b9b0c00facc7a57f78f6b78ca72"
+  "fecha": "2027-01-01",
+  "huella": "3e244a61f3142f911e4e0b90b6503296"
  },
  "viajes/argentina/": {
   "fecha": "2026-12-19",
