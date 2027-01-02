@@ -13,7 +13,7 @@
  },
  "argentina/tienda/alimentos/": {
   "fecha": "2027-01-02",
-  "huella": "b67c3ed7369816c8d7f941fc1365ee01"
+  "huella": "7604da5bb245afa0499f98fbf5b27d33"
  },
  "argentina/tienda/articulos-regionales/": {
   "fecha": "2027-01-02",
@@ -33,7 +33,7 @@
  },
  "argentina/tienda/deportes-y-aire-libre/": {
   "fecha": "2027-01-02",
-  "huella": "d6ade8e27f1524705c6031987ad596ea"
+  "huella": "3bc5b890985dd33e37c0e0d2f16f97f5"
  },
  "argentina/tienda/herramientas-y-jardin/": {
   "fecha": "2027-01-02",
@@ -41,7 +41,7 @@
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2027-01-02",
-  "huella": "dcf6a167c449414a262655a510cc2100"
+  "huella": "6e0c1e45827311e783cb6b1532c76ada"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2027-01-01",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2027-01-02",
-  "huella": "5640a47be362dfc87aed02ffca8f681b"
+  "huella": "4daf75e456c10fae8a2a8d6a45a259c0"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -100,8 +100,8 @@
   "huella": "2260c8c9a30ac1632492bfb379aa22bf"
  },
  "blog/": {
-  "fecha": "2027-01-01",
-  "huella": "ac909b17250ffc737b3eb265d8c863c1"
+  "fecha": "2027-01-02",
+  "huella": "ab93f194ff92a6ca461d1a674a5fd5c2"
  },
  "blog/alimentos-diet-y-saludables-como-interpretar-las-etiquetas-nutricionales/": {
   "fecha": "2027-01-01",
