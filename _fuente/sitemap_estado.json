@@ -12,36 +12,36 @@
   "huella": "3a32e2d9a615fbc3967c706984e22b69"
  },
  "argentina/tienda/alimentos/": {
-  "fecha": "2027-01-01",
-  "huella": "24157756323c4ce8b974ab39d5daf6f3"
+  "fecha": "2027-01-02",
+  "huella": "b67c3ed7369816c8d7f941fc1365ee01"
  },
  "argentina/tienda/articulos-regionales/": {
-  "fecha": "2026-12-30",
-  "huella": "eaba035a113c5e2d2a3fbecccc96afbf"
+  "fecha": "2027-01-02",
+  "huella": "5fd53352a1e5a7c4a41b95db3f3db5e5"
  },
  "argentina/tienda/bebidas/": {
-  "fecha": "2027-01-01",
-  "huella": "6b730ff43b7e3ec3e1f7e3ce065796d2"
+  "fecha": "2027-01-02",
+  "huella": "b3125eeac88407a88893ff54681ca0ec"
  },
  "argentina/tienda/bombilla-de-acero-con-filtro-cilindrico/": {
   "fecha": "2026-12-19",
   "huella": "7b8d37563a7744e765a238769d654dba"
  },
  "argentina/tienda/cafe-te-y-mate/": {
-  "fecha": "2027-01-01",
-  "huella": "5b02d901c53bef4c016b3e3e1e73f7fa"
+  "fecha": "2027-01-02",
+  "huella": "c37ed7df5f67e4f452caf9efe415f95f"
  },
  "argentina/tienda/deportes-y-aire-libre/": {
-  "fecha": "2027-01-01",
-  "huella": "e45baa10a489cad2fbada3be39b82d2b"
+  "fecha": "2027-01-02",
+  "huella": "3bc5b890985dd33e37c0e0d2f16f97f5"
  },
  "argentina/tienda/herramientas-y-jardin/": {
-  "fecha": "2027-01-01",
-  "huella": "c95c07dc661a17e29e4a3d918e451457"
+  "fecha": "2027-01-02",
+  "huella": "5d44172889f9f12399fd668d5ed35e6a"
  },
  "argentina/tienda/hogar-y-cocina/": {
   "fecha": "2027-01-02",
-  "huella": "81ff98928488372cf95a4f74af896955"
+  "huella": "dcf6a167c449414a262655a510cc2100"
  },
  "argentina/tienda/limpieza-e-higiene/": {
   "fecha": "2027-01-01",
@@ -72,8 +72,8 @@
   "huella": "3f1902071c34099be7fd65da6c8a918e"
  },
  "argentina/tienda/moda/": {
-  "fecha": "2027-01-01",
-  "huella": "9aaebbc32da96a291133fb5b593b8d6e"
+  "fecha": "2027-01-02",
+  "huella": "cd9b08bb49b347b77a3443c03ab172b7"
  },
  "argentina/tienda/productos-para-viajes/": {
   "fecha": "2027-01-01",
@@ -81,7 +81,7 @@
  },
  "argentina/tienda/productos/": {
   "fecha": "2027-01-02",
-  "huella": "59e9c7a1605f1be428d3660bb94407cc"
+  "huella": "a903b66c9fd28953e23c59f7643b2de4"
  },
  "argentina/tienda/regalos-y-kits/": {
   "fecha": "2026-12-17",
@@ -96,8 +96,8 @@
   "huella": "96dabd9cbdbfb375321627da9100e82e"
  },
  "argentina/tienda/tecnologia/": {
-  "fecha": "2027-01-01",
-  "huella": "a296441ac777fe5e9fdc503c47320f81"
+  "fecha": "2027-01-02",
+  "huella": "2260c8c9a30ac1632492bfb379aa22bf"
  },
  "blog/": {
   "fecha": "2027-01-01",
@@ -640,8 +640,8 @@
   "huella": "ed8127a265a169242624234f478786cc"
  },
  "recursos/calculadora-de-asado-por-persona/": {
-  "fecha": "2027-01-01",
-  "huella": "b1c15133092ee47756d996d0cd27cc43"
+  "fecha": "2027-01-02",
+  "huella": "49b618061184f13d44ac4ffbecf63637"
  },
  "recursos/calculadora-de-carga/": {
   "fecha": "2026-12-17",
@@ -680,8 +680,8 @@
   "huella": "b6fee9ac0bf9e45e95457a3a209cc091"
  },
  "recursos/calculadora-de-nafta-para-viajes/": {
-  "fecha": "2027-01-01",
-  "huella": "0330f96b2fdd27d9a42b3cf4f971ce35"
+  "fecha": "2027-01-02",
+  "huella": "bafe16d07c605ed10b49454cf0fb6063"
  },
  "recursos/calculadora-de-plazo-fijo/": {
   "fecha": "2026-12-21",
